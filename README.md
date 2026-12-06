@@ -624,7 +624,7 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 >
 > ✦ [**Prof. Dr. Daniel Gatti**](https://www.linkedin.com/in/dgatti/?utm_source=chatgpt.com) — Academic Advisor, Postgraduate Program in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
 > 
-> ✦ **Prof. Dr. Sandra Bozolan** — Professor of Computer Science, Data Science, and Artificial Intelligence; Postdoctoral Researcher in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
+> ✦ [**Prof. Dr. Sandra Bozolan**]() — Professor of Computer Science, Data Science, and Artificial Intelligence; Postdoctoral Researcher in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
 
 
 
