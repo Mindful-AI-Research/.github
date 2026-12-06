@@ -308,6 +308,8 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 [-]() Automate complex workflows <br>
 [-]() Scale intelligent systems responsibly
 
+<br>
+
 #
 
 <br>
@@ -323,7 +325,11 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 </p>
 
 
+<br>
+
 #### <p align="center">  ***TOGETHER WE ARE STRONGER, TOGETHER [WE WILL CHANGE THE WORLD!](https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/665fbed5-68e9-459c-8106-8a9b53bb74e0)*** 🌎
+
+<br>
 
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
 
@@ -373,7 +379,7 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 [𖤐]() Transparency <br>
 [𖤐]() Shared innovation
 
-<br>
+<br><br>
 
 
 >[!TIP]
@@ -413,7 +419,7 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 </sub>Every contribution—big or small—helps make this project better. We'd love to hear your ideas and collaborate with you.</sub>
 
-<br>
+<br><br>
 
 ## 🛸 [Get Involved & Spread the Word]()
 
@@ -429,7 +435,7 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 ### 💡 Have an idea?
 
-Create an issue and tell us about it.
+[***Create an issue and tell us about it.***]()
 
 [**Every idea is welcome, respected, and thoughtfully considered.**]() Whether it's a new feature, an improvement, a bug report, documentation, or simply a different perspective, we'd love to hear from you.
 
@@ -437,7 +443,7 @@ Please use the **`new idea`** label when submitting new suggestions. ⚡
 
 <br>
 
-### 🔭 Ready to contribute?
+### 🔭 [Ready to contribute ?***]()
 
 Fork the repository and submit a pull request.
 
@@ -446,20 +452,10 @@ Before getting started, please read our **[Contribution Guide](https://github.co
 Together, we can build something meaningful for everyone. 💙
 
 
-
 <br><br>
 
 
 ### <p align="center"> <img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17">
-
-
-<br><br>
-
-     
-### <p align="center"> [![Auto Assign](https://github.com/AI-Powered-Bots/demo-repository/actions/workflows/auto-assign.yml/badge.svg)](https://github.com/AI-Powered-Bots/demo-repository/actions/workflows/auto-assign.yml)  [![Proof HTML](https://github.com/AI-Powered-Bots/demo-repository/actions/workflows/proof-html.yml/badge.svg)](https://github.com/AI-Powered-Bots/demo-repository/actions/workflows/proof-html.yml)   
-
-
-#
 
 
 <br><br>
