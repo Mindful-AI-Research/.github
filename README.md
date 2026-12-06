@@ -575,8 +575,11 @@ Together, we can build something meaningful for everyone. 💙
 <br>
 
 [1.]() Have an idea or suggestion ? 
+
 Create an issue and share it with us. 
 Every idea is welcome, respected, and thoughtfully considered. Together, we can make this project even better.⚡️ (use **new idea label**).  
+
+<br>
 
 
 [2.]() Fork and submit a pull request with your idea; see [Contributions Guide](https://github.com/Mindful-AI-Assistants/.github/blob/9e7e98f98af07a1d6c4bdeb349e1a9db04f8ed0e/CONTRIBUTING.md). ⊹🔭๋
@@ -614,13 +617,15 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 
 
 > [!NOTE]
-> **CDIA — Human-Centered AI & Data Science (PUC-SP)**
 >
-> ✦ [Prof. Dr. Rooney Ribeiro Albuquerque Coelho](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director  
+> ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/?utm_source=chatgpt.com) — > Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP.
+> 
+> ✦ [**Prof. Dr. Erick Bacconi**](https://www.linkedin.com/in/eric-bacconi-423137/?utm_source=chatgpt.com) — Undergraduate Program Coordinator, Human-Centered AI & Data Science (CDIA), PUC-SP.
 >
-> ✦ [Prof. Dr. Erick Bacconi](https://www.linkedin.com/in/eric-bacconi-423137/) — Coordinator  
->
-> ✦ [Prof. Dr. Daniel Gatti](https://www.linkedin.com/in/dgatti/) — Academic Advisor (TIDD — Intelligent Technologies and Digital Design, PUC-SP)
+> ✦ [**Prof. Dr. Daniel Gatti**](https://www.linkedin.com/in/dgatti/?utm_source=chatgpt.com) — Academic Advisor, Postgraduate Program in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
+> 
+> ✦ **Prof. Dr. Sandra Bozolan** — Professor of Computer Science, Data Science, and Artificial Intelligence; Postdoctoral Researcher in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
+
 
 
 <br><br>
