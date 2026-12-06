@@ -249,7 +249,7 @@ Our work spans interconnected areas of research and development:
 
 <br>
 
-### Artificial Intelligence and Data Science
+### [Artificial Intelligence and Data Science]()
 
 - Machine learning and deep learning
 - Neural networks
@@ -260,7 +260,7 @@ Our work spans interconnected areas of research and development:
 
 <br>
 
-### Computer Vision and Geospatial Intelligence
+### [Computer Vision and Geospatial Intelligence]()
 
 - Object detection and image recognition
 - Visual intelligence and image analysis
@@ -269,7 +269,7 @@ Our work spans interconnected areas of research and development:
 
 <br>
 
-### Language Technologies and Conversational AI
+### [Language Technologies and Conversational AI]()
 
 - Large language models (LLMs)
 - Conversational AI
@@ -279,7 +279,7 @@ Our work spans interconnected areas of research and development:
 
 <br>
 
-### Intelligent and Emerging Systems
+### [Intelligent and Emerging Systems]()
 
 - Intelligent agents and multi-agent systems
 - Autonomous systems and workflow orchestration
@@ -294,7 +294,7 @@ Our work spans interconnected areas of research and development:
 
 We explore and develop applications that combine computational intelligence, automation, and human-centered interaction.
 
-### AI Assistants and Copilots
+### [AI Assistants and Copilots]()
 
 [-]() Conversational tools for coding, research, analysis, and decision support <br>
 [-]() Context-aware interfaces and productivity tools <br>
@@ -302,7 +302,7 @@ We explore and develop applications that combine computational intelligence, aut
 
 <br>
 
-### Bots and Workflow Automation
+### [Bots and Workflow Automation]()
 
 [-]() Task automation and workflow orchestration <br>
 [-]() Customer service and operational support <br>
@@ -311,7 +311,7 @@ We explore and develop applications that combine computational intelligence, aut
 <br>
 
 
-### Intelligent Agents and Autonomous Systems
+### [Intelligent Agents and Autonomous Systems]()
 
 [-]() Goal-oriented agents for multi-step tasks <br>
 [-]() Agent-based workflows and orchestration <br>
@@ -319,7 +319,7 @@ We explore and develop applications that combine computational intelligence, aut
 
 <br>
 
-### Predictive and Decision Intelligence
+### [Predictive and Decision Intelligence]()
 
 [-]() Data-driven forecasting and pattern recognition <br>
 [-]() Predictive modeling and analytical insights <br>
@@ -328,7 +328,7 @@ We explore and develop applications that combine computational intelligence, aut
 
 <br><br>
 
-## Responsible AI and Governance
+## [Responsible AI and Governance]()
 
 We approach [**AI governance by design**](), considering responsibility, transparency, accountability, security, and human oversight throughout the AI lifecycle.
 
@@ -355,13 +355,13 @@ Our work is informed by:
 
 <br>
 
-> [!NOTE]
+> [!IMPORTANT]
 >
-> *Governance is not a separate afterthought. It is part of how responsible systems are conceived, built, evaluated, and maintained.*
+> ***Governance is not a separate afterthought. It is part of how responsible systems are conceived, built, evaluated, and maintained.***
 
 <br><br>
 
-### Governance, Risk, and Compliance (GRC)
+### [Governance, Risk, and Compliance (GRC)]()
 
 Our GRC perspective translates responsible-AI principles into practical considerations, including:
 
@@ -379,7 +379,7 @@ The objective is to support intelligent systems that can be understood, evaluate
 <br><br>
 
 
-## What We Aim to Enable
+## [What We Aim to Enable]()
 
 Our research and development seek to help people and organizations:
 
@@ -392,14 +392,14 @@ Our research and development seek to help people and organizations:
 - [**Develop adaptable solutions**]()  that can evolve with changing needs. <br>
 - [**Turn ideas into applications**]()  through experimentation and applied research.
 
-<br>
+<br><br>
 
 We combine technical capabilities, strategic thinking, and human-centered design to pursue practical value while keeping human judgment and oversight in view.
 
 
 <br><br>
 
-## Open-Source Approach
+## [Open-Source Approach]()
 
 We believe in **collective intelligence** and the value of open collaboration.
 
@@ -413,7 +413,7 @@ Our approach encourages:
 
 Technology grows stronger when knowledge is shared and innovation is built collectively.
 
-<br>
+<br><br>
 
 > [!IMPORTANT]
 >
@@ -422,7 +422,7 @@ Technology grows stronger when knowledge is shared and innovation is built colle
 
 <br><br>
 
-## Our Philosophy
+## [Our Philosophy]()
 
 Technology is not only engineered; it is also **imagined, experienced, interpreted, and lived**.
 
@@ -438,7 +438,7 @@ We explore the intersections of:
 <br>
 
 
-At Mindful AI:
+[At Mindful AI:]()
 
 <br>
 
@@ -446,9 +446,10 @@ At Mindful AI:
 - **Systems are extensions of thought.**
 - **Innovation is a collective endeavor.**
 
-<br>
+<br><br>
 
-We believe technological progress should strengthen human understanding, encourage collaboration, and remain aligned with the values that make innovation meaningful.
+> [!IMPORTANT]
+> ***We believe technological progress should strengthen human understanding, encourage collaboration, and remain aligned with the values that make innovation meaningful.***
 
 
 <br>
