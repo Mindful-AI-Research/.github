@@ -231,14 +231,12 @@ Today, Mindful AI grows as a collaborative organization with 42+ contributors, b
 </sub>We believe true progress is not only technological , but [**human**](), [**ethical**](), and [**conscious.**]()</sub>
 
 
-<br>
+<br><br>
 
 > [!IMPORTANT]
 >
 >  *Every project, every model, every line of code contributes to a greater mission:*
-> 
 >  *Shaping a future where* [***AI Serves Humanity***]() ; [***Never the Opposite***]().
-
 
 
 <br><br>
@@ -317,6 +315,7 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 ### *<p align="center"> One People. One World. One Spirit... [We Are All One](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d)!* 🌎🤍 
 
 
+<br>
 
  <p align="center">
   <a href="https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/ec7cf74f-d626-4160-959c-e73df5a852e2">
@@ -433,9 +432,9 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 <br>
 
-### 💡 Have an idea?
+### ⚡️ [Have an idea?.***]()
 
-[***Create an issue and tell us about it.***]()
+[***Create an issue and tell us about it
 
 [**Every idea is welcome, respected, and thoughtfully considered.**]() Whether it's a new feature, an improvement, a bug report, documentation, or simply a different perspective, we'd love to hear from you.
 
