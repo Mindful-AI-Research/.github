@@ -1,51 +1,76 @@
-name: Deploy presentation to GitHub Pages
-on:
-  push:
-    branches: [main]
-    paths:
-      - "site/**"
-      - "index.html"
-      - ".github/workflows/pages.yml"
-  workflow_dispatch:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindful AI Research</title>
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+  <!--
+    DESCRIPTION
+    -----------
+    This is a single, portable entry page (index.html) for the
+    Mindful-AI-Research/.github repository, deployed to GitHub Pages
+    through the GitHub Actions workflow (.github/workflows/pages.yml).
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
+    What it does:
+    1. Works from either location: the repository root OR the /site folder.
+       Use the same file in both places.
+    2. When served from the root, it checks whether "site/index.html"
+       exists (relative path, no leading slash) and, if so, redirects
+       the visitor there.
+    3. When served from inside /site, that check finds nothing
+       ("site/site/index.html" does not exist), so the page simply
+       renders its own content below. No redirect loop is possible.
+    4. If JavaScript is disabled, a <noscript> link lets the visitor
+       reach the site manually.
 
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
+    Notes:
+    - All paths are relative, so it works under project URLs such as
+      https://mindful-ai-research.github.io/.github/
+    - Edit only the content inside <main>; leave the script as is.
+  -->
 
-      - name: Montar pasta de publicação
-        run: |
-          mkdir -p _publish
-          # arquivos da raiz que você quer expor
-          cp index.html _publish/ 2>/dev/null || true
-          # conteúdo de site/ também na raiz do site publicado
-          cp -r site/. _publish/
-          # e uma cópia acessível em /site/
-          mkdir -p _publish/site
-          cp -r site/. _publish/site/
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 30%, #12263a, #05080f 70%);
+      color: #e8f1f8;
+      text-align: center;
+    }
+    main { padding: 2rem; max-width: 40rem; }
+    h1 { font-weight: 600; letter-spacing: .04em; margin-bottom: .5rem; }
+    h1 span { color: #4dd8e6; }
+    p { line-height: 1.6; opacity: .85; }
+    a { color: #4dd8e6; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><span>ॐ</span> Mindful <span>AI</span></h1>
+    <p>Where Human Insight and Intelligent Technology Converge.</p>
+    <p>Advancing Human-Centered AI, Data Science, Intelligent Systems, and Responsible Innovation.</p>
+    <p><a href="https://github.com/Mindful-AI-Research/.github">View the repository on GitHub</a></p>
+    <noscript>
+      <p><a href="site/index.html">Open the presentation</a></p>
+    </noscript>
+  </main>
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v6
-
-      - name: Upload artefato
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: _publish
-
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v5
+  <script>
+    // If this file is at the repo root and site/index.html exists, go there.
+    // Inside /site the request returns 404, so the page just stays put.
+    (function () {
+      var target = "site/index.html";
+      fetch(target, { method: "HEAD", cache: "no-store" })
+        .then(function (res) {
+          if (res.ok) { window.location.replace(target); }
+        })
+        .catch(function () { /* stay on this page */ });
+    })();
+  </script>
+</body>
+</html>
