@@ -1,5 +1,5 @@
 # Bibliotecas para manipulação de dados
-pandas==3.1.1
+pandas==3.1.2
 numpy==2.5.5
 
 
