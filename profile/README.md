@@ -27,8 +27,18 @@
 
 <br>
 
-<!--  START HEADER   -->
+<!--  START HEADER  
 <h1 align="center">  $$\Huge {\textbf{\color{cyan} ॐ} \space \textbf{\color{white} MindFul} \space \textbf{\color{cyan} AI}}$$ 𖤐
+-->
+
+
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/d5aa2f15-7b3b-4631-beac-b1d26114083c" /> 
+
+<br><br>
+
+<!--  Logo Latex HEADER   -->
+
 
 ### <p align="center">Where Human Insight and Intelligent Technology [Converge](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d). 
 
@@ -69,7 +79,12 @@ $$
 \color{#76B6DF}{\textbf{your}}
 \space
 \color{#67ABE0}{\textbf{senses ...}}
-\space
+}
+$$
+
+
+$$
+\Huge{
 \color{#579FE1}{\textbf{Especially}}
 \space
 \color{#4692E0}{\textbf{learn}}
@@ -192,22 +207,26 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 <!-- ========= START ABOUT US ========= -->
 ## [About Us]()
 
-𖤐 [**Mindful AI  Research**]()  is an independent, open-source research and innovation lab advancing human-centered artificial intelligence through applied research, technological development, interdisciplinary collaboration, and responsible innovation.
+𖤐 [**Mindful AI**]()  is an open-source organization born from a vision: to integrate technology, human consciousness, and ethical intelligence into a new paradigm of innovation.
 
-Our work explores machine learning and data science, computer vision, geospatial intelligence, intelligent agents, conversational AI and large language models (LLMs), as well as emerging and decentralized technologies.
+Founded by 👩🏻‍🚀 [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari); designer, software developer, psychologist, and researcher in Data Science and Humanistic AI, currently pursuing her fourth undergraduate degree at PUC–SP (Pontifícia Universidade Católica de São Paulo).
+
+Her multidisciplinary journey bridges technology, human behavior, cognition, and consciousness, shaping the foundation of Mindful AI as a convergence of:
+
+<br>
+
+[𖤐]()  Intelligence <br>
+[𖤐]()  Ethics & Governance <br>
+[𖤐]()  Cognitive Science <br>
+[𖤐]() Collective Intelligence <br>
+[𖤐]() Human-Centered Design
+
+<br><br>
 
 
-Founded by  [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari); a multidisciplinary professional with academic backgrounds in Design, Software Development, and Psychology, and currently pursuing undergraduate studies in Data Science and Artificial Intelligence at PUC–SP (Pontifícia Universidade Católica de São Paulo), the lab brings together perspectives from technology, human behavior, cognition, design, and semiotics.
-  
-This interdisciplinary foundation informs how we investigate the relationship between people and intelligent systems: how people perceive, interpret, communicate, and interact with technology. We bring human insight into the design, development, evaluation, and practical application of AI-driven solutions.
+We proudly highlight PUC–SP’s [top-rated (5-star ⭐)](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) program in Data Science and Artificial Intelligence (Humanistic AI), the only one in Brazil integrating AI, Ethics, Governance, and Responsible AI in alignment with the EU AI Act.
 
-Our approach places particular emphasis on responsible AI, transparency, explainability, algorithmic accountability, and technology governance. We consider relevant regulatory and data-protection frameworks, including the EU AI Act, Brazil's LGPD, and the GDPR, where applicable.
-
-By combining technical rigor, experimentation, reproducibility, and open-source collaboration, we connect research with practical innovation—turning ideas and complex challenges into meaningful technological solutions.
-
-We are also proud to highlight PUC–SP's Data Science and Artificial Intelligence program, which received a [five-star rating](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) in the 2024 Guia da Faculdade.
-
-Mindful AI Research brings together a growing open-source community of 42+ contributors (community figure to be kept current), connecting people, ideas, and technologies to build solutions that empower people and serve humanity.
+Today, Mindful AI grows as a collaborative organization with 42+ contributors, building solutions aligned with the future of Human-Centered AI.
 
 
 <br><br>
@@ -215,242 +234,92 @@ Mindful AI Research brings together a growing open-source community of 42+ contr
 
 ## [Our Mission]()
 
-To design and develop intelligent technologies that amplify human potential, transform ideas into meaningful solutions, and advance responsible innovation.
+</sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
 
-Our mission is guided by four principles:
-
- <br>
- 
-- [**Ethical Intelligence**](): integrating ethical considerations into the design and development of AI.   <br>
-- [**Responsible Innovation**](): advancing technology with accountability, care, and purpose.   <br>
-- [**Transparency and Fairness**](): promoting systems that are understandable, trustworthy, and equitable.   <br>
-- [**Human-Centered Impact**](): addressing real human needs and considering technology's broader effects on society.
+[-]()  Ethical alignment <br>
+[-]()  Responsible innovation <br>
+[-]()  Transparency and fairness <br>
+[-]()  Positive societal impact 
 
 <br>
 
-</sub>We believe true progress is not only technological, but also **human, ethical, and conscious**..</sub>
+</sub>We believe true progress is not only technological , but [**human**](), [**ethical**](), and [**conscious.**]()</sub>
 
-
-<br>
-
-> [!NOTE]
->
-> *Every project, every model, every line of code moves us closer to a shared vision:*
->
-> **A future where AI serves humanity - Never the other way around.**
-
-
-<br><br>
-
-
-## [Research and Technology Areas]()
-
-Our work spans interconnected areas of research and development:
-
-<br>
-
-### [Artificial Intelligence and Data Science]()
-
-- Machine learning and deep learning
-- Neural networks
-- Generative AI
-- Predictive modeling and analytics
-- Data science and statistical modeling
-- Natural language processing (NLP)
-
-<br>
-
-### [Computer Vision and Geospatial Intelligence]()
-
-- Object detection and image recognition
-- Visual intelligence and image analysis
-- Geospatial data processing
-- Geographic information systems (GIS)
-
-<br>
-
-### [Language Technologies and Conversational AI]()
-
-- Large language models (LLMs)
-- Conversational AI
-- Text generation and summarization
-- Semantic analysis and knowledge synthesis
-- Retrieval-augmented generation (RAG)
-
-<br>
-
-### [Intelligent and Emerging Systems]()
-
-- Intelligent agents and multi-agent systems
-- Autonomous systems and workflow orchestration
-- Blockchain and decentralized technologies
-- Internet of Things (IoT)
-
-
-<br><br>
-
-
-## [Intelligent Applications]()
-
-We explore and develop applications that combine computational intelligence, automation, and human-centered interaction.
-
-### [AI Assistants and Copilots]()
-
-[-]() Conversational tools for coding, research, analysis, and decision support <br>
-[-]() Context-aware interfaces and productivity tools <br>
-[-]() Intelligent information retrieval and knowledge synthesis
-
-<br>
-
-### [Bots and Workflow Automation]()
-
-[-]() Task automation and workflow orchestration <br>
-[-]() Customer service and operational support <br>
-[-]() API integrations and platform connectivity
-
-<br>
-
-
-### [Intelligent Agents and Autonomous Systems]()
-
-[-]() Goal-oriented agents for multi-step tasks <br>
-[-]() Agent-based workflows and orchestration <br>
-[-]() Adaptive systems for dynamic environments 
-
-<br>
-
-### [Predictive and Decision Intelligence]()
-
-[-]() Data-driven forecasting and pattern recognition <br>
-[-]() Predictive modeling and analytical insights <br>
-[-]() Intelligent decision-support applications 
-
-
-<br><br>
-
-## [Responsible AI and Governance]()
-
-We approach [**AI governance by design**](), considering responsibility, transparency, accountability, security, and human oversight throughout the AI lifecycle.
-
-Our work is informed by:
-
-<br>
-
-[-]() Brazil's AI policy and applicable national requirements <br>
-[-]() The European Union AI Act <br>
-[-]() Data-protection frameworks, including Brazil's LGPD and the GDPR <br>
-[-]() International responsible-AI principles and best practices
-
-<br>
-
- *We aim to develop and promote systems that are:*
-
-<br>
-
-- [**Explainable**](): designed to make AI-generated outputs and decisions more understandable. <br>
-- [**Auditable**](): supported by appropriate documentation, evaluation, and accountability. <br>
-- [**Secure**](): developed with attention to security and data protection. <br>
-- [**Fair**](): evaluated for potential bias and unequal impacts. <br>
-- [**Human-centered**](): designed around human needs, values, and meaningful oversight.
-
-<br>
-
-> [!IMPORTANT]
->
-> ***Governance is not a separate afterthought. It is part of how responsible systems are conceived, built, evaluated, and maintained.***
-
-<br><br>
-
-### [Governance, Risk, and Compliance (GRC)]()
-
-Our GRC perspective translates responsible-AI principles into practical considerations, including:
-
-- Risk identification, assessment, and mitigation
-- Regulatory alignment and documentation
-- Monitoring, evaluation, and lifecycle oversight
-- Transparency, explainability, and accountability
-- Evidence-based assessment and reproducible practices
-
-<br>
-
-The objective is to support intelligent systems that can be understood, evaluated, and responsibly managed.
-
-
-<br><br>
-
-
-## [What We Aim to Enable]()
-
-Our research and development seek to help people and organizations:
-
-<br>
-
-- [**Reduce operational friction**]() through process improvement and appropriate automation. <br>
-- [**Improve decision-making**]()  by transforming data into useful insights. <br>
-- [**Coordinate complex workflows**]()  through integrated intelligent systems. <br>
-- [**Enhance productivity**]()  with assistants, copilots, and automation. <br>
-- [**Develop adaptable solutions**]()  that can evolve with changing needs. <br>
-- [**Turn ideas into applications**]()  through experimentation and applied research.
-
-<br><br>
-
-We combine technical capabilities, strategic thinking, and human-centered design to pursue practical value while keeping human judgment and oversight in view.
-
-
-<br><br>
-
-## [Open-Source Approach]()
-
-We believe in **collective intelligence** and the value of open collaboration.
-
-Our approach encourages:
-
-<br>
-
-- **Collaboration** — bringing together different perspectives, skills, and ideas.
-- **Transparency** — making knowledge accessible and supporting reproducible development.
-- **Shared Innovation** — building solutions that can improve through community contributions.
-
-Technology grows stronger when knowledge is shared and innovation is built collectively.
 
 <br><br>
 
 > [!IMPORTANT]
 >
-> 🛸 ***Everyone is welcome to learn, build, contribute, and grow with us***
+>  *Every project, every model, every line of code contributes to a greater mission:*
+>  *Shaping a future where* [***AI Serves Humanity***]() ; [***Never the Opposite***]().
 
 
 <br><br>
 
-## [Our Philosophy]()
 
-Technology is not only engineered; it is also **imagined, experienced, interpreted, and lived**.
+##  [Governance & Responsible AI]()
 
-We explore the intersections of:
+</sub>We embed [**AI Governance by Design**]() into every solution — ensuring that intelligence is developed with responsibility, ethics, and human alignment from the ground up.</sub>
 
-- Human cognition and intelligence
-- Psychology and behavior
-- Semiotics, language, and meaning
-- Ethics and responsibility
-- Human-computer interaction
-- Emerging technologies and human development
+<b><b>
 
-<br>
+[***Our approach is guided by***:]()
 
-
-[At Mindful AI:]()
+[-]()  🇧🇷 Brazilian AI Strategy  <br>
+[-]() 🌍 Global Responsible AI frameworks  <br>
+[-]()  ⚖️ Core ethical principles: fairness, accountability, transparency  <br>
 
 <br>
 
-- **Code is intention.**
-- **Systems are extensions of thought.**
-- **Innovation is a collective endeavor.**
+[***We design systems that are***:]()
+
+[-]()  Explainable  <br>
+[-]()  Auditable  <br>
+[-]()  Secure  <br>
+[-]()  Human-centered and aligned with societal values  <br>
+
 
 <br><br>
 
-> [!IMPORTANT]
-> ***We believe technological progress should strengthen human understanding, encourage collaboration, and remain aligned with the values that make innovation meaningful.***
 
+##  [Governance, Risk & Compliance (GRC)]()
+
+At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
+
+<sub>We operationalize governance through structured risk management, regulatory alignment, and continuous oversight.</sub>
+
+<br>
+
+[***Our framework ensures alignment with:***]()
+
+[-]()  🇧🇷 Alignment with the Brazilian AI Strategy <br>
+[-]()  🇪🇺 EU AI Act  <br>
+[-]()  🔐 Data protection regulations (LGPD/GDPR principles) 
+
+<br>
+
+[***Our approach integrates:***]()
+
+[-]()  Risk assessment and mitigation <br> 
+
+[-]()  Continuous monitoring, auditing, and lifecycle management  <br>
+
+[-]()  Regulatory compliance and documentation practices  <br>
+
+[-]()  Transparency, explainability, and verifiable trustworthiness — ensuring AI systems are interpretable, auditable, aligned with global standards, and grounded in truthful, evidence-based, and reproducible outputs  
+
+<br><br>
+
+## [What We Offer]()
+
+</sub>Mindful AI Assistants provides a complete ecosystem of AI solutions designed to:</sub>
+
+<br>
+
+[-]() Reduce operational costs <br>
+[-]() Improve decision-making accuracy <br>
+[-]() Automate complex workflows <br>
+[-]() Scale intelligent systems responsibly
 
 <br>
 
@@ -461,6 +330,7 @@ We explore the intersections of:
 ### *<p align="center"> One People. One World. One Spirit... [We Are All One](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d)!* 🌎🤍 
 
 
+<br>
 
  <p align="center">
   <a href="https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/ec7cf74f-d626-4160-959c-e73df5a852e2">
@@ -469,31 +339,13 @@ We explore the intersections of:
 </p>
 
 
+<br>
+
 #### <p align="center">  ***TOGETHER WE ARE STRONGER, TOGETHER [WE WILL CHANGE THE WORLD!](https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/665fbed5-68e9-459c-8106-8a9b53bb74e0)*** 🌎
 
+<br>
+
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
-
-
- <br><br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-🚧🚧🚧🚧
-
-
-
-
 
  <br><br>
 
@@ -541,7 +393,7 @@ We explore the intersections of:
 [𖤐]() Transparency <br>
 [𖤐]() Shared innovation
 
-<br>
+<br><br>
 
 
 >[!TIP]
@@ -581,7 +433,7 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 </sub>Every contribution—big or small—helps make this project better. We'd love to hear your ideas and collaborate with you.</sub>
 
-<br>
+<br><br>
 
 ## 🛸 [Get Involved & Spread the Word]()
 
@@ -595,9 +447,9 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 <br>
 
-### 💡 Have an idea?
+### ⚡️ [Have an idea?.***]()
 
-Create an issue and tell us about it.
+[***Create an issue and tell us about it
 
 [**Every idea is welcome, respected, and thoughtfully considered.**]() Whether it's a new feature, an improvement, a bug report, documentation, or simply a different perspective, we'd love to hear from you.
 
@@ -605,22 +457,19 @@ Please use the **`new idea`** label when submitting new suggestions. ⚡
 
 <br>
 
-### 🔭 Ready to contribute?
+### 🔭 [Ready to contribute ?***]()
 
 Fork the repository and submit a pull request.
 
 Before getting started, please read our **[Contribution Guide](https://github.com/Mindful-AI-Assistants/.github/blob/9e7e98f98af07a1d6c4bdeb349e1a9db04f8ed0e/CONTRIBUTING.md)** for contribution guidelines and best practices.
 
-<br>
-
 Together, we can build something meaningful for everyone. 💙
-
 
 
 <br><br>
 
 
-#
+### <p align="center"> <img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17">
 
 
 <br><br>
@@ -741,8 +590,11 @@ Together, we can build something meaningful for everyone. 💙
 <br>
 
 [1.]() Have an idea or suggestion ? 
+
 Create an issue and share it with us. 
 Every idea is welcome, respected, and thoughtfully considered. Together, we can make this project even better.⚡️ (use **new idea label**).  
+
+<br>
 
 
 [2.]() Fork and submit a pull request with your idea; see [Contributions Guide](https://github.com/Mindful-AI-Assistants/.github/blob/9e7e98f98af07a1d6c4bdeb349e1a9db04f8ed0e/CONTRIBUTING.md). ⊹🔭๋
@@ -763,7 +615,7 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 > [!TIP]
 > **Core Contributors**
 >
-> ⟡ [Fabiana ⚡ Campanari]() — Founder · BSc in Human-Centered Data Science & Psychology (PUC-SP) · Researcher in Human-Centered AI & Data Science (PUC-SP) · Software Developer · Designer · Psychologist  
+> ⟡ [Fabiana ⚡ Campanari]() — Founder · BSc in Human-Centered Data Science & Psychology (PUC-SP) · Researcher in Human-Centered AI & Data Science (PUC-SP) · Software Developer · Designer · Psychologist  (PUC-SP)
 >
 > ⟡ [Andson Ribeiro](https://github.com/andsonandreribeiro09) — BSc in Human-Centered Data Science (PUC-SP) · Postgraduate in TIDD — Intelligent Technologies and Digital Design (PUC-SP)
 > 
@@ -780,13 +632,15 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 
 
 > [!NOTE]
-> **CDIA — Human-Centered AI & Data Science (PUC-SP)**
 >
-> ✦ [Prof. Dr. Rooney Ribeiro Albuquerque Coelho](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director  
+> ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/?utm_source=chatgpt.com) — > Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP.
+> 
+> ✦ [**Prof. Dr. Erick Bacconi**](https://www.linkedin.com/in/eric-bacconi-423137/?utm_source=chatgpt.com) — Undergraduate Program Coordinator, Human-Centered AI & Data Science (CDIA), PUC-SP.
 >
-> ✦ [Prof. Dr. Erick Bacconi](https://www.linkedin.com/in/eric-bacconi-423137/) — Coordinator  
->
-> ✦ [Prof. Dr. Daniel Gatti](https://www.linkedin.com/in/dgatti/) — Academic Advisor (TIDD — Intelligent Technologies and Digital Design, PUC-SP)
+> ✦ [**Prof. Dr. Daniel Gatti**](https://www.linkedin.com/in/dgatti/?utm_source=chatgpt.com) — Academic Advisor, Postgraduate Program in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
+> 
+> ✦ [**Prof. Dr. Sandra Bozolan**]() — Professor of Computer Science, Data Science, and Artificial Intelligence; Postdoctoral Researcher in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
+
 
 
 <br><br>
@@ -803,7 +657,6 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 <br>
 
 ### <p align="center"> <img src="https://github.com/user-attachments/assets/9100eed9-ba9b-4c1d-b685-06c66c3b85b1" />
-
 
 <br><br>
 
