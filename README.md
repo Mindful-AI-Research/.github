@@ -321,11 +321,12 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 [-]() Automate complex workflows <br>
 [-]() Scale intelligent systems responsibly
 
-<br>
 
-#
+<br><br>
 
-<br>
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
 
 ### *<p align="center"> One People. One World. One Spirit... [We Are All One](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d)!* 🌎🤍 
 
@@ -347,7 +348,13 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
 
- <br><br>
+
+
+<br><br>
+
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
 
 ## [Core Technologies]()
 
@@ -426,7 +433,13 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 [𖤐]() Systems are extensions of thought <br>
 [𖤐]() Innovation is a collective awakening 
 
+
 <br><br>
+
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
+
 
 
 ## 𖤐 [Contribute]()
@@ -445,7 +458,14 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 [-]()  Contribute code or improvements by submitting a pull request.
 
-<br>
+
+
+<br><br>
+
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
+
 
 ### ⚡️ [Have an idea?.***]()
 
@@ -471,6 +491,10 @@ Together, we can build something meaningful for everyone. 💙
 
 ### <p align="center"> <img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17">
 
+
+<br><br>
+
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
@@ -517,7 +541,11 @@ Together, we can build something meaningful for everyone. 💙
 | [Typical Application]() | Small datasets, recommender | Text classification, spam filtering | Image, speech, NLP | Structured data competitions |
 
 
-<br><br><br><br>
+<br><br>
+
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
 
 
 <p align="center">
@@ -534,8 +562,11 @@ Together, we can build something meaningful for everyone. 💙
 
 
 
+<br><br>
 
-<br><br><br><br><br><br>
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>>
 
 
 
@@ -579,8 +610,11 @@ Together, we can build something meaningful for everyone. 💙
 | [Typical Application]() | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
 
 
+<br><br>
 
- <br><br><br><br>
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
 
 
 ## 𖤐 [Contribution]()
@@ -643,8 +677,11 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 
 
 
-<br><br>
+<br><br><br><br>
 
+ <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
 
 ## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
 
