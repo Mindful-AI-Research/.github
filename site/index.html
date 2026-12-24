@@ -1571,7 +1571,7 @@ addEventListener('pointerdown',function(e){document.documentElement.classList.ad
 addEventListener('pointerover',function(e){hov=e.target.closest&&e.target.closest('a[href],button,[role=button],.card,.pillars article')?1:0},{passive:true});
 document.documentElement.addEventListener('mouseleave',function(){c.style.opacity=0});
 ['wheel','touchmove'].forEach(function(n){addEventListener(n,function(){vel=Math.min(vel+.012,.16);pop()},{passive:true,capture:true})});
-var join=1,clock=0,TE=['#b86e00','#ffc233','#fff8dc'],AZ=['#a3128f','#ff4fd8','#ffe8fb'];
+var join=1,clock=0,TE=['#739400','#c6f432','#f7ffd6'],AZ=['#6366f1','#38bdf8','#e8f8ff'];
 addEventListener('pointerdown',function(){join=0},{passive:true,capture:true});
 function tetra(P,off,C){var ca=Math.cos(ang),sa=Math.sin(ang);
 var Q=P.map(function(p){var X=p[0]*ca+p[2]*sa,Z=p[2]*ca-p[0]*sa,y=p[1]+off,Y=y*.976-Z*.218,f=4/(4-y*.218-Z*.976);return[48+X*22*f,48-Y*22*f,Z]});
