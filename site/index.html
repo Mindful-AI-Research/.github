@@ -1622,11 +1622,11 @@ for(var j=0;j<14;j++){for(var i=0;i<=64;i++)d+=(i?'L':'M')+P(i*6.2832/64,j*6.283
 return '<path class="toro" d="'+d+'"/>'})();
 (function(){var ns='http://www.w3.org/2000/svg',t=document.createElementNS(ns,'svg');t.setAttribute('style','position:absolute;left:-999px;width:200px;height:130px;visibility:hidden');document.body.appendChild(t);
 S=S.map(function(m){t.innerHTML='<g>'+m+'</g>';var b=t.firstChild.getBBox(),k=96/Math.max(b.width,b.height);
-return '<circle class="aro" cx="100" cy="65" r="62"/><g transform="translate(100 65) scale('+k.toFixed(3)+') translate('+(-b.x-b.width/2).toFixed(1)+' '+(-b.y-b.height/2).toFixed(1)+')">'+m+'</g>'});t.remove()})();
+return '<g transform="translate(100 65) scale('+k.toFixed(3)+') translate('+(-b.x-b.width/2).toFixed(1)+' '+(-b.y-b.height/2).toFixed(1)+')">'+m+'</g>'});t.remove()})();
 function flor(){document.querySelectorAll('.pillars article').forEach(function(a,i){var s=a.querySelector('.gf svg');if(s&&!s.querySelector('.flor'))s.innerHTML='<g class="flor">'+S[i%S.length]+'</g>'})}flor();addEventListener('load',flor);setTimeout(flor,800);
 /* Merkaba que acompanha o cursor */
 var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-var c=document.createElement('canvas'),d=Math.min(devicePixelRatio||1,3);c.id='mk';c.setAttribute('aria-hidden','true');var SZ=innerWidth<620?94:120,H=SZ/2;c.width=c.height=SZ*d;c.style.width=c.style.height=SZ+'px';document.body.appendChild(c);
+var c=document.createElement('canvas'),d=Math.min(devicePixelRatio||1,3);c.id='mk';c.setAttribute('aria-hidden','true');var SZ=innerWidth<620?104:134,H=SZ/2;c.width=c.height=SZ*d;c.style.width=c.style.height=SZ+'px';document.body.appendChild(c);
 var g=c.getContext('2d');g.scale(d*SZ/96,d*SZ/96);
 var k=.9428,A=[[0,1,0]];[0,2.0944,4.1888].forEach(function(a){A.push([k*Math.sin(a),-1/3,k*Math.cos(a)])});
 var B=A.map(function(p){return[-p[0],-p[1],-p[2]]});
@@ -1727,4 +1727,17 @@ for(var i=0;i<7;i++){var g=document.createElement('i'),R=Math.random;g.className
 g.style.cssText='left:'+(2+R()*94)+'%;top:'+(2+R()*93)+'%;font-size:'+(7+R()*R()*13).toFixed(1)+'px;color:'+(R()<.45?'#fff':R()<.5?'#9ff5ee':'var(--c)')+';--t:'+(.8+R()*.9).toFixed(2)+'s';
 g.addEventListener('animationend',function(){this.remove()});c.appendChild(g)}}
 document.addEventListener('pointerover',function(e){var c=e.target.closest&&e.target.closest('.card');if(!c||c===alvo)return;alvo=c;clearInterval(timer);timer=setInterval(po,80);po()},{passive:true})})();</script>
+<style>/* símbolos: espaço próprio abaixo do texto, sem aro e mais brilhantes */
+body .pillars article{padding-bottom:128px!important}
+body .pillars article .gf svg{width:172px!important;height:112px!important;right:8px!important;bottom:8px!important;max-width:60%}
+body .pillars article .gf .flor{opacity:.75!important;stroke:#b8f3ff;filter:drop-shadow(0 0 3px rgba(56,189,248,.85))}
+body .pillars article .gf .flor .toro{stroke:#2ff5df;stroke-width:.55}
+body .pillars article .gf .flor:has(.ouro){opacity:.85!important}
+body .pillars article:hover .gf .flor{opacity:1!important;stroke:#fff;filter:drop-shadow(0 0 3px #9ffcff) drop-shadow(0 0 10px #38bdf8)}
+body .pillars article:hover .gf svg{transform:translate(4%,4%) scale(1.14)}
+@media(min-height:560px){html body #intro .ilogo,html body #intro .ilogo svg{height:clamp(46px,9.5vh,100px)!important;max-width:92vw}}</style>
+<style>@media(max-width:620px){html body .hud{left:8px!important;right:auto!important;translate:none!important;transform:none!important;max-width:calc(100vw - 82px)!important;box-sizing:border-box;gap:2px!important;padding-left:6px!important;padding-right:6px!important;overflow-x:auto}
+html body .hud>*{flex-shrink:1;min-width:0}html body .fab{right:10px!important}}</style>
+<style>body .pillars article .gf .flor:has(.ouro){opacity:1!important;filter:brightness(1.35) drop-shadow(0 0 1px #d9fbff) drop-shadow(0 0 5px #38bdf8)}
+body .pillars article:hover .gf .flor:has(.ouro){filter:brightness(1.6) drop-shadow(0 0 3px #9ffcff) drop-shadow(0 0 10px #38bdf8)}</style>
 </body></html>
