@@ -1547,6 +1547,26 @@ S[5]=mo;
 S[6]=L('M100 62C62 42 74 6 100 6C126 6 138 42 100 62M100 54C78 40 84 16 100 16C116 16 122 40 100 54M64 64H136V74H64ZM95 74L92 126H108L105 74');
 S[7]=L(es+'Z')+C(100,68,56);
 S[8]=to;
+/* grafismos: mesma moldura, mesmo tamanho e mesma espessura de linha */
+function curva(n,fn){var d='';for(var i=0;i<=n;i++){var p=fn(i/n),t=1.05;d+=(i?'L':'M')+(100+p[0]).toFixed(1)+' '+(65+p[1]*Math.cos(t)-p[2]*Math.sin(t)).toFixed(1)}return L(d)}
+/* fita maciça: as partes de trás ficam escondidas, só as bordas aparecem */
+var mob=(function(){var N=160,q=[],t=1.0;function P(u,v){var k=46+v*Math.cos(u/2),g=u+1.5708,x=k*Math.cos(g),y=k*Math.sin(g),z=v*Math.sin(u/2);return[(100+x).toFixed(1),(65+y*Math.cos(t)-z*Math.sin(t)).toFixed(1),y*Math.sin(t)+z*Math.cos(t)]}
+for(var i=0;i<N;i++){var u=i*6.2832/N,w=(i+1)*6.2832/N,a=P(u,-19),b=P(w,-19),c=P(w,19),d=P(u,19);q.push([a[2]+b[2]+c[2]+d[2],a,b,c,d])}
+q.sort(function(m,n){return m[0]-n[0]});
+return q.map(function(f){var a=f[1],b=f[2],c=f[3],d=f[4],p=function(e){return e[0]+' '+e[1]};return '<path style="fill:#061120;stroke:#061120" d="M'+p(a)+'L'+p(b)+'L'+p(c)+'L'+p(d)+'Z"/><path d="M'+p(a)+'L'+p(b)+'M'+p(d)+'L'+p(c)+'"/>'}).join('')})();
+var rosca='M38 66C38 40 66 24 100 24C134 24 162 40 162 66C162 90 134 106 100 106C66 106 38 90 38 66ZM72 57C78 82 122 82 128 57M77 65C86 49 114 49 123 65M46 66C48 80 58 72 64 82C70 94 80 82 90 90C100 98 108 86 118 90C130 94 132 80 142 80C150 80 154 72 154 64';
+/* alfa matemático e ômega */
+S[1]=L('M94 49C85 70 74 84 61 84C50 84 44 76 44 65C44 54 51 46 61 46C74 46 82 70 94 83M108 84H120C113 78 108 70 108 62C108 51 116 44 127 44C138 44 146 51 146 62C146 70 141 78 134 84H146');
+/* rede simples: hexágono e sete nós */
+var hx='',nos=C(100,65,7);for(var i=0;i<6;i++){var an=i*1.0472-1.5708,px=100+44*Math.cos(an),py=65+44*Math.sin(an);hx+=(i?'L':'M')+px.toFixed(1)+' '+py.toFixed(1);nos+=C(px,py,5)+L('M'+(100+7*Math.cos(an)).toFixed(1)+' '+(65+7*Math.sin(an)).toFixed(1)+'L'+(100+39*Math.cos(an)).toFixed(1)+' '+(65+39*Math.sin(an)).toFixed(1))}
+S[3]=L(hx+'Z')+nos;
+S[5]=mob;
+S[7]=L(es+'Z');
+/* toro em forma de rosquinha */
+S[8]=L(rosca);
+(function(){var ns='http://www.w3.org/2000/svg',t=document.createElementNS(ns,'svg');t.setAttribute('style','position:absolute;left:-999px;width:200px;height:130px;visibility:hidden');document.body.appendChild(t);
+S=S.map(function(m){t.innerHTML='<g>'+m+'</g>';var b=t.firstChild.getBBox(),k=96/Math.max(b.width,b.height);
+return '<circle class="aro" cx="100" cy="65" r="62"/><g transform="translate(100 65) scale('+k.toFixed(3)+') translate('+(-b.x-b.width/2).toFixed(1)+' '+(-b.y-b.height/2).toFixed(1)+')">'+m+'</g>'});t.remove()})();
 function flor(){document.querySelectorAll('.pillars article').forEach(function(a,i){var s=a.querySelector('.gf svg');if(s&&!s.querySelector('.flor'))s.innerHTML='<g class="flor">'+S[i%S.length]+'</g>'})}flor();addEventListener('load',flor);setTimeout(flor,800);
 /* Merkaba que acompanha o cursor */
 var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -1587,4 +1607,15 @@ g.clearRect(0,0,96,96);g.lineCap='round';
 tetra(A,off,TE);tetra(B,-off,AZ);
 if(r>0&&r<1){g.globalAlpha=1-r;g.strokeStyle=g.shadowColor='#bffcff';g.lineWidth=1;g.shadowBlur=12;g.beginPath();g.arc(48,48,12+r*32,0,6.2832);g.stroke();g.globalAlpha=1}
 requestAnimationFrame(frame)}
-requestAnimationFrame(frame)})();</script></body></html>
+requestAnimationFrame(frame)})();</script><style>/* grafismos que saem do card */
+.pillars article,.pillars article .gf{overflow:visible!important}
+.pillars article .gf svg{right:2%!important;bottom:2%!important;width:56%!important;transform-origin:60% 60%;transition:transform .6s cubic-bezier(.2,.8,.2,1),translate .6s}
+.pillars article .gf .flor{fill:none!important;stroke:#a9d8ff;stroke-width:1;opacity:.2!important;transition:opacity .5s,stroke .5s,filter .5s}
+.pillars article .gf .flor *{vector-effect:non-scaling-stroke;fill:none}
+.pillars article .gf .flor .aro{opacity:.45}
+.pillars article:hover{z-index:5}
+.pillars article:hover .gf svg{transform:translate(16%,9%) scale(1.18)}
+.pillars article:hover .gf .flor{stroke:#d9fbff;opacity:.95!important;filter:drop-shadow(0 0 2px #7ff0ff) drop-shadow(0 0 8px #38bdf8)}
+@media(hover:none){.pillars article .gf .flor{opacity:.3!important}}
+@media(prefers-reduced-motion:reduce){.pillars article:hover .gf svg{transform:none}}
+</style></body></html>
