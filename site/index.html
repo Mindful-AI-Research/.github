@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MindFul AI: Research &amp; Consulting</title>
@@ -1579,7 +1580,7 @@ var nd=[[100,5],[130,22],[70,22],[130,52],[70,52],[100,66],[130,92],[70,92],[100
 function P(d){return '<path class="lz" pathLength="1" d="'+d+'"/>'}
 function K(p){return p.split(' ').map(function(q){q=q.split(',');return '<circle class="nz" cx="'+q[0]+'" cy="'+q[1]+'" r="2"/>'}).join('')}
 function O(x,y,r){return 'M'+(x-r)+' '+y+'a'+r+' '+r+' 0 1 0 '+2*r+' 0a'+r+' '+r+' 0 1 0 '+(-2*r)+' 0'}
-function T(){var d='',R=24,e=.24,i,j;function p(u,w){var k=R*(1+Math.cos(w)),y=k*Math.sin(u),z=R*Math.sin(w);return(50+k*Math.cos(u)).toFixed(1)+' '+(50+y*Math.sin(e)-z*Math.cos(e)).toFixed(1)}
+function T(){var d='',R=24.5,e=.44,i,j;function p(u,w){var k=R*(1+Math.cos(w)),y=k*Math.sin(u),z=R*Math.sin(w);return(50+k*Math.cos(u)).toFixed(1)+' '+(50+y*Math.sin(e)-z*Math.cos(e)).toFixed(1)}
 for(i=0;i<18;i++)for(j=0;j<=36;j++)d+=(j?'L':'M')+p(i*.34907,j*.17453);
 for(j=0;j<10;j++)for(i=0;i<=48;i++)d+=(i?'L':'M')+p(i*.1309,j*.6283+.31);return d}
 var seed=O(50,50,22);for(var i=0;i<6;i++)seed+=O(+(50+22*Math.cos(i*1.0472)).toFixed(1),+(50+22*Math.sin(i*1.0472)).toFixed(1),22);
@@ -1868,4 +1869,11 @@ html body .pillars article:is(:hover,:focus-visible) .gf{z-index:3}
 html body .pillars article:is(:hover,:focus-visible) .gf svg{scale:1.38!important;translate:-50% 12px!important;filter:drop-shadow(0 0 6px #a8dcff) drop-shadow(0 0 18px #008cff) drop-shadow(0 18px 10px rgba(0,0,0,.85))!important}
 html body .pillars article:is(:hover,:focus-visible) #gv{scale:1.55!important;translate:-50% 12px!important;z-index:2}
 @media(prefers-reduced-motion:reduce){html body .pillars article:is(:hover,:focus-visible) .gf svg{scale:1.1!important;translate:-50% 0!important}}</style>
+<style>/* torus em destaque */
+html body .pillars article:nth-child(9){padding-bottom:240px!important}
+html body .pillars article:nth-child(9) .gf svg{width:250px!important;height:250px!important;max-width:96%!important;bottom:0!important}
+html body .pillars article:nth-child(9) #gv{width:220px!important;height:220px!important;bottom:15px!important}
+html body .pillars article:nth-child(9) .gf .flor .toro.toro{stroke-width:.35!important;stroke:#a8dcff!important}
+html body .pillars article:nth-child(9):is(:hover,:focus-visible) .gf svg{scale:1.18!important;translate:-50% 8px!important}
+html body .pillars article:nth-child(9):is(:hover,:focus-visible) #gv{scale:1.3!important}</style>
 </body></html>
