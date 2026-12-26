@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sons da estrela e da lótus</title>
+<meta name="claude:search" content="Página para ouvir e comparar seis sons curtos, três para uma estrela e três para uma lótus, gerados no navegador. Fundo escuro azul, botões com detalhe verde-limão e controle de volume.">
+<style>
+:root{color-scheme:dark;--bg:#03101f;--fg:#e4f4ff;--card:#082140;--line:#3f8cff;--lima:#c6f432;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:460px;margin:auto;padding:24px 18px}
+h1{font-size:1.35rem}h2{font-size:1rem;color:var(--lima);margin:24px 0 8px}
+button{display:block;width:100%;margin:8px 0;padding:14px;text-align:left;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;cursor:pointer}
+button:hover,button:focus-visible,button.on{box-shadow:inset 0 -3px 0 var(--lima)}
+input{width:100%;accent-color:var(--lima)}
+</style>
+</head>
+<body>
+<main>
+<h1>Toque para ouvir</h1>
+<label>Volume <input id="v" type="range" min="0" max="100" value="70"></label>
+<h2>Estrela (repositórios)</h2>
+<div id="e"></div>
+<h2>Lótus (links)</h2>
+<div id="l"></div>
+</main>
+<script>
+var ac,saida;
+function tom(f,quando,dur,vol,ataque,ate){
+  var t=ac.currentTime+quando,o=ac.createOscillator(),g=ac.createGain();
+  o.frequency.setValueAtTime(f,t);
+  if(ate)o.frequency.exponentialRampToValueAtTime(ate,t+dur*.6);
+  g.gain.setValueAtTime(.0001,t);
+  g.gain.exponentialRampToValueAtTime(vol,t+(ataque||.008));
+  g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+  o.connect(g);g.connect(saida);o.start(t);o.stop(t+dur+.05);
+}
+var sons={
+e:[
+ ['Sino de cristal (está no site)',function(){[[1568,1],[2349,.55],[3729,.25]].forEach(function(n){tom(n[0],0,1.4,.16*n[1])});tom(1568,.23,.9,.05);tom(2349,.23,.9,.02)}],
+ ['Poeira de estrelas',function(){[1319,1568,1760,2093,2349,2637,3136,3520].forEach(function(f,i){tom(f,i*.07,.6,.08)})}],
+ ['Sinal cósmico',function(){tom(330,0,1.1,.16,.05,1320);tom(495,.08,1,.07,.05,1980)}]
+],
+l:[
+ ['Taça tibetana (está no site)',function(){[[196,1],[196.9,.7],[540,.35],[1010,.14]].forEach(function(n){tom(n[0],0,2.6,.22*n[1],.06)})}],
+ ['Harpa que desabrocha',function(){[392,494,587,784].forEach(function(f,i){tom(f,i*.16,1.5,.16);tom(f*2,i*.16,.8,.04)})}],
+ ['Gota d’água com eco',function(){[0,.28,.56].forEach(function(q,i){tom(620,q,.35,.22/(i*2+1),.01,1250)})}]
+]};
+Object.keys(sons).forEach(function(k){sons[k].forEach(function(s){
+  var b=document.createElement('button');b.type='button';b.textContent='▶  '+s[0];
+  b.onclick=function(){
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(!ac){ac=new AC();saida=ac.createGain();saida.connect(ac.destination)}
+    ac.resume();saida.gain.value=document.getElementById('v').value/100;
+    document.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    s[1]();
+  };
+  document.getElementById(k).appendChild(b);
+})});
+</script>
+</body>
+</html>
