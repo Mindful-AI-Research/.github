@@ -2001,9 +2001,14 @@ function W(t){return 1.6+6.6*Math.pow(t,.55)}
 for(i=0;i<=N;i++){var t=i/N,a=a0+(a1-a0)*t;out.push(P(a,R+W(t)/2));inn.push(P(a,R-W(t)/2))}
 var body='M'+out.join('L')+'L'+inn.slice().reverse().join('L')+'Z';
 function H(l){return 'M'+l.map(function(q){return P(q[0],q[1])}).join('L')}
-d.push(body,H([[3.95,44.1],[4.08,45.8],[4.2,46.6],[4.36,44.8],[4.52,43],[4.61,41.6],[4.54,40.6],[4.36,40.8],[4.18,39.6],[4.06,39]]),
-H([[3.95,35.9],[4.1,34.8],[4.28,35.6],[4.5,36.8],[4.3,37.8],[4.06,39]]),H([[4.5,36.8],[4.6,35.4]]),H([[4.12,42.6],[4.3,43.6],[4.46,42]]));
-var e=P(4.2,43.4).split(' ');d.push('M'+(+e[0]-1.2)+' '+e[1]+'a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0');
+/* cabeça de serpente: s = comprimento, n = largura; curvas suaves */
+function S(l,fecha){var o=[];for(var i=0;i<l.length-1;i++){var p0=l[i-1]||l[i],p1=l[i],p2=l[i+1],p3=l[i+2]||p2;for(var k=0;k<6;k++){var u=k/6,v=[0,1].map(function(c){return .5*(2*p1[c]+(p2[c]-p0[c])*u+(2*p0[c]-5*p1[c]+4*p2[c]-p3[c])*u*u+(3*p1[c]-p0[c]-3*p2[c]+p3[c])*u*u*u)});o.push(v)}}o.push(l[l.length-1]);return 'M'+o.map(function(q){return P(3.95+q[0]/R,R+q[1])}).join('L')+(fecha?'Z':'')}
+var topo=[[0,3.9],[4,6.4],[9,7.4],[14,6.4],[19,4.8],[23,3.8],[25.6,2.2],[25,.8],[19,0],[12,-1],[7,-1.8]],
+baixo=[[7,-1.8],[13,-3],[19,-3.4],[23,-3.2],[22,-4.6],[16,-5.6],[9,-6.6],[4,-5.6],[0,-4]];
+d.push(body,S(topo),S(baixo));
+d.push(S([[10.6,3.4],[13,4.9],[15.8,3.6],[13.2,2.4],[10.6,3.4]]),S([[13.3,4.5],[13.2,2.8]]));/* olho com pupila em fenda */
+d.push(S([[9,5.6],[13,6],[17,4.6]]),S([[22.2,2.8],[23.2,2.5]]),S([[4,2.6],[6,.4],[4.6,-2.6]]));/* arcada, narina, bochecha */
+body+=S(topo.concat(baixo.slice(1)),1);
 /* trilhas de circuito ao longo do corpo */
 [[.08,.3,-.2,.14],[.24,.52,.18,-.16],[.46,.7,-.18,.2],[.62,.86,.22,-.08],[.78,.97,-.14,.18],[.14,.42,.26,.02]].forEach(function(s){var l=[],k,n=14;for(k=0;k<=n;k++){var t=s[0]+(s[1]-s[0])*k/n,o=k<6?s[2]:k<8?(s[2]+s[3])/2:s[3];l.push([a0+(a1-a0)*t,R+W(t)*o])}d.push(H(l));var q=P(l[n][0],l[n][1]).split(' ');d.push('M'+(+q[0]-.6)+' '+q[1]+'a.6 .6 0 1 0 1.2 0a.6 .6 0 1 0 -1.2 0')});
 return {body:body,d:d}})();
@@ -2030,6 +2035,7 @@ if(n===5){g.globalAlpha=.6;g.fill(new Path2D(snake.body))}else{g.globalAlpha=.13
 var gr=g.createLinearGradient(mx-R,my-R,mx+R,my+R),gl=(t*.45)%1;gr.addColorStop(0,'#3f8cff');gr.addColorStop(Math.max(.01,gl-.12),'#55a8ff');gr.addColorStop(Math.min(.99,Math.max(.02,gl)),'#ffffff');gr.addColorStop(Math.min(1,gl+.1),'#c6f432');gr.addColorStop(Math.min(1,gl+.24),'#8f95f5');gr.addColorStop(1,'#cfd3e6');
 g.strokeStyle=gr;g.shadowColor='#1f7dff';g.shadowBlur=9;g.lineWidth=4.6/S;
 parts.forEach(function(q,i){var b=Math.max(0,Math.min(1,(t-i/parts.length*1.4)/.8));if(!b)return;g.setLineDash([q.L*b,q.L]);g.stroke(q.p)});
+if(!rm&&t>2.3&&t<3.5){var u=(t-2.3)/1.2,x=mx-R*1.8+u*R*3.6,lz=g.createLinearGradient(x-R*.45,my-R*.2,x+R*.45,my+R*.2);lz.addColorStop(0,'rgba(255,255,255,0)');lz.addColorStop(.35,'rgba(120,190,255,.7)');lz.addColorStop(.5,'rgba(255,255,255,1)');lz.addColorStop(.62,'rgba(198,244,50,.7)');lz.addColorStop(1,'rgba(255,255,255,0)');g.setLineDash([]);g.shadowBlur=0;g.fillStyle=g.strokeStyle=lz;g.lineWidth=7/S;g.globalAlpha=.4;if(n===5)g.fill(new Path2D(snake.body));else parts.forEach(function(q){g.fill(q.p)});g.globalAlpha=1;parts.forEach(function(q){g.stroke(q.p)})}
 g.shadowColor=g.strokeStyle='#c6f432';g.lineWidth=6/S;if(t>2&&!rm){var q0=parts[Math.floor(t/1.4)%parts.length];g.setLineDash([.1,q0.L*2]);g.lineDashOffset=-((t/1.4)%1)*q0.L;g.stroke(q0.p);g.lineDashOffset=0}g.setLineDash([]);g.shadowColor='#c6f432';g.shadowBlur=14;g.fillStyle='rgba(216,255,74,'+e+')';hull.forEach(function(q,i){if(i%2)return;g.beginPath();g.arc(q[0],q[1],(3.6+1.4*Math.sin(t*3+i))/S,0,6.2832);g.fill()});g.beginPath();g.arc(mx,my,4.5/S*(1+.25*Math.sin(t*4)),0,6.2832);g.fill();
 if(!rm){cv.style.transform='perspective(560px) translateY('+((1-e)*-70+sh*5)+'px) rotateY('+((sw*5+(sx+=(px-sx)*.28)*92)*e)+'deg) rotateX('+((6+sh*3-(sy+=(py-sy)*.28)*68)*e)+'deg) translate('+(sx*46*e)+'px,'+(sy*30*e)+'px)';raf=requestAnimationFrame(frame)}})()}
 function off(){cancelAnimationFrame(raf);if(cv)cv.remove();cv=null;c.classList.remove('des')}
