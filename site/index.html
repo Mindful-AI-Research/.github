@@ -1278,7 +1278,7 @@ list.forEach(function(x){var e=x[0],g=x[2],h=g?g.H:e.offsetHeight,t=ab(e),y;if(e
 if(max>0&&max-out[out.length-1]>24)out.push(max);return out}
 function upd(){var y=scrollY,max=document.documentElement.scrollHeight-document.body.clientHeight,pc=max>0?y/max:0;$("tlf").style.width=(pc*100)+"%";var p=P(),k=0;p.forEach(function(v,i){if(v<=y+24)k=i});if(max>0&&y>=max-4)k=p.length-1;cur=k;$("rc").style.strokeDashoffset=C*(1-k/Math.max(1,p.length-1));$("rt").textContent=k+1;$("bp").disabled=y<=4;$("bn").disabled=max<=0||y>=max-4}
 function base(){return dest!==null&&Date.now()-dt<1100?dest:scrollY}
-function step(d){if(d>0&&window.__qNext&&window.__qNext())return;var p=P(),y=base(),t=null;if(d>0){for(var i=0;i<p.length;i++)if(p[i]>y+24){t=p[i];break}}else{for(var j=p.length-1;j>=0;j--)if(p[j]<y-24){t=p[j];break}}if(t===null)return;dest=t;dt=Date.now();scrollTo({top:t,behavior:"smooth"})}
+function step(d){if(d>0&&window.__qNext&&window.__qNext())return;var p=P(),y=base(),t=null;if(d>0){for(var i=0;i<p.length;i++)if(p[i]>y+24){t=p[i];break}}else{for(var j=p.length-1;j>=0;j--)if(p[j]<y-24){t=p[j];break}}if(t===null)return;if(d>0){var bt=document.body.getBoundingClientRect().top,st=document.body.scrollTop;[].forEach.call(document.querySelectorAll('main p,main h2,main h3,main .card,main .pillars article'),function(e){var r=e.getBoundingClientRect(),a=r.top-bt+st;if(r.height&&a<t+14&&a+r.height>t+14&&a-18>y+24)t=a-18})}dest=t;dt=Date.now();scrollTo({top:t,behavior:"smooth"})}
 function go(i){step(i<cur?-1:1)}
 addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);upd();
 $("bp").onclick=function(){step(-1)};$("bn").onclick=function(){step(1)};$("br").onclick=function(){dest=0;dt=Date.now();scrollTo({top:0,behavior:"smooth"})};
@@ -1970,8 +1970,8 @@ window.__qNext=function(){var r=box.getBoundingClientRect();if(document.getEleme
 document.getElementById('s3').addEventListener('click',next);
 if(still())while(next()){}
 /* enquanto faltar frase, o botão ▶ e as setas escrevem a próxima em vez de rolar a página */
-function segura(e){if(step>3)return;var r=box.getBoundingClientRect();if(!r.height||r.top>innerHeight*1.5||r.bottom<-innerHeight*.5)return;var it=document.getElementById('intro');if(it&&it.contains(document.elementFromPoint(innerWidth/2,innerHeight/2)))return;
-e.preventDefault();e.stopImmediatePropagation();box.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(function(){box.scrollIntoView({block:'center',behavior:'smooth'})},900);next();last=Date.now()}
+function segura(e){if(step>3)return;var r=box.getBoundingClientRect();if(!r.height||r.top>innerHeight*.9||r.bottom<innerHeight*.35)return;if(e.type==='keydown'&&/Left|Up/.test(e.key))return;var it=document.getElementById('intro');if(it&&it.contains(document.elementFromPoint(innerWidth/2,innerHeight/2)))return;
+e.preventDefault();e.stopImmediatePropagation();box.scrollIntoView({block:'center',behavior:'smooth'});next();last=Date.now()}
 window.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#bn'))segura(e)},true);
 window.addEventListener('keydown',function(e){if(/^(ArrowRight|ArrowDown|PageDown| )$/.test(e.key)&&!/INPUT|TEXTAREA/.test(e.target.tagName))segura(e)},true);
 var last=0;document.getElementById('s3').addEventListener('click',function(){last=Date.now()});
@@ -2061,9 +2061,6 @@ setInterval(function(){var t=document.getElementById('intro'),on=t&&getComputedS
 <script>(function(){
 /* 1) ao avançar com ▶ ◀ ou setas, nenhum bloco aparece cortado */
 var pag=false,t,ajustes=0;function marca(){if(!pag)return;var b=document.body.getBoundingClientRect(),top=b.top,bot=top+document.body.clientHeight;
-/* bloco cortado no topo: recua um pouco para mostrá-lo inteiro */
-var falta=0;document.querySelectorAll('main p,main h1,main h2,main h3,main .card,main .pillars article').forEach(function(e){var r=e.getBoundingClientRect();if(r.height&&r.height<(bot-top)*.9&&r.top<top+4&&r.bottom>top+4&&!e.closest('.cortado')){var d=top+18-r.top;if(d<(bot-top)*.35)falta=Math.max(falta,d)}});
-if(falta>6&&ajustes<2){ajustes++;document.body.scrollBy({top:-falta,behavior:'smooth'});clearTimeout(t);t=setTimeout(marca,600);return}
 document.querySelectorAll('main p,main h1,main h2,main h3,main .card,main .pillars article').forEach(function(e){var r=e.getBoundingClientRect();if(!r.height||r.height>(bot-top)*.92){e.classList.remove('cortado');return}
 var fora=(r.top<top-3&&r.bottom>top)||(r.bottom>bot+3&&r.top<bot);e.classList.toggle('cortado',fora)})}
 function liga(){pag=true;ajustes=0;clearTimeout(t);[900,1500,2200].forEach(function(ms){setTimeout(marca,ms)})}
