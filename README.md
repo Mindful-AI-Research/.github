@@ -712,11 +712,13 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 
 <br>
 
- <p align="center">
-  <sub>
-    © 2027 Mindful AI Research / Fabiana Campanari. <strong>All rights reserved.</strong><br>
-    This repository is public for viewing only. No code, design, text or media may be copied, modified, distributed or reused without prior written permission.<br>
-    Third-party materials remain the property of their respective owners.<br>
-    <a href="LICENSE.md">License</a> · <a href="LICENSE.pt-BR.md">Licença (PT-BR)</a> · Contact: <a href="mailto:fabicampanari@proton.me">fabicampanari@proton.me</a>
-  </sub>
-</p>
+
+## License
+
+Copyright © 2027 Mindful AI Research / Fabiana Campanari. **All rights reserved.**
+
+This repository is public for viewing only. No part of it may be copied, modified, distributed or used to create derivative works without prior written permission. Third-party materials belong to their respective owners.
+
+Contact: mindful-ai-lab@proton.me · [Português](https://github.com/Mindful-AI-Research/.github/blob/2271fefe9fec3388bc4f5360f7643baa7efaeccb/LICENSE.pt-BR.md)
+ 
+
