@@ -471,7 +471,7 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 <br><br>
 
-## 🛸 [Get Involved & Spread the Word]()
+## 🛸 [***Get Involved & Spread the Word***]()
 
 </sub>Ready to join the Mindful AI ecosystem? Here are a few ways you can help:</sub>
 
@@ -483,17 +483,10 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 <br>
 
-### ⚡️ [Have an idea?.***]()
-
-[***Create an issue and tell us about it
-
-[**Every idea is welcome, respected, and thoughtfully considered.**]() Whether it's a new feature, an improvement, a bug report, documentation, or simply a different perspective, we'd love to hear from you.
-
-Please use the **`new idea`** label when submitting new suggestions. ⚡
 
 <br>
 
-### 🔭 [Ready to contribute ?***]()
+### ⚡️ [***Ready to contribute ?***]()
 
 Fork the repository and submit a pull request.
 
@@ -615,25 +608,6 @@ Together, we can build something meaningful for everyone. 💙
 | [Typical Application]() | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
 
 
-
- <br><br><br><br>
-
-
-## 𖤐 [Contribution]()
-
-</sub>You can contribute in two ways:</sub>  
-
-<br>
-
-[1.]() Have an idea or suggestion ? 
-
-Create an issue and share it with us. 
-Every idea is welcome, respected, and thoughtfully considered. Together, we can make this project even better.⚡️ (use **new idea label**).  
-
-<br>
-
-
-[2.]() Fork and submit a pull request with your idea; see [Contributions Guide](https://github.com/Mindful-AI-Assistants/.github/blob/9e7e98f98af07a1d6c4bdeb349e1a9db04f8ed0e/CONTRIBUTING.md). ⊹🔭๋
 
 
 <br><br>
