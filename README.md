@@ -705,11 +705,7 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 <p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
   
 
-<br>
-  
-#
-
-<br>
+<br><br>
 
 ## License
 
