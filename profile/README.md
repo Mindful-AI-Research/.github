@@ -165,6 +165,34 @@ $$
 \color{#C6F432}{\textbf{another.}}
 $$
 
+--
+
+$$
+\Large
+\color{#A6E22E}{\textbf{We}}\space
+\color{#AEE82F}{\textbf{are}}\space
+\color{#B6EC30}{\textbf{teaching}}\space
+\color{#BEF031}{\textbf{machines}}\space
+\color{#C6F432}{\textbf{to}}\space
+\color{#CCF647}{\textbf{see.}}
+$$
+
+$$
+\Large
+\color{#D2F75C}{\textbf{May}}\space
+\color{#D8F971}{\textbf{we}}\space
+\color{#DEFA86}{\textbf{never}}\space
+\color{#E4FC9A}{\textbf{forget}}\space
+\color{#DEFA86}{\textbf{how}}\space
+\color{#D8F971}{\textbf{to}}\space
+\color{#D2F75C}{\textbf{look}}\space
+\color{#CCF647}{\textbf{at}}\space
+\color{#C6F432}{\textbf{one}}\space
+\color{#BEF031}{\textbf{another.}}
+$$
+
+
+--
 
 $$
 \Huge{
