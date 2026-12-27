@@ -43,6 +43,22 @@
 ### <p align="center">Where Human Insight and Intelligent Technology [Converge](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d). 
 
 #### <p align="center"> ***Advancing Human-Centered AI, Data Science, Intelligent Systems, and Responsible Innovation***.</p>
+
+<br>
+
+$$
+\Huge
+\color{#0057D9}\Phi^+
+\color{#1265DA}\rangle
+\color{#2474DC}=
+\color{#3583DE}\frac{1}{\sqrt{2}}
+\color{#4692E0}\left(
+\color{#579FE1}|00\rangle
+\color{#67ABE0}+
+\color{#76B6DF}|11\rangle
+\color{#83C0DD}\right)
+$$
+
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀✦⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
 
   　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. ⠀⠀⠀
@@ -115,38 +131,58 @@ $$
 }
 $$
 
-
+　　　　　
+. ⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　           　* 　　　　　　　　.　　　ﾟ 
 
 ###### <p align="center">  𖤐 *Leonardo da Vinci (April 15, 1452 – May 2, 1519)*   𖤐
  
-
 ⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　           　* 　　　　　　　　.　　　ﾟ .　　　　　. 　　　　　　　　* ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀　　　* ⠀⠀⠀.　　　　　　　. ⠀⠀⠀⠀
-⠀⠀⠀⠀　　⠀⠀⠀.　　　　　　　　　　  ⠀⠀⠀⠀　　. 　　　　　　　　　    　                .       　　* ⠀⠀⠀.　　　　　. ⠀⠀⠀
+⠀
 
-<br>
-
-$$
-\Huge
-\color{#0057D9}\Phi^+
-\color{#1265DA}\rangle
-\color{#2474DC}=
-\color{#3583DE}\frac{1}{\sqrt{2}}
-\color{#4692E0}\left(
-\color{#579FE1}|00\rangle
-\color{#67ABE0}+
-\color{#76B6DF}|11\rangle
-\color{#83C0DD}\right)
-$$
+#### <p align="center"> <sub>    [𝛂](https://github.com/user-attachments/assets/16c7b9ad-5cab-46aa-b096-2c0cbd7b7d7b) ———⋅⋆ [♂️](https://github.com/user-attachments/assets/1dc90875-ea1a-47e3-a24d-550738723bda)⋅⋆  —— [𓋹](https://github.com/user-attachments/assets/bc8fa49e-701e-438b-a88a-77a3914bfbb6) —— ⋅⋆[♀️](https://github.com/user-attachments/assets/ac2bbc8b-72ab-44b3-9979-0e5a0cf559e9)⋅⋆  ——— [Ω](https://github.com/user-attachments/assets/aaa05f34-97ae-4dc2-bd68-a1179a29bc7b) </sub>
+#### <p align="center"> <sub>  [✠]() Lo Ringraziamo [Da Vinci ](https://github.com/user-attachments/assets/b172e8b1-86f9-4003-9945-b60e4926e6a7) ! [✠](https://github.com/user-attachments/assets/15d99c3e-a1fa-4bbf-afc7-420398fdca4c) </sub>
+<!-- ========= END DA VINCI  REF ========= -->
 
  　✦⠀　　　　　,　　　　　　　.　　　　    　       　. 　　　                  　　　　,　　　　　         　　.　　　　　.     　　　　,　　　　　　　.　　
   
   
-  　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　             　　　　　　　　　* 　　　 　　　　　,　　　　　　　.　　　　　.
-
+  　　. 　　　　　　　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　 　　　　　　* 　　　 　　　　　,　　　　　　　.　　　　　 ⠀⠀⠀⠀　　⠀⠀⠀.　　　　　　　　　　  ⠀⠀⠀⠀　　. 　　　　　　　
   
-#### <p align="center"> <sub>    [𝛂](https://github.com/user-attachments/assets/16c7b9ad-5cab-46aa-b096-2c0cbd7b7d7b) ———⋅⋆ [♂️](https://github.com/user-attachments/assets/1dc90875-ea1a-47e3-a24d-550738723bda)⋅⋆  —— [𓋹](https://github.com/user-attachments/assets/bc8fa49e-701e-438b-a88a-77a3914bfbb6) —— ⋅⋆[♀️](https://github.com/user-attachments/assets/ac2bbc8b-72ab-44b3-9979-0e5a0cf559e9)⋅⋆  ——— [Ω](https://github.com/user-attachments/assets/aaa05f34-97ae-4dc2-bd68-a1179a29bc7b) </sub>
-#### <p align="center"> <sub>  [✠]() Lo Ringraziamo [Da Vinci ](https://github.com/user-attachments/assets/b172e8b1-86f9-4003-9945-b60e4926e6a7) ! [✠](https://github.com/user-attachments/assets/15d99c3e-a1fa-4bbf-afc7-420398fdca4c) </sub>
-<!-- ========= END DA VINCI  REF ========= -->
+$$
+\Huge{
+\color{#00AFAF}{\textbf{We}}
+\space
+\color{#16BFA5}{\textbf{are}}
+\space
+\color{#32CC91}{\textbf{teaching}}
+\space
+\color{#50D77B}{\textbf{machines}}
+\space
+\color{#70E267}{\textbf{to}}
+\space
+\color{#91EB55}{\textbf{see.}}
+\space
+\color{#B0F044}{\textbf{May}}
+\space
+\color{#C9F43D}{\textbf{we}}
+\space
+\color{#D9F64B}{\textbf{never}}
+\space
+\color{#E5F76A}{\textbf{forget}}
+\space
+\color{#D9F64B}{\textbf{how}}
+\space
+\color{#B0F044}{\textbf{to}}
+\space
+\color{#91EB55}{\textbf{look}}
+\space
+\color{#70E267}{\textbf{at}}
+\space
+\color{#50D77B}{\textbf{one}}
+\space
+\color{#16BFA5}{\textbf{another.}}
+}
+$$
 
 
 　　. 　　　　　　　　　    　　　⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀
@@ -321,12 +357,11 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 [-]() Automate complex workflows <br>
 [-]() Scale intelligent systems responsibly
 
+<br>
 
-<br><br>
+#
 
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br>
+<br>
 
 ### *<p align="center"> One People. One World. One Spirit... [We Are All One](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d)!* 🌎🤍 
 
@@ -348,13 +383,7 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
 
-
-
-<br><br>
-
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br>
+ <br><br>
 
 ## [Core Technologies]()
 
@@ -433,13 +462,7 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 [𖤐]() Systems are extensions of thought <br>
 [𖤐]() Innovation is a collective awakening 
 
-
 <br><br>
-
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br>
-
 
 
 ## 𖤐 [Contribute]()
@@ -448,7 +471,7 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 <br><br>
 
-## 🛸 [Get Involved & Spread the Word]()
+## 🛸 [***Get Involved & Spread the Word***]()
 
 </sub>Ready to join the Mindful AI ecosystem? Here are a few ways you can help:</sub>
 
@@ -458,26 +481,12 @@ Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Exp
 
 [-]()  Contribute code or improvements by submitting a pull request.
 
+<br>
 
-
-<br><br>
-
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br>
-
-
-### ⚡️ [Have an idea?.***]()
-
-[***Create an issue and tell us about it
-
-[**Every idea is welcome, respected, and thoughtfully considered.**]() Whether it's a new feature, an improvement, a bug report, documentation, or simply a different perspective, we'd love to hear from you.
-
-Please use the **`new idea`** label when submitting new suggestions. ⚡
 
 <br>
 
-### 🔭 [Ready to contribute ?***]()
+### ⚡️ [***Ready to contribute ?***]()
 
 Fork the repository and submit a pull request.
 
@@ -491,10 +500,6 @@ Together, we can build something meaningful for everyone. 💙
 
 ### <p align="center"> <img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17">
 
-
-<br><br>
-
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
@@ -541,11 +546,7 @@ Together, we can build something meaningful for everyone. 💙
 | [Typical Application]() | Small datasets, recommender | Text classification, spam filtering | Image, speech, NLP | Structured data competitions |
 
 
-<br><br>
-
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br>
+<br><br><br><br>
 
 
 <p align="center">
@@ -562,11 +563,8 @@ Together, we can build something meaningful for everyone. 💙
 
 
 
-<br><br>
 
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br>>
+<br><br><br><br><br><br>
 
 
 
@@ -610,28 +608,6 @@ Together, we can build something meaningful for everyone. 💙
 | [Typical Application]() | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
 
 
-<br><br>
-
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br>
-
-
-## 𖤐 [Contribution]()
-
-</sub>You can contribute in two ways:</sub>  
-
-<br>
-
-[1.]() Have an idea or suggestion ? 
-
-Create an issue and share it with us. 
-Every idea is welcome, respected, and thoughtfully considered. Together, we can make this project even better.⚡️ (use **new idea label**).  
-
-<br>
-
-
-[2.]() Fork and submit a pull request with your idea; see [Contributions Guide](https://github.com/Mindful-AI-Assistants/.github/blob/9e7e98f98af07a1d6c4bdeb349e1a9db04f8ed0e/CONTRIBUTING.md). ⊹🔭๋
 
 
 <br><br>
@@ -677,11 +653,8 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 
 
 
-<br><br><br><br>
-
- <p align="center"> <img src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
 <br><br>
+
 
 ## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
 
@@ -705,11 +678,7 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
 <p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
   
 
-<br><br>
-
-## [License]()
-
-Copyright © 2027 Mindful AI Research / Fabiana Campanari. **All rights reserved.**<br>
-This repository is public for viewing only. No part of it may be copied, modified, distributed or used to create derivative works without prior written permission. Third-party materials belong to their respective owners.<br>
-Contact: [mindful-ai-lab@proton.me](mailto:mindful-ai-lab@proton.me) · [Full license](LICENSE.md) · [Licença em português](LICENSE.pt-BR.md)
-
+  
+#
+ 
+##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Assistants/CDIA-Entrepreneurship-Soft-Skills-PUC-SP/blob/21961c2693169d461c6e05900e3d25e28a292297/LICENSE)
