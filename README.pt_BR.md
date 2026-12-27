@@ -707,5 +707,12 @@ Toda ideia é bem-vinda, respeitada e considerada com atenção. Juntos, podemos
 
   
 #
+
+
+
+## Licença
+
+Copyright © 2026 Mindful AI Research / Fabiana Campanari. **Todos os direitos reservados.**<br>
+Este repositório é público apenas para consulta. Nenhuma parte dele pode ser copiada, modificada, distribuída ou usada para criar obras derivadas sem autorização prévia e por escrito. Materiais de terceiros pertencem aos respectivos titulares.<br>
+Contato: [mindful-ai-lab@proton.me](mailto:mindful-ai-lab@proton.me) · [License in English](LICENSE.md) · [Licença completa](LICENSE.pt-BR.md)
  
-##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Código distribuído sob a  [licença MIT.](https://github.com/Mindful-AI-Assistants/CDIA-Entrepreneurship-Soft-Skills-PUC-SP/blob/21961c2693169d461c6e05900e3d25e28a292297/LICENSE)
