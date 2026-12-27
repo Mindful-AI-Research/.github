@@ -43,6 +43,22 @@
 ### <p align="center">Where Human Insight and Intelligent Technology [Converge](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d). 
 
 #### <p align="center"> ***Advancing Human-Centered AI, Data Science, Intelligent Systems, and Responsible Innovation***.</p>
+
+<br>
+
+$$
+\Huge
+\color{#0057D9}\Phi^+
+\color{#1265DA}\rangle
+\color{#2474DC}=
+\color{#3583DE}\frac{1}{\sqrt{2}}
+\color{#4692E0}\left(
+\color{#579FE1}|00\rangle
+\color{#67ABE0}+
+\color{#76B6DF}|11\rangle
+\color{#83C0DD}\right)
+$$
+
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀✦⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
 
   　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. ⠀⠀⠀
@@ -126,16 +142,39 @@ $$
 <br>
 
 $$
-\Huge
-\color{#0057D9}\Phi^+
-\color{#1265DA}\rangle
-\color{#2474DC}=
-\color{#3583DE}\frac{1}{\sqrt{2}}
-\color{#4692E0}\left(
-\color{#579FE1}|00\rangle
-\color{#67ABE0}+
-\color{#76B6DF}|11\rangle
-\color{#83C0DD}\right)
+\Huge{
+\color{#A6B82A}{\textbf{We}}
+\space
+\color{#B5C52A}{\textbf{are}}
+\space
+\color{#C4D12D}{\textbf{teaching}}
+\space
+\color{#D2DC36}{\textbf{machines}}
+\space
+\color{#DFE343}{\textbf{to}}
+\space
+\color{#E8E94D}{\textbf{see.}}
+\space
+\color{#EEF16A}{\textbf{May}}
+\space
+\color{#F2F47D}{\textbf{we}}
+\space
+\color{#F5F691}{\textbf{never}}
+\space
+\color{#F7F8A5}{\textbf{forget}}
+\space
+\color{#F9FAB8}{\textbf{how}}
+\space
+\color{#FBFBCB}{\textbf{to}}
+\space
+\color{#FFFFD9}{\textbf{look}}
+\space
+\color{#FBFBCB}{\textbf{at}}
+\space
+\color{#F7F8A5}{\textbf{one}}
+\space
+\color{#EEF16A}{\textbf{another.}}
+}
 $$
 
  　✦⠀　　　　　,　　　　　　　.　　　　    　       　. 　　　                  　　　　,　　　　　         　　.　　　　　.     　　　　,　　　　　　　.　　
