@@ -215,6 +215,7 @@ $$
 $$
 
 --
+
 $$
 \Huge{
 \color{#00AFAF}{\textbf{We}}
