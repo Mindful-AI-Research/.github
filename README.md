@@ -708,4 +708,4 @@ Every idea is welcome, respected, and thoughtfully considered. Together, we can 
   
 #
  
-##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Assistants/CDIA-Entrepreneurship-Soft-Skills-PUC-SP/blob/21961c2693169d461c6e05900e3d25e28a292297/LICENSE)
+#### <p align="center">Copyright © 2027 Mindful-AI-Assistants. All rights reserved. Content and code are not released under an open-source license. See the [License](https://github.com/Mindful-AI-Research/.github/blob/c7134eb9c41fc98a6513c1b94cab2066d5775061/LICENSE.md).
