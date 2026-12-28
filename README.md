@@ -258,7 +258,12 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <br><br>
 
-https://github.com/Mindful-AI-Research/.github/blob/43884935337ad90d700e8db769af204150d6efc5/assets/divider.png
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
+
+> [!TIP]
+> Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
 
 <br><br>
 
@@ -268,19 +273,12 @@ https://github.com/Mindful-AI-Research/.github/blob/43884935337ad90d700e8db769af
 
 <br><br>
 
-> [!TIP]
-> Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
-
-
-<br><br>
-
-https://github.com/Mindful-AI-Research/.github/blob/43884935337ad90d700e8db769af204150d6efc5/assets/divider.png
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
 
-
-
+<!-- ===================================== START OVERVIEW ===================================== -->
 ## [Our Mission]()
 
 </sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
