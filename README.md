@@ -267,7 +267,7 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 > [!TIP]
 > Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
 
-<br><br>
+<br>
 
 > [!NOTE]
 > *Every project, every model, every line of code moves us closer to a shared vision:*
