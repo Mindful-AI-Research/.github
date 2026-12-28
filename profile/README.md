@@ -185,14 +185,9 @@ $$
 $$
 
 
-　　. 　　　　　　　　　    　　　⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀
-⠀⠀⠀⠀　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀          　　.                               .　　　　　　　
-⠀⠀　　　　.     　　. 　　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[✦](https://github.com/user-attachments/assets/f2fa0d48-79f3-45b1-9d47-4e120b8cd686)⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
+　　. 　　　　　　　　　    　　　⠀⠀⠀　　　　.     　　. 　　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[✦](https://github.com/user-attachments/assets/f2fa0d48-79f3-45b1-9d47-4e120b8cd686)⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
 
-  　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. 　　　　　.     　　. 　　　　　     　  . 　　˚　⠀　   　　　,　　　　　　　　˚　
-
-　˚　　　　　　　　　　　　　　　　.⠀ 　　　　　　　　　　.　　　　　　　　.
-
+  　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. 　　　　
 <!--   START Reference Readings   -- GRAY SMALL REGULAR-->
 ###### <p align="center">𖤐 *Curated AI Knowledge, Learning & Perspectives* 𖤐
 
@@ -224,10 +219,9 @@ $$
 
 <br>
 
-
-.　　　　.　　　　　　　　　　　　. 　　⠀　  　　　.　                   　.　　                      　ﾟ       .　         　　.　　　　　.   ⠀⠀⠀⠀ 　.　               　　          　             　
-
 ###### <p align="center"> *A visual reflection on digital consciousness and human identity* -  🎶 *Creation by Fabi* 🖤
+
+.　　　　.　　　　　　　　　　　　. 　　⠀　  　　　.　                   　.　　                      　ﾟ       .　                        　　          　             　. 　⠀⠀                                                    　.　　                         .　　　　　　　　　　　　.    　    　　.　　                　ﾟ .　　　　　.   
 
 <!-- ========= START VIDEO ========= -->      
 https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
