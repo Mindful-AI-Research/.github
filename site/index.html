@@ -1921,7 +1921,7 @@ window.__om=function(v){try{ac=ac||new (window.AudioContext||window.webkitAudioC
 var P='M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z';
 document.addEventListener('click',function(e){if(!e.target.closest||!e.target.closest('#cards .card'))return;sino();if(rm)return;
 for(var i=0;i<14;i++){var s=document.createElementNS('http://www.w3.org/2000/svg','svg'),a=i/14*6.283,r=45+Math.random()*60;s.setAttribute('class','xs');s.setAttribute('viewBox','0 0 24 24');
-s.innerHTML='<path d="'+P+'" fill="#2ee0d6"/><path d="M12 0L14.6 9.4L12 12L9.4 9.4ZM0 12L9.4 9.4L12 12L9.4 14.6Z" fill="#e9ffff"/><path d="M24 12L14.6 14.6L12 12ZM12 24L9.4 14.6L12 12Z" fill="'+(i%3?'#1488d8':'#c6f432')+'"/>';
+s.innerHTML='<path d="'+P+'" fill="#2ee0d6"/><path d="M12 0L14.6 9.4L12 12L9.4 9.4ZM0 12L9.4 9.4L12 12L9.4 14.6Z" fill="#e9ffff"/><path d="M24 12L14.6 14.6L12 12ZM12 24L9.4 14.6L12 12Z" fill="'+(i%3?'#19c6c6':'#14a8a8')+'"/>';
 s.style.cssText='left:'+e.clientX+'px;top:'+e.clientY+'px;--z:'+(9+Math.random()*13)+'px;--x:'+Math.cos(a)*r+'px;--y:'+Math.sin(a)*r+'px';document.body.appendChild(s);setTimeout(function(n){n.remove()},1200,s)}},true);
 /* figuras em 3D */
 function poly(m,pts,c,edge){m.f.push({p:pts,c:c,e:edge!==0})}
@@ -2220,4 +2220,21 @@ if(!vistos.has(e)&&dentro>=Math.min(r.height,vh)*.75){vistos.add(e);e.style.setP
 <style>html body .pillars article:not(#a):not(#b):not(.des):is(:hover) .gf svg{scale:1!important;translate:-50% 0!important;animation:none!important;filter:none!important;transform:none!important}html body .pillars article:not(#a):not(#b):not(.des):is(:hover) .gf .flor{animation:none!important;transform:none!important}html body .pillars article:not(#a):not(#b):not(.des):is(:hover) .gf .flor .lz{animation:none!important;stroke-dasharray:none!important}html body .pillars article:not(#a):not(#b):not(.des):is(:hover) .gf .flor .aro{opacity:1!important}</style>
 <script>window.__sobre=function(c,e){var f=c.querySelector('.flor'),s=f&&f.closest('svg');if(!s)return false;var r=s.getBoundingClientRect();return Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2)<Math.max(r.width,r.height)*.55};
 (function(){var ult=0;window.__som=function(){var m=document.getElementById('mus');if(!window.__zen||!m||m.paused||m.muted||m.volume<.03||Date.now()-ult<900)return;ult=Date.now();window.__zen([[528,1],[528.7,.8],[792,.25],[1056,.12]],3.2,.05*m.volume,.5)}})();</script>
+<style>/* degradê da frase, igual ao README */
+html body #intro#intro .lema,html body .msg span[lang]{background-image:linear-gradient(90deg,#00AFAF,#16BFA5 7%,#32CC91 13%,#50D77B 20%,#70E267 27%,#91EB55 33%,#B0F044 40%,#C9F43D 47%,#D9F64B 53%,#E5F76A 60%,#D9F64B 67%,#B0F044 73%,#91EB55 80%,#70E267 87%,#50D77B 93%,#16BFA5)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+html body #intro#intro .lema span{background:inherit;-webkit-background-clip:text;background-clip:text}
+html body .msg b{display:inline;color:inherit;margin:0 0 0 .3em}</style>
+<style>/* frase nas cores do controle de volume */
+html body #intro#intro .lema,html body .msg.msg span[lang]{background-image:linear-gradient(90deg,#2C86F0,#1C9FE6 14%,#22C2DC 28%,#2EE0D6 42%,#C9FFF7 52%,#2EE0D6 62%,#22C2DC 76%,#1C9FE6 88%,#2C86F0)!important}
+html body .msg b{color:inherit}
+/* Show more visível, com o traço lima embaixo */
+html body button.vmais.vmais.vmais.vmais{color:#e9ffff!important;border:1px solid rgba(46,224,214,.55)!important;box-shadow:inset 0 -3px 0 #c6f432!important;background:linear-gradient(160deg,rgba(46,224,214,.18),rgba(4,40,60,.8))!important}
+html body button.vmais.vmais.vmais.vmais:is(:hover,:active,.lm){color:#c6f432!important}
+html body button.vmais.vmais.vmais.vmais *{color:inherit!important}
+/* lótus em teal */
+html body .om-l .lp.lp{stroke:#2ee0d6!important;fill:rgba(46,224,214,.1)!important}
+html body .om-l .lp.lp:nth-child(2n){stroke:#19c6c6!important}
+html body .om-l .lp.lp:nth-child(n+9){stroke:#8ff3e6!important}
+html body .om-l .lt{fill:#d9fffa!important}
+html body .om-g.om-g{background-image:linear-gradient(160deg,#d9fffa,#2ee0d6 45%,#14a8a8)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}</style>
 </body></html>
