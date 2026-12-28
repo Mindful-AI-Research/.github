@@ -1,18 +1,23 @@
 # Licença
 
-Copyright © 2026 Mindful AI Research / Fabiana Campanari.
-**Todos os direitos reservados.**
+**🇧🇷 Português** · [🇬🇧 English](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.md)
 
-Nenhuma parte deste repositório ou site, incluindo código-fonte, design, textos, grafismos, animações e mídias, pode ser copiada, modificada, distribuída, publicada ou usada para criar obras derivadas sem autorização prévia e por escrito da titular dos direitos.
+Copyright © 2026 MindFul AI Research / Fabiana Campanari. Todos os direitos reservados.
 
-Este repositório é público apenas para consulta. A visualização e o fork dentro do GitHub são permitidos somente nos termos dos Termos de Serviço do GitHub; nenhuma outra licença ou direito é concedido.
+## 1. Abrangência
+Esta licença cobre o conteúdo deste repositório: textos, arte (incluindo a arte em ASCII e Unicode), mídias e identidade visual. Os demais repositórios seguem suas próprias licenças.
 
-Materiais de terceiros (fontes, citações, músicas, imagens, vídeos, artigos e livros de outros autores) continuam pertencendo aos respectivos titulares e seguem os termos deles.
+## 2. Restrições
+Nenhuma parte deste conteúdo pode ser copiada, modificada, distribuída ou usada para criar obras derivadas sem autorização prévia por escrito, salvo o permitido pelos Termos de Serviço do GitHub e pela legislação aplicável.
 
-O software e o conteúdo são fornecidos "no estado em que se encontram", sem garantia de qualquer tipo.
+## 3. Contribuições
+Forks feitos para enviar pull requests a este repositório são bem-vindos. Ao enviar uma contribuição, você declara ter o direito de compartilhá-la e autoriza a MindFul AI Research a usá-la, modificá-la e distribuí-la como parte deste projeto.
 
-Em caso de divergência entre as versões em inglês e em português, prevalece a versão em inglês.
+## 4. Materiais de terceiros
+Materiais, nomes e marcas de terceiros pertencem aos respectivos titulares e continuam sujeitos aos seus próprios termos.
 
-Contato: fabicampanari@proton.me
+## 5. Ausência de garantia
+Este conteúdo é fornecido “no estado em que se encontra”, sem garantia de qualquer tipo.
 
-[English version](LICENSE.md)
+## 6. Contato
+Pedidos de autorização: mindful-ai-lab@proton.me
