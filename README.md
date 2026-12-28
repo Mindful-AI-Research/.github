@@ -10,7 +10,7 @@
 　　　　　⠀　　　　⠀　　,
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　 　　⠀　　　⠀.　
  　　˚　　　⠀　⠀  　　,　  <p align="center">  [𝚿](https://github.com/user-attachments/assets/4d29c964-8c36-456e-8a04-68fab9ac710c) *𝑬𝒗𝒆𝒓𝒚 𝒐𝒏𝒆 𝒊𝒔 𝒖𝒏𝒊𝒒𝒖𝒆 𝒊𝒏 𝒕𝒉𝒆𝒊𝒓 𝒐𝒘𝒏 𝒘𝒂𝒚*  .⭒⋅⊹｡
-　　　　　　　　　　　　　.
+　　　　　　　　　　　　　
 　　　　　　*　　⠀  　　　　　　　　　　　　
 
 　　　　.　　　　.　　　⠀
@@ -216,12 +216,14 @@ $$
 ⠀⠀⠀⠀..   　ﾟ                   ⠀⠀⠀⠀.　　　　　　　　　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀       　, 　　　,  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   　                     . 　　˚　⠀　   　　　,　　　　　　　　˚　⠀⠀⠀⠀⠀⠀⠀⠀⠀  .　　　　           　.　　                         　ﾟ .　                        　　          　　. 　⠀⠀                                                                                                   .　　　　　　　　　　　　.       
 
 ### <p align="center"> ✯ **[𝒪𝓃ℯ𝓃ℯ𝓈𝓈 𝒞ℴ𝓃𝓈𝒸𝒾ℴ𝓊𝓈𝓃ℯ𝓈𝓈](https://github.com/user-attachments/assets/a521fe68-b792-49ac-a139-a8a83b7c2be2)** ✯
+
+<br>
+
 ###### <p align="center"> *A visual reflection on digital consciousness and human identity* -  🎶 *Creation by Fabi* 🖤
 
 .　　　　.　　　　　　　　　　　　. 　　⠀　  　　　.　                   　.　　                      　ﾟ       .　                        　　          　             　. 　⠀⠀                                                    　.　　                         .　　　　　　　　　　　　.    　    　　.　　                　ﾟ .　　　　　.   
 
 <!-- ========= START VIDEO ========= -->      
-
 https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 <!-- ========= END VIDEO ========= -->
 
@@ -241,29 +243,27 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 <br><br><br>
 
 <!-- ========= START ABOUT US ========= -->
-## [About Us]()
+## About Us
 
-𖤐 [**Mindful AI**]()  is an open-source organization born from a vision: to integrate technology, human consciousness, and ethical intelligence into a new paradigm of innovation.
+**MindFul AI Research** is an independent research and innovation lab advancing **human-centered artificial intelligence** through applied research, technological development, interdisciplinary collaboration and responsible innovation.
 
-Founded by 👩🏻‍🚀 [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari); designer, software developer, psychologist, and researcher in Data Science and Humanistic AI, currently pursuing her fourth undergraduate degree at PUC–SP (Pontifícia Universidade Católica de São Paulo).
+Founded by [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari), a multidisciplinary professional with academic backgrounds in Design, Software Development and Psychology, currently pursuing undergraduate studies in Data Science and Artificial Intelligence at PUC-SP (Pontifícia Universidade Católica de São Paulo).
 
-Her multidisciplinary journey bridges technology, human behavior, cognition, and consciousness, shaping the foundation of Mindful AI as a convergence of:
+The lab brings together technology, human behavior, cognition, design and semiotics to investigate how people perceive, interpret, communicate and interact with intelligent systems.
 
-<br>
+PUC-SP’s Data Science and Artificial Intelligence program received a [five-star rating](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) in the 2024 Guia da Faculdade.
 
-[𖤐]()  Intelligence <br>
-[𖤐]()  Ethics & Governance <br>
-[𖤐]()  Cognitive Science <br>
-[𖤐]() Collective Intelligence <br>
-[𖤐]() Human-Centered Design
 
 <br><br>
 
+> [!TIP]
+> Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
 
-We proudly highlight PUC–SP’s [top-rated (5-star ⭐)](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) program in Data Science and Artificial Intelligence (Humanistic AI), the only one in Brazil integrating AI, Ethics, Governance, and Responsible AI in alignment with the EU AI Act.
+<br>
 
-Today, Mindful AI grows as a collaborative organization with 42+ contributors, building solutions aligned with the future of Human-Centered AI.
-
+> [!IMPORTANT]
+> *Every project, every model, every line of code moves us closer to a shared vision:*
+> *a future where* ***AI serves humanity***. ***Never the other way around.***
 
 <br><br>
 
