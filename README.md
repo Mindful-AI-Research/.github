@@ -455,123 +455,40 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
 
 
-<b>
+<b><b>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
- <br>
-
-===========
-
-## [Core Technologies]()
-
-[-]() Generative AI <br>
-[-]() Content generation, summarization, ideation, and creative intelligence <br>
-[-]() Predictive AI <br>
-[-]() Data-driven forecasting, pattern recognition, and strategic insights <br>
-[-]() Adaptive AI Agents <br>
-[-]() Autonomous systems that learn, evolve, and act in dynamic environments
-
-<br><br>
-
-## [Intelligent Systems]()
-
-[-]() Real-time assistants for coding, analysis, and decision support <br>
-[-]() Bots <br>
-[-]() Task automation systems (customer service, operations, workflows) <br>
-[-]() Agents <br>
-[-]() Autonomous decision-making systems with continuous learning capabilities
-
-<br><br>
+ <br><b>
 
 
-## [Strategic Value]()
+## Collaboration & Philosophy
 
-</sub>Our solutions enable organizations to:</sub>
+Many of our projects are open source. We believe in collective intelligence: collaboration, transparency and shared innovation. Technology is not only engineered; it is **imagined**, **experienced** and **lived**.
 
-[-]() Optimize performance <br>
-[-]() Enhance productivity <br>
-[-]() Unlock data-driven strategies <br>
-[-]() Focus on high-impact human work
+𖤐 Code is intention<br>
+𖤐 Systems are extensions of thought<br>
+𖤐 Innovation is a collective awakening
 
-<br><br>
+<b><b>
 
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-## [Open Source Approach]()
+<br><b>
 
-</sub>We believe in collective intelligence.
-
-[***Our open-source model promotes:***]()
-
-[𖤐]() Collaboration <br>
-[𖤐]() Transparency <br>
-[𖤐]() Shared innovation
-
-<br><br>
+<!-- =====================================  Contribute ===================================== -->
+## [Contribute]()
 
 
->[!TIP]
->
-> ###### 🛸 Everyone is invited to build, contribute, and evolve with us.   
+Everyone is invited to build, contribute and evolve with us.
 
-<br><br>
+- ⭐ Star the projects that help you.
+- Share ideas or feedback by opening an issue.
+- Fork a repository and submit a pull request.
 
+Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.github/blob/main/CONTRIBUTING.md) first. 💙
 
-## [Philosophy]()
-
-</sub>We embrace the idea that:</sub>
-
-Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Experienced***](), and [***Lived***]().
-
-<br>
-
-[***We explore the intersection of:***]()
-
-[-]() Consciousness <br>
-[-]() Intelligence <br>
-[-]() Ethics <br>
-[-]() Human evolution
-
-<br>
-
-[***At Mindful AI:***]()
-
-[𖤐]() Code is intention <br>
-[𖤐]() Systems are extensions of thought <br>
-[𖤐]() Innovation is a collective awakening 
-
-<br><br>
-
-
-## 𖤐 [Contribute]()
-
-</sub>Every contribution—big or small—helps make this project better. We'd love to hear your ideas and collaborate with you.</sub>
-
-<br><br>
-
-## 🛸 [***Get Involved & Spread the Word***]()
-
-</sub>Ready to join the Mindful AI ecosystem? Here are a few ways you can help:</sub>
-
-[-]() ⭐ If this project has been helpful, consider giving it a star. It helps others discover the project and supports the community. <br>
-
-[-]() Share your ideas, suggestions, or feedback by opening an issue. <br>
-
-[-]()  Contribute code or improvements by submitting a pull request.
-
-<br>
-
-
-<br>
-
-### ⚡️ [***Ready to contribute ?***]()
-
-Fork the repository and submit a pull request.
-
-Before getting started, please read our **[Contribution Guide](https://github.com/Mindful-AI-Assistants/.github/blob/9e7e98f98af07a1d6c4bdeb349e1a9db04f8ed0e/CONTRIBUTING.md)** for contribution guidelines and best practices.
-
-Together, we can build something meaningful for everyone. 💙
-
+<p align="center"><img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17"></p>
 
 <br><br>
 
@@ -581,6 +498,7 @@ Together, we can build something meaningful for everyone. 💙
 
 <br><br>
 
+=======================🚧🚧🚧🚧🚧=====================
  
 ## [Overview and Comparison of Common]() ***Supervised*** [Machine Learning Algorithms]() (Part 1)
 
