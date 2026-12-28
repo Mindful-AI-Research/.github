@@ -493,65 +493,105 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 <br><br>
 
 
-### <p align="center"> <img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17">
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 
 <br><br>
 
-=======================🚧🚧🚧🚧🚧=====================
- 
-## [Overview and Comparison of Common]() ***Supervised*** [Machine Learning Algorithms]() (Part 1)
+
+## Machine Learning Quick Reference
+
+<details>
+<summary><b>Supervised learning (Part 1)</b></summary>
 
 <br>
 
-| [Criterion]() | [Decision Tree]() | [Random Forest]() | [Gradient Boosting (GBM)]() | [Support Vector Machine (SVM)]() |
+| Criterion | Decision Tree | Random Forest | Gradient Boosting (GBM) | Support Vector Machine (SVM) |
 | :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Single tree | Ensemble of trees (bagging) | Ensemble of trees (boosting) | Margin-based hyperplane classifier |
-| [Overfitting Tendency]() | High (if unpruned) | Lower (averaging many trees) | Moderate (can overfit if not tuned) | Possible if parameters poorly chosen |
-| [Interpretability]() | High | Moderate | Low | Difficult |
-| [Training Speed]() | Very fast | Reasonable | Slower than RF | Slow on very large datasets |
-| [Prediction Speed]() | Very fast | Fast | Moderate | Moderate |
-| [Scalability]() | Good | Good | Moderate | Poor on very large datasets |
-| [Normalization Needed]() | No | No | No | Yes |
-| [Non-linear Capability]() | Weak | Good | Very good | Excellent with kernel trick |
-| [Variable Importance]() | Easy to extract | Easy to extract | Easy to extract | Not native (requires permutation) |
-| [Typical Application]() | Simple interpretable models | Large-scale classification/regression | High performance competitions | Complex data, NLP, bioinformatics |
+| Model Type | Single tree | Ensemble of trees (bagging) | Ensemble of trees (boosting) | Margin-based hyperplane classifier |
+| Overfitting Tendency | High (if unpruned) | Lower (averaging many trees) | Moderate (can overfit if not tuned) | Possible if parameters poorly chosen |
+| Interpretability | High | Moderate | Low | Difficult |
+| Training Speed | Very fast | Reasonable | Slower than RF | Slow on very large datasets |
+| Prediction Speed | Very fast | Fast | Moderate | Moderate |
+| Scalability | Good | Good | Moderate | Poor on very large datasets |
+| Normalization Needed | No | No | No | Yes |
+| Non-linear Capability | Weak | Good | Very good | Excellent with kernel trick |
+| Variable Importance | Easy to extract | Easy to extract | Easy to extract | Not native (requires permutation) |
+| Typical Application | Simple interpretable models | Large-scale classification/regression | High performance competitions | Complex data, NLP, bioinformatics |
 
+</details>
 
-
-
-<br><br><br>
-
-
-## [Overview and Comparison of Common]() ***Supervised*** [Machine Learning Algorithms]() (Part 2)
+<details>
+<summary><b>Supervised learning (Part 2)</b></summary>
 
 <br>
 
-
-| [Criterion]() | [k-Nearest Neighbors (kNN)]() | [Naive Bayes]() | [Artificial Neural Networks (ANN)]() | [XGBoost]() |
+| Criterion | k-Nearest Neighbors (kNN) | Naive Bayes | Artificial Neural Networks (ANN) | XGBoost |
 | :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Instance-based (lazy) | Probabilistic | Deep learning | Gradient boosting ensemble |
-| [Overfitting Tendency]() | Low to moderate (data-dependent) | Moderate (assumes independence) | Can overfit without regularization | Moderate to low (with tuning) |
-| [Interpretability]() | Low | Moderate | Low | Low |
-| [Training Speed]() | Very fast (training = lazy) | Very fast | Slow | Moderate to slow |
-| [Prediction Speed]() | Slow (needs distance calc) | Very fast | Fast if hardware-accelerated | Fast |
-| [Scalability]() | Poor on big data | Good | Good (with hardware support) | Good |
-| [Normalization Needed]() | Yes | No | Yes | Yes |
-| [Non-linear Capability]() | Good | Weak (depends on distribution) | Excellent | Excellent |
-| [Variable Importance]() | No | No | No (opaque) | Yes |
-| [Typical Application]() | Small datasets, recommender | Text classification, spam filtering | Image, speech, NLP | Structured data competitions |
+| Model Type | Instance-based (lazy) | Probabilistic | Deep learning | Gradient boosting ensemble |
+| Overfitting Tendency | Low to moderate (data-dependent) | Moderate (assumes independence) | Can overfit without regularization | Moderate to low (with tuning) |
+| Interpretability | Low | Moderate | Low | Low |
+| Training Speed | Very fast (training = lazy) | Very fast | Slow | Moderate to slow |
+| Prediction Speed | Slow (needs distance calc) | Very fast | Fast if hardware-accelerated | Fast |
+| Scalability | Poor on big data | Good | Good (with hardware support) | Good |
+| Normalization Needed | Yes | No | Yes | No |
+| Non-linear Capability | Good | Weak (depends on distribution) | Excellent | Excellent |
+| Variable Importance | No | No | No (opaque) | Yes |
+| Typical Application | Small datasets, recommender | Text classification, spam filtering | Image, speech, NLP | Structured data competitions |
 
+</details>
 
-<br><br><br><br>
+<details>
+<summary><b>Unsupervised learning: clustering</b></summary>
+
+<br>
+
+| Criterion  | K-Means  | DBSCAN  | Hierarchical Clustering  | Gaussian Mixture (GMM)  | Fuzzy K-Means  |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| Model Type | Centroid-based | Density-based | Tree-based | Probabilistic (Mixture) | Centroid, fuzzy membership |
+| Overfitting Tendency | Moderate | Low | Variable | Moderate | Moderate |
+| Interpretability | High | Moderate | Moderate | Moderate | Moderate |
+| Training Speed | Fast | Fast (small data) | Slow (large data) | Moderate | Fast |
+| Prediction Speed | Very fast | Moderate | Slow | Moderate | Fast |
+| Scalability | Good | Moderate | Poor (large data) | Moderate | Moderate |
+| Needs Normalization | Yes | Usually not | Usually not | Yes | Yes |
+| Cluster Shape Handling | Spheres | Arbitrary, any shape | Trees (any structure) | Elliptical | Spheres (soft bound) |
+| Number of Clusters Input | Yes | No (auto detects) | No (decides itself) | Yes | Yes |
+| Outlier Detection | Weak | Good | Weak | Weak | Weak |
+| Typical Application | Customer segmentation | Image and spatial clusters | Gene expression, nested data | Density estimation, soft clustering | Market segmentation |
+
+</details>
+
+<details>
+<summary><b>Dimensionality reduction & anomaly detection</b></summary>
+
+<br>
+
+| Criterion | PCA | t-SNE | Isolation Forest | Local Outlier Factor (LOF) |
+| :-- | :-- | :-- | :-- | :-- |
+| Model Type | Linear transform | Probabilistic mapping | Tree-based anomaly | Density-based anomaly |
+| Overfitting Tendency | Low | Moderate | Low | Low |
+| Interpretability | Moderate | Low | Moderate | Moderate |
+| Training Speed | Very fast | Slow (large data) | Fast | Moderate |
+| Prediction Speed | Very fast | Slow | Very fast | Moderate |
+| Scalability | Good | Poor | Good | Moderate |
+| Needs Normalization | Yes | Yes | Usually not | Usually not |
+| Non-linear Capability | No | Yes | No | Yes |
+| Useful For | Feature reduction, visualization | Visualization high-dim data | Outlier detection | Outlier detection |
+| Typical Application | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
+
+</details>
+
+<br><br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0ef82854-830a-4016-92d3-3d1bdb97edeb" />
-  
+  <img src="https://github.com/user-attachments/assets/0ef82854-830a-4016-92d3-3d1bdb97edeb" alt="Decorative animation" />
 </p>
-
-
-
 
 <br>
 
@@ -559,122 +599,68 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 
 
+<br><br>
 
-<br><br><br><br><br><br>
-
-
-
-## [Overview and Comparison of Common]() ***Unsupervised*** [Machine Learning Algorithms]()  (Part 1: Clustering)
-
-<br>
-
-| [Criterion]()  | [K-Means]()  | [DBSCAN]()  | [Hierarchical Clustering]()  | [Gaussian Mixture (GMM)]()  | [Fuzzy K-Means]()  |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Centroid-based | Density-based | Tree-based | Probabilistic (Mixture) | Centroid, fuzzy membership |
-| [Overfitting Tendency]() | Moderate | Low | Variable | Moderate | Moderate |
-| [Interpretability]() | High | Moderate | Moderate | Moderate | Moderate |
-| [Training Speed]() | Fast | Fast (small data) | Slow (large data) | Moderate | Fast |
-| [Prediction Speed]() | Very fast | Moderate | Slow | Moderate | Fast |
-| [Scalability]() | Good | Moderate | Poor (large data) | Moderate | Moderate |
-| [Needs Normalization]() | Yes | Usually not | Usually not | Yes | Yes |
-| [Cluster Shape Handling]() | Spheres | Arbitrary, any shape | Trees (any structure) | Elliptical | Spheres (soft bound) |
-| [Number of Clusters Input]() | Yes | No (auto detects) | No (decides itself) | Yes | Yes |
-| [Outlier Detection]() | Weak | Good | Weak | Weak | Weak |
-| [Typical Application]() | Customer segmentation | Image and spatial clusters | Gene expression, nested data | Density estimation, soft clustering | Market segmentation |
-
-
-<br><br><br>
-
-
-## [Overview and Comparison of Common]() ***Unsupervised*** [Machine Learning Algorithms]()  (Part 2: Dimensionality Reduction \& Anomaly Detection)
-
-<br>
-
-| [Criterion]() | [PCA]() | [t-SNE]() | [Isolation Forest]() | [Local Outlier Factor (LOF)]() |
-| :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Linear transform | Probabilistic mapping | Tree-based anomaly | Density-based anomaly |
-| [Overfitting Tendency]() | Low | Moderate | Low | Low |
-| [Interpretability]() | Moderate | Low | Moderate | Moderate |
-| [Training Speed]() | Very fast | Slow (large data) | Fast | Moderate |
-| [Prediction Speed]() | Very fast | Slow | Very fast | Moderate |
-| [Scalability]() | Good | Poor | Good | Moderate |
-| [Needs Normalization]() | Yes | Yes | Usually not | Usually not |
-| [Non-linear Capability]() | No | Yes | No | Yes |
-| [Useful For]() | Feature reduction, visualization | Visualization high-dim data | Outlier detection | Outlier detection |
-| [Typical Application]() | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
-
-
-
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
 
-## 👨🏽‍🚀 [Main Contributors]()
+## 👨🏽‍🚀 Main Contributors
+
+Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ collaborators.
 
 <br>
-
-###### <p align="center"> *Showcasing our top contributors — explore the [full community](https://github.com/orgs/Mindful-AI-Assistants/people) of [40+]() collaborators*
-
-<br><br>
 
 
 > [!TIP]
 > **Core Contributors**
 >
-> ⟡ [Fabiana ⚡ Campanari]() — Founder · BSc in Human-Centered Data Science & Psychology (PUC-SP) · Researcher in Human-Centered AI & Data Science (PUC-SP) · Software Developer · Designer · Psychologist  (PUC-SP)
+> ⟡ [Fabiana ⚡ Campanari](https://github.com/FabianaCampanari) — Founder · Psychologist (PUC-SP) · BSc candidate in Human-Centered AI & Data Science (PUC-SP) · Researcher · Software Developer · Designer
 >
-> ⟡ [Andson Ribeiro](https://github.com/andsonandreribeiro09) — BSc in Human-Centered Data Science (PUC-SP) · Postgraduate in TIDD — Intelligent Technologies and Digital Design (PUC-SP)
-> 
-> *Ordered by level of contribution to the proje
-
-<!--
+> ⟡ [Andson Ribeiro](https://github.com/andsonandreribeiro09) — BSc in Human-Centered Data Science (PUC-SP) · Postgraduate in TIDD, Intelligent Technologies and Digital Design (PUC-SP)
 >
-> ⟡ [Pedro Vyctor](https://github.com/ppvyctor) — BSc in Human-Centered AI & Data Science  
->
-> *Ordered by level of contribution to the project*
--->
-
-<br><br>
-
+> *Ordered by level of contribution to the project.*
 
 > [!NOTE]
+> ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP
 >
-> ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/?utm_source=chatgpt.com) — > Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP.
-> 
-> ✦ [**Prof. Dr. Erick Bacconi**](https://www.linkedin.com/in/eric-bacconi-423137/?utm_source=chatgpt.com) — Undergraduate Program Coordinator, Human-Centered AI & Data Science (CDIA), PUC-SP.
+> ✦ [**Prof. Dr. Erick Bacconi**](https://www.linkedin.com/in/eric-bacconi-423137/) — Coordinator, CDIA, PUC-SP
 >
-> ✦ [**Prof. Dr. Daniel Gatti**](https://www.linkedin.com/in/dgatti/?utm_source=chatgpt.com) — Academic Advisor, Postgraduate Program in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
-> 
-> ✦ [**Prof. Dr. Sandra Bozolan**]() — Professor of Computer Science, Data Science, and Artificial Intelligence; Postdoctoral Researcher in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
+> ✦ [**Prof. Dr. Daniel Gatti**](https://www.linkedin.com/in/dgatti/) — Academic Advisor, TIDD, PUC-SP
+>
+> ✦ **Prof. Dr. Sandra Bozolan** — Professor of Computer Science, Data Science and AI; Postdoctoral Researcher, TIDD, PUC-SP
 
 
 
 <br><br>
 
-
-## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
-
-<br>
-
-
-#### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
-
-
-<br>
-
-### <p align="center"> <img src="https://github.com/user-attachments/assets/9100eed9-ba9b-4c1d-b685-06c66c3b85b1" />
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
-<p align="center">  ────────────── ⊹🔭๋ ──────────────
 
+## 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
 
-<br>
+#### <p align="center"> 🛸 My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
-<p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
+### <p align="center"> <img src="https://github.com/user-attachments/assets/9100eed9-ba9b-4c1d-b685-06c66c3b85b1" alt="Contact animation" /></p>
+
+<p align="center">  ────────────── ⊹🔭๋ ──────────────</p>
+
+<p align="center"> ➣➢➤ <a href="#top">Back to Top</a></p>
   
 
   
-#
- 
-##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Assistants/CDIA-Entrepreneurship-Soft-Skills-PUC-SP/blob/21961c2693169d461c6e05900e3d25e28a292297/LICENSE)
+<br><br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
+
+## [License]()
+
+Copyright © 2026 MindFul AI Research / Fabiana Campanari. **All rights reserved.**<br>
+The content of this repository (texts, artwork and visual identity) may not be copied, modified, distributed or used to create derivative works without prior written permission, except as permitted by GitHub’s Terms of Service and applicable law. Forks made to submit pull requests to this repository are welcome. Other repositories are governed by their own licenses. Third-party materials belong to their respective owners.<br>
+Contact: [mindful-ai-lab@proton.me](mailto:mindful-ai-lab@proton.me) · [Full license](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.md) · [Licença em português](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.pt-BR.md)
+
