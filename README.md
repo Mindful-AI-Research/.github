@@ -257,18 +257,21 @@ The lab brings together technology, human behavior, cognition, design and semiot
 PUC-SP’s Data Science and Artificial Intelligence program received a [five-star rating](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) in the 2024 Guia da Faculdade.
 
 
-<br><br>
-
-> [!TIP]
-> Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
-
-<br>
+<br><br><br>
 
 > [!IMPORTANT]
 > *Every project, every model, every line of code moves us closer to a shared vision:*
 > *a future where* ***AI serves humanity***. ***Never the other way around.***
 
 <br><br>
+
+> [!TIP]
+> Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
+
+
+<br><br><br>
+
+
 
 
 ## [Our Mission]()
