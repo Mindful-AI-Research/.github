@@ -130,7 +130,6 @@ $$
 \color{#67ABE0}{\textbf{else.}}
 }
 $$
-
 　　　　　
 . ⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　           　* 　　　　　　　　.　　　ﾟ 
 
@@ -150,40 +149,24 @@ $$
   
 $$
 \Huge{
-\color{#00AFAF}{\textbf{We}}
-\space
-\color{#16BFA5}{\textbf{are}}
-\space
-\color{#32CC91}{\textbf{teaching}}
-\space
-\color{#50D77B}{\textbf{machines}}
-\space
-\color{#70E267}{\textbf{to}}
-\space
-\color{#91EB55}{\textbf{see.}}
-\space
-\color{#B0F044}{\textbf{May}}
-\space
-\color{#C9F43D}{\textbf{we}}
-\space
-\color{#D9F64B}{\textbf{never}}
-\space
-\color{#E5F76A}{\textbf{forget}}
-\space
-\color{#D9F64B}{\textbf{how}}
-\space
-\color{#B0F044}{\textbf{to}}
-\space
-\color{#91EB55}{\textbf{look}}
-\space
-\color{#70E267}{\textbf{at}}
-\space
-\color{#50D77B}{\textbf{one}}
-\space
-\color{#16BFA5}{\textbf{another.}}
+\color{#2C86F0}{\textbf{We}}\space
+\color{#2491EC}{\textbf{are}}\space
+\color{#1C9FE6}{\textbf{teaching}}\space
+\color{#1FB1E1}{\textbf{machines}}\space
+\color{#22C2DC}{\textbf{to}}\space
+\color{#2EE0D6}{\textbf{see.}}\space
+\color{#55E8DF}{\textbf{May}}\space
+\color{#9BF4EC}{\textbf{we}}\space
+\color{#C9FFF7}{\textbf{never}}\space
+\color{#9BF4EC}{\textbf{forget}}\space
+\color{#55E8DF}{\textbf{how}}\space
+\color{#2EE0D6}{\textbf{to}}\space
+\color{#22C2DC}{\textbf{look}}\space
+\color{#1FB1E1}{\textbf{at}}\space
+\color{#1C9FE6}{\textbf{one}}\space
+\color{#2C86F0}{\textbf{another.}}
 }
 $$
-
 
 　　. 　　　　　　　　　    　　　⠀⠀⠀　　　　.     　　. 　　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[✦](https://github.com/user-attachments/assets/f2fa0d48-79f3-45b1-9d47-4e120b8cd686)⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
 
