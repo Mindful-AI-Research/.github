@@ -2166,13 +2166,14 @@ desenha()})();</script>
 <style>html body #intro .lema span{background:inherit;-webkit-background-clip:text;background-clip:text}</style>
 <style>html body #intro .lema{font-weight:500;font-size:min(1.05rem,1.9vw)!important;white-space:nowrap;margin:0 auto 8px}@media(max-width:700px){html body #intro .lema{font-size:.9rem!important;white-space:normal}}</style>
 <style>@media(min-width:900px) and (min-height:600px){html body #intro#intro .ivid{flex:0 0 auto!important;width:min(640px,70vw,58vh)!important;max-width:none!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important}html body #intro#intro .ivid video{display:block;width:100%!important;height:auto!important;max-height:none!important}html body #intro .itxt .qt{font-size:clamp(1.3rem,3.4vh,2.6rem)!important}}</style>
-<style>html body main>section,html body main p,html body main h2{transform:none!important;opacity:1!important;filter:none!important}
+<style>html body main>section{transform:none!important;opacity:1!important;filter:none!important;perspective:650px!important;perspective-origin:50% 40%}html body main p:not([data-entra]),html body main h2:not([data-entra]){transform:none!important;filter:none!important;opacity:1!important}
 html body .lido{visibility:hidden!important}</style>
 <script>(function(){
 /* navegação única: nenhum bloco é pulado */
 var SEL='main p,main h2,main h3,main #dv,main video,main .pillars article,main #cards .card,main .cg,main .vmais,main input,main .campo,main .ft';
 var alvo=null,quando=0;
-function topo(e){return Math.round(e.getBoundingClientRect().top-document.body.getBoundingClientRect().top+document.body.scrollTop)}
+function soma(e){var t=0;while(e){t+=e.offsetTop;e=e.offsetParent}return t}
+function topo(e){var m=document.querySelector('main');return Math.round(soma(e)-soma(m)+m.getBoundingClientRect().top-document.body.getBoundingClientRect().top+document.body.scrollTop)}
 function blocos(){var els=[].filter.call(document.querySelectorAll(SEL),function(e){return e.offsetHeight>4&&e.offsetParent!==null&&!e.closest('#mnav')&&!(e.parentElement&&e.parentElement.closest('.pillars article,#cards .card,#dv,.cg'))});
 var u=els.map(function(e){var a=topo(e);return{a:a,b:a+e.offsetHeight,els:[e],h:/^H[23]$/.test(e.tagName),q:e.id==='dv'}}).sort(function(x,y){return x.a-y.a});
 var m=[];u.forEach(function(x){var l=m[m.length-1];if(l&&!x.q&&!l.q&&(x.a<l.b-4||(l.h&&x.a-l.b<90))){l.b=Math.max(l.b,x.b);l.els=l.els.concat(x.els);l.h=x.h&&l.h}else m.push(x)});return m}
@@ -2190,4 +2191,16 @@ else{for(i=0;i<u.length;i++)if(u[i].a>=y+pad-12)break;var j=i-1;if(j<0){vai(0,u)
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#mnav,#br,.fl button')){alvo=null;limpa()}},true);
 window.__blocos=blocos;
 })();</script>
+<style>/* entrada estilo abertura de cinema: inclina, sobe e assenta */
+html body main p[data-entra],html body main h2[data-entra]{transform-origin:50% 100%;animation:abertura 1.8s cubic-bezier(.35,.45,.35,1) var(--espera,0s) both}
+@keyframes abertura{0%{transform:perspective(380px) translateY(120px) rotateX(52deg);visibility:hidden}5%{visibility:visible}100%{transform:perspective(380px) translateY(0) rotateX(0deg);visibility:visible}}
+@media(prefers-reduced-motion:reduce){html body main p[data-entra],html body main h2[data-entra]{animation:none}}</style>
+<script>(function(){var vistos=new WeakSet();setInterval(function(){var i=document.getElementById('intro');if(i&&getComputedStyle(i).display!=='none'&&+getComputedStyle(i).opacity>.05)return;
+var br=document.body.getBoundingClientRect(),vh=document.body.clientHeight,n=0;
+document.querySelectorAll('main p,main h2').forEach(function(e){if(e.closest('#dv,.pillars,#cards,.cg,.ceu,.ft,.msg'))return;var r=e.getBoundingClientRect();if(!r.height)return;
+var dentro=Math.min(r.bottom,br.top+vh)-Math.max(r.top,br.top);if(dentro<=0){vistos.delete(e);e.removeAttribute('data-entra');return}
+if(!vistos.has(e)&&dentro>=Math.min(r.height,vh)*.75){vistos.add(e);e.style.setProperty('--espera',(n++*.25)+'s');e.setAttribute('data-entra','')}})},200)})();</script>
+<style>html body main p.cr .c,html body main p.cr .wd{opacity:1!important;visibility:inherit!important;transform:none!important;translate:none!important;animation:none!important;transition:none!important;filter:none!important}</style>
+<style>html body main p.cr.cr .c.c,html body main p.cr.cr .wd.wd{clip-path:none!important;opacity:1!important}</style>
+<style>html body main p[data-entra],html body main h2[data-entra]{opacity:1!important;filter:none!important}</style>
 </body></html>
