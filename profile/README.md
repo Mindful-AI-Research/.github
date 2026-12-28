@@ -269,7 +269,7 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <br><br>
 
-> [!IMPORTANT]
+> [!NOTE]
 > *Every project, every model, every line of code moves us closer to a shared vision:*
 > *a future where* [***AI serves humanity***](). [***Never the other way around.***]()
 
