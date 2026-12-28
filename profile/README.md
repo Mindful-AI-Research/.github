@@ -262,26 +262,25 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br>
+<br><br>
 
 > [!TIP]
 > Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
 
 <br><br>
 
-> [!NOTE]
+> [!IMPORTANT]
 > *Every project, every model, every line of code moves us closer to a shared vision:*
-> *a future where* ***AI serves humanity***. ***Never the other way around.***
+> *a future where* [***AI serves humanity***](). [***Never the other way around.***]()
 
 <br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br><br>
+<br>
 
-
-<!-- ===================================== Our Mission ===================================== -->
-## [Our Mission]()
+<!-- ===================================== Mission ===================================== -->
+## [Mission]()
 
 </sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
 
@@ -292,108 +291,162 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <br>
 
-</sub>We believe true progress is not only technological , but [**human**](), [**ethical**](), and [**conscious.**]()</sub>
-
-
-<br>
-
-> [!IMPORTANT]
->
->  *Every project, every model, every line of code contributes to a greater mission:*
->  *Shaping a future where* [***AI Serves Humanity***]() ; [***Never the Opposite***]().
-
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 
+<!-- ===================================== Research Fronts ===================================== -->
+## [Research Fronts]()
 
+
+𖤐 Machine Learning & Data Science<br>
+𖤐 Responsible AI, Governance & Evaluation<br>
+𖤐 Data Engineering<br>
+𖤐 Computer Vision & Geospatial AI<br>
+𖤐 Financial AI & Analytics<br>
+𖤐 Digital Marketing & Growth<br>
+𖤐 Social Media Marketing & Analytics<br>
+𖤐 Research, Innovation & Soft Skills<br>
+𖤐 Agentic AI & LLM Engineeri
+
+<br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 
-##  [Governance & Responsible AI]()
+<!-- ===================================== Featured Projects ===================================== -->
+## [Featured Projects]()
 
-</sub>We embed [**AI Governance by Design**]() into every solution — ensuring that intelligence is developed with responsibility, ethics, and human alignment from the ground up.</sub>
+A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
-<b><b>
 
-[***Our approach is guided by***:]()
-
-[-]()  🇧🇷 Brazilian AI Strategy  <br>
-[-]() 🌍 Global Responsible AI frameworks  <br>
-[-]()  ⚖️ Core ethical principles: fairness, accountability, transparency  <br>
+### *Machine Learning & Data Science*
 
 <br>
 
-[***We design systems that are***:]()
-
-[-]()  Explainable  <br>
-[-]()  Auditable  <br>
-[-]()  Secure  <br>
-[-]()  Human-centered and aligned with societal values  <br>
-
-
-<br><br>
-
-
-##  [Governance, Risk & Compliance (GRC)]()
-
-At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
-
-<sub>We operationalize governance through structured risk management, regulatory alignment, and continuous oversight.</sub>
+| Project | What it does |
+|:--|:--|
+| [FIIs Investor Intelligence](https://github.com/Mindful-AI-Research/fiis-investor-intelligence-thesis) | NLP, RAG and Big Data for Brazilian REITs |
+| [Neural Networks Hub](https://github.com/Mindful-AI-Research/1-ai-ml_neural-networks_hub) | From MLPs to CNNs, GANs and reinforcement learning |
+| [Gradient Boosting & Low-Default](https://github.com/Mindful-AI-Research/2-social-buzz-ai-GBoost-and-LowDefault-Modeling) | Credit risk with imbalanced data |
+| [Social Buzz AI](https://github.com/Mindful-AI-Research/1-social-buzz-ai-main) | Social media, sentiment analysis and ML |
 
 <br>
 
-[***Our framework ensures alignment with:***]()
 
-[-]()  🇧🇷 Alignment with the Brazilian AI Strategy <br>
-[-]()  🇪🇺 EU AI Act  <br>
-[-]()  🔐 Data protection regulations (LGPD/GDPR principles) 
+### *Responsible AI, Governance & Evaluation*
 
 <br>
 
-[***Our approach integrates:***]()
-
-[-]()  Risk assessment and mitigation <br> 
-
-[-]()  Continuous monitoring, auditing, and lifecycle management  <br>
-
-[-]()  Regulatory compliance and documentation practices  <br>
-
-[-]()  Transparency, explainability, and verifiable trustworthiness — ensuring AI systems are interpretable, auditable, aligned with global standards, and grounded in truthful, evidence-based, and reproducible outputs  
-
-<br><br>
-
-## [What We Offer]()
-
-</sub>Mindful AI Assistants provides a complete ecosystem of AI solutions designed to:</sub>
+| Project | What it does |
+|:--|:--|
+| [Model Evaluation & Selection](https://github.com/Mindful-AI-Research/1-ai-ml-model-evaluation-benchmarking-selection-consulting) | Benchmarking, calibration and reproducibility |
+| [MCP AI Incident Governance](https://github.com/Mindful-AI-Research/3-distributed-system-mcp-ai-incident-ethics-governance) | Traceable AI incident analysis |
+| [Human-Centered AI: Ethics & Governance](https://github.com/Mindful-AI-Research/4-Entrepreneurship_Humanistic-AI-Ethics-PUCSP-Stanford-EU-AI-Act) | AI governance and compliance framework |
+| [Mindful Emotional AI](https://github.com/Mindful-AI-Research/2-Entrepreneurship-Project-Startup-Mindful-Emotional-AI-Scalable-Ethical-InferenceOps) | Ethical Emotion AI startup project |
 
 <br>
 
-[-]() Reduce operational costs <br>
-[-]() Improve decision-making accuracy <br>
-[-]() Automate complex workflows <br>
-[-]() Scale intelligent systems responsibly
+### *Computer Vision & Geospatial AI*
+
+| Project | What it does |
+|:--|:--|
+| [Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper) | Bus-access inequality in São Paulo |
+| [FabiWay App](https://github.com/Mindful-AI-Research/5-project-ai-ml-geospatial-FabiWay-app) | Maps and routing for the Transit Desert results |
+| [Helipad Detector](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector) | Rooftop helipads with YOLO and satellite imagery |
+| [EMNIST Vision Intelligence](https://github.com/Mindful-AI-Research/2-project-ai-ml-emnist-vision-intelligence) | Handwritten character recognition |
 
 <br>
 
-#
+### *Data Engineering, Research & Innovation*
+
+| Project | What it does |
+|:--|:--|
+| [No-SQL: Databases in Practice](https://github.com/Mindful-AI-Research/No-SQL) | Relational and non-relational databases |
+| [Web Scraping](https://github.com/Mindful-AI-Research/web-scrapping) | Automated data collection |
+| [Smart City Laguna: IoT](https://github.com/Mindful-AI-Research/planet-smart-city-laguna-iot-pucsp) | IoT, modeling and decision support |
+| [SP2024 Election Analysis](https://github.com/Mindful-AI-Research/SP2024-Election-Analysis) | Voting and abstention patterns |
+| [HackaPUCSP 2024](https://github.com/Mindful-AI-Research/HackaPUCSP-2024) | Data science and AI hackathon |
+
+<br>
+
+### *Agentic AI & LLM Engineering*
+
+| Project | What it does |
+|:--|:--|
+| [AI, Robotics & Intelligent Agents Hub](https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub) | Research and consulting hub |
+| [HabitSync](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync) | Voice-guided, explainable AI agent for couples |
+| [Fine-tuning Ministral 3](https://github.com/Mindful-AI-Research/Fine-tuning-Ministral-3-with-Unsloth) | Fine-tuning, quantization and local inference with Unsloth |
+| [SumBot](https://github.com/Mindful-AI-Research/SumBot) | Message summarization chatbot |
+
+
+<br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br>
+
+<!-- ===================================== Tech Stack ===================================== -->
+## [Tech Stack]()
+
+<br>
+
+| Area | Tools |
+|:--|:--|
+| Machine Learning | Python · scikit-learn · TensorFlow · PyTorch · XGBoost · LightGBM · H2O · SHAP · LIME |
+| LLMs & NLP | RAG · FAISS · BM25 · BERT · NLTK · Unsloth · OpenAI API · MCP · IBM Watson |
+| Vision & Geospatial | YOLO · Roboflow · GeoPandas · OpenStreetMap · MapLibre · GTFS |
+| Data | PostgreSQL · SQL Server · Oracle · MongoDB · Redis · Hadoop · Selenium · BeautifulSoup |
+| Apps & DevOps | Streamlit · Power BI · pytest · GitHub Actions |
+
+
+<br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br>
+
+<!-- =====================================  Responsible AI & Governance ===================================== -->
+## [Responsible AI & Governance]()
+
+We apply **AI governance by design**, with emphasis on transparency, explainability, algorithmic accountability and human oversight.
+
+[-]() We consider the EU AI Act, Brazil’s LGPD and the GDPR, where applicable, as well as the Brazilian AI Strategy. <br>
+[-]() We design with risk assessment, monitoring, auditability and documentation in mind. <br>
+[-]() We value reproducible, evidence-based results.
+
+
+<b>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<r>
+
+
+<!-- =====================================  What We Build ===================================== -->
+## [What We Build]()
+
+- **AI copilots, agents and bots** for analysis, coding and decision support
+- **Predictive systems** for forecasting and pattern recognition
+- **Generative AI** for summarization, ideation and content
+- **Automation** of operational workflows
 
 <br>
 
 ### *<p align="center"> One People. One World. One Spirit... [We Are All One](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d)!* 🌎🤍 
 
+<br><br>
 
-<br>
-
- <p align="center">
+<p align="center">
   <a href="https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/ec7cf74f-d626-4160-959c-e73df5a852e2">
-    <img src="https://github.com/user-attachments/assets/b22f1f19-441d-4e27-963c-88bbb5ab7891" width="450" />
+    <img src="https://github.com/user-attachments/assets/b22f1f19-441d-4e27-963c-88bbb5ab7891" width="450" alt="We are all one" />
   </a>
 </p>
 
-
-<br>
+<br><br>
 
 #### <p align="center">  ***TOGETHER WE ARE STRONGER, TOGETHER [WE WILL CHANGE THE WORLD!](https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/665fbed5-68e9-459c-8106-8a9b53bb74e0)*** 🌎
 
@@ -401,179 +454,144 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
 
- <br><br>
 
-## [Core Technologies]()
+<b><b>
 
-[-]() Generative AI <br>
-[-]() Content generation, summarization, ideation, and creative intelligence <br>
-[-]() Predictive AI <br>
-[-]() Data-driven forecasting, pattern recognition, and strategic insights <br>
-[-]() Adaptive AI Agents <br>
-[-]() Autonomous systems that learn, evolve, and act in dynamic environments
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br><br>
-
-## [Intelligent Systems]()
-
-[-]() Real-time assistants for coding, analysis, and decision support <br>
-[-]() Bots <br>
-[-]() Task automation systems (customer service, operations, workflows) <br>
-[-]() Agents <br>
-[-]() Autonomous decision-making systems with continuous learning capabilities
-
-<br><br>
+ <br><b>
 
 
-## [Strategic Value]()
+## Collaboration & Philosophy
 
-</sub>Our solutions enable organizations to:</sub>
+Many of our projects are open source. We believe in collective intelligence: collaboration, transparency and shared innovation. Technology is not only engineered; it is **imagined**, **experienced** and **lived**.
 
-[-]() Optimize performance <br>
-[-]() Enhance productivity <br>
-[-]() Unlock data-driven strategies <br>
-[-]() Focus on high-impact human work
+𖤐 Code is intention<br>
+𖤐 Systems are extensions of thought<br>
+𖤐 Innovation is a collective awakening
 
-<br><br>
+<b><b>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><b>
+
+<!-- =====================================  Contribute ===================================== -->
+## [Contribute]()
 
 
-## [Open Source Approach]()
+Everyone is invited to build, contribute and evolve with us.
 
-</sub>We believe in collective intelligence.
+- ⭐ Star the projects that help you.
+- Share ideas or feedback by opening an issue.
+- Fork a repository and submit a pull request.
 
-[***Our open-source model promotes:***]()
+Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.github/blob/main/CONTRIBUTING.md) first. 💙
 
-[𖤐]() Collaboration <br>
-[𖤐]() Transparency <br>
-[𖤐]() Shared innovation
+<p align="center"><img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17"></p>
 
 <br><br>
 
 
->[!TIP]
->
-> ###### 🛸 Everyone is invited to build, contribute, and evolve with us.   
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 <br><br>
 
 
-## [Philosophy]()
+## Machine Learning Quick Reference
 
-</sub>We embrace the idea that:</sub>
-
-Technology [***Is Not Only***]() Engineered ;  It is [***Imagined***](), [***Experienced***](), and [***Lived***]().
+<details>
+<summary><b>Supervised learning (Part 1)</b></summary>
 
 <br>
 
-[***We explore the intersection of:***]()
-
-[-]() Consciousness <br>
-[-]() Intelligence <br>
-[-]() Ethics <br>
-[-]() Human evolution
-
-<br>
-
-[***At Mindful AI:***]()
-
-[𖤐]() Code is intention <br>
-[𖤐]() Systems are extensions of thought <br>
-[𖤐]() Innovation is a collective awakening 
-
-<br><br>
-
-
-## 𖤐 [Contribute]()
-
-</sub>Every contribution—big or small—helps make this project better. We'd love to hear your ideas and collaborate with you.</sub>
-
-<br><br>
-
-## 🛸 [***Get Involved & Spread the Word***]()
-
-</sub>Ready to join the Mindful AI ecosystem? Here are a few ways you can help:</sub>
-
-[-]() ⭐ If this project has been helpful, consider giving it a star. It helps others discover the project and supports the community. <br>
-
-[-]() Share your ideas, suggestions, or feedback by opening an issue. <br>
-
-[-]()  Contribute code or improvements by submitting a pull request.
-
-<br>
-
-
-<br>
-
-### ⚡️ [***Ready to contribute ?***]()
-
-Fork the repository and submit a pull request.
-
-Before getting started, please read our **[Contribution Guide](https://github.com/Mindful-AI-Assistants/.github/blob/9e7e98f98af07a1d6c4bdeb349e1a9db04f8ed0e/CONTRIBUTING.md)** for contribution guidelines and best practices.
-
-Together, we can build something meaningful for everyone. 💙
-
-
-<br><br>
-
-
-### <p align="center"> <img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17">
-
-
-<br><br>
-
- 
-## [Overview and Comparison of Common]() ***Supervised*** [Machine Learning Algorithms]() (Part 1)
-
-<br>
-
-| [Criterion]() | [Decision Tree]() | [Random Forest]() | [Gradient Boosting (GBM)]() | [Support Vector Machine (SVM)]() |
+| Criterion | Decision Tree | Random Forest | Gradient Boosting (GBM) | Support Vector Machine (SVM) |
 | :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Single tree | Ensemble of trees (bagging) | Ensemble of trees (boosting) | Margin-based hyperplane classifier |
-| [Overfitting Tendency]() | High (if unpruned) | Lower (averaging many trees) | Moderate (can overfit if not tuned) | Possible if parameters poorly chosen |
-| [Interpretability]() | High | Moderate | Low | Difficult |
-| [Training Speed]() | Very fast | Reasonable | Slower than RF | Slow on very large datasets |
-| [Prediction Speed]() | Very fast | Fast | Moderate | Moderate |
-| [Scalability]() | Good | Good | Moderate | Poor on very large datasets |
-| [Normalization Needed]() | No | No | No | Yes |
-| [Non-linear Capability]() | Weak | Good | Very good | Excellent with kernel trick |
-| [Variable Importance]() | Easy to extract | Easy to extract | Easy to extract | Not native (requires permutation) |
-| [Typical Application]() | Simple interpretable models | Large-scale classification/regression | High performance competitions | Complex data, NLP, bioinformatics |
+| Model Type | Single tree | Ensemble of trees (bagging) | Ensemble of trees (boosting) | Margin-based hyperplane classifier |
+| Overfitting Tendency | High (if unpruned) | Lower (averaging many trees) | Moderate (can overfit if not tuned) | Possible if parameters poorly chosen |
+| Interpretability | High | Moderate | Low | Difficult |
+| Training Speed | Very fast | Reasonable | Slower than RF | Slow on very large datasets |
+| Prediction Speed | Very fast | Fast | Moderate | Moderate |
+| Scalability | Good | Good | Moderate | Poor on very large datasets |
+| Normalization Needed | No | No | No | Yes |
+| Non-linear Capability | Weak | Good | Very good | Excellent with kernel trick |
+| Variable Importance | Easy to extract | Easy to extract | Easy to extract | Not native (requires permutation) |
+| Typical Application | Simple interpretable models | Large-scale classification/regression | High performance competitions | Complex data, NLP, bioinformatics |
 
+</details>
 
-
-
-<br><br><br>
-
-
-## [Overview and Comparison of Common]() ***Supervised*** [Machine Learning Algorithms]() (Part 2)
+<details>
+<summary><b>Supervised learning (Part 2)</b></summary>
 
 <br>
 
-
-| [Criterion]() | [k-Nearest Neighbors (kNN)]() | [Naive Bayes]() | [Artificial Neural Networks (ANN)]() | [XGBoost]() |
+| Criterion | k-Nearest Neighbors (kNN) | Naive Bayes | Artificial Neural Networks (ANN) | XGBoost |
 | :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Instance-based (lazy) | Probabilistic | Deep learning | Gradient boosting ensemble |
-| [Overfitting Tendency]() | Low to moderate (data-dependent) | Moderate (assumes independence) | Can overfit without regularization | Moderate to low (with tuning) |
-| [Interpretability]() | Low | Moderate | Low | Low |
-| [Training Speed]() | Very fast (training = lazy) | Very fast | Slow | Moderate to slow |
-| [Prediction Speed]() | Slow (needs distance calc) | Very fast | Fast if hardware-accelerated | Fast |
-| [Scalability]() | Poor on big data | Good | Good (with hardware support) | Good |
-| [Normalization Needed]() | Yes | No | Yes | Yes |
-| [Non-linear Capability]() | Good | Weak (depends on distribution) | Excellent | Excellent |
-| [Variable Importance]() | No | No | No (opaque) | Yes |
-| [Typical Application]() | Small datasets, recommender | Text classification, spam filtering | Image, speech, NLP | Structured data competitions |
+| Model Type | Instance-based (lazy) | Probabilistic | Deep learning | Gradient boosting ensemble |
+| Overfitting Tendency | Low to moderate (data-dependent) | Moderate (assumes independence) | Can overfit without regularization | Moderate to low (with tuning) |
+| Interpretability | Low | Moderate | Low | Low |
+| Training Speed | Very fast (training = lazy) | Very fast | Slow | Moderate to slow |
+| Prediction Speed | Slow (needs distance calc) | Very fast | Fast if hardware-accelerated | Fast |
+| Scalability | Poor on big data | Good | Good (with hardware support) | Good |
+| Normalization Needed | Yes | No | Yes | No |
+| Non-linear Capability | Good | Weak (depends on distribution) | Excellent | Excellent |
+| Variable Importance | No | No | No (opaque) | Yes |
+| Typical Application | Small datasets, recommender | Text classification, spam filtering | Image, speech, NLP | Structured data competitions |
 
+</details>
 
-<br><br><br><br>
+<details>
+<summary><b>Unsupervised learning: clustering</b></summary>
+
+<br>
+
+| Criterion  | K-Means  | DBSCAN  | Hierarchical Clustering  | Gaussian Mixture (GMM)  | Fuzzy K-Means  |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| Model Type | Centroid-based | Density-based | Tree-based | Probabilistic (Mixture) | Centroid, fuzzy membership |
+| Overfitting Tendency | Moderate | Low | Variable | Moderate | Moderate |
+| Interpretability | High | Moderate | Moderate | Moderate | Moderate |
+| Training Speed | Fast | Fast (small data) | Slow (large data) | Moderate | Fast |
+| Prediction Speed | Very fast | Moderate | Slow | Moderate | Fast |
+| Scalability | Good | Moderate | Poor (large data) | Moderate | Moderate |
+| Needs Normalization | Yes | Usually not | Usually not | Yes | Yes |
+| Cluster Shape Handling | Spheres | Arbitrary, any shape | Trees (any structure) | Elliptical | Spheres (soft bound) |
+| Number of Clusters Input | Yes | No (auto detects) | No (decides itself) | Yes | Yes |
+| Outlier Detection | Weak | Good | Weak | Weak | Weak |
+| Typical Application | Customer segmentation | Image and spatial clusters | Gene expression, nested data | Density estimation, soft clustering | Market segmentation |
+
+</details>
+
+<details>
+<summary><b>Dimensionality reduction & anomaly detection</b></summary>
+
+<br>
+
+| Criterion | PCA | t-SNE | Isolation Forest | Local Outlier Factor (LOF) |
+| :-- | :-- | :-- | :-- | :-- |
+| Model Type | Linear transform | Probabilistic mapping | Tree-based anomaly | Density-based anomaly |
+| Overfitting Tendency | Low | Moderate | Low | Low |
+| Interpretability | Moderate | Low | Moderate | Moderate |
+| Training Speed | Very fast | Slow (large data) | Fast | Moderate |
+| Prediction Speed | Very fast | Slow | Very fast | Moderate |
+| Scalability | Good | Poor | Good | Moderate |
+| Needs Normalization | Yes | Yes | Usually not | Usually not |
+| Non-linear Capability | No | Yes | No | Yes |
+| Useful For | Feature reduction, visualization | Visualization high-dim data | Outlier detection | Outlier detection |
+| Typical Application | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
+
+</details>
+
+<br><br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0ef82854-830a-4016-92d3-3d1bdb97edeb" />
-  
+  <img src="https://github.com/user-attachments/assets/0ef82854-830a-4016-92d3-3d1bdb97edeb" alt="Decorative animation" />
 </p>
-
-
-
 
 <br>
 
@@ -581,122 +599,68 @@ Together, we can build something meaningful for everyone. 💙
 
 
 
+<br><br>
 
-<br><br><br><br><br><br>
-
-
-
-## [Overview and Comparison of Common]() ***Unsupervised*** [Machine Learning Algorithms]()  (Part 1: Clustering)
-
-<br>
-
-| [Criterion]()  | [K-Means]()  | [DBSCAN]()  | [Hierarchical Clustering]()  | [Gaussian Mixture (GMM)]()  | [Fuzzy K-Means]()  |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Centroid-based | Density-based | Tree-based | Probabilistic (Mixture) | Centroid, fuzzy membership |
-| [Overfitting Tendency]() | Moderate | Low | Variable | Moderate | Moderate |
-| [Interpretability]() | High | Moderate | Moderate | Moderate | Moderate |
-| [Training Speed]() | Fast | Fast (small data) | Slow (large data) | Moderate | Fast |
-| [Prediction Speed]() | Very fast | Moderate | Slow | Moderate | Fast |
-| [Scalability]() | Good | Moderate | Poor (large data) | Moderate | Moderate |
-| [Needs Normalization]() | Yes | Usually not | Usually not | Yes | Yes |
-| [Cluster Shape Handling]() | Spheres | Arbitrary, any shape | Trees (any structure) | Elliptical | Spheres (soft bound) |
-| [Number of Clusters Input]() | Yes | No (auto detects) | No (decides itself) | Yes | Yes |
-| [Outlier Detection]() | Weak | Good | Weak | Weak | Weak |
-| [Typical Application]() | Customer segmentation | Image and spatial clusters | Gene expression, nested data | Density estimation, soft clustering | Market segmentation |
-
-
-<br><br><br>
-
-
-## [Overview and Comparison of Common]() ***Unsupervised*** [Machine Learning Algorithms]()  (Part 2: Dimensionality Reduction \& Anomaly Detection)
-
-<br>
-
-| [Criterion]() | [PCA]() | [t-SNE]() | [Isolation Forest]() | [Local Outlier Factor (LOF)]() |
-| :-- | :-- | :-- | :-- | :-- |
-| [Model Type]() | Linear transform | Probabilistic mapping | Tree-based anomaly | Density-based anomaly |
-| [Overfitting Tendency]() | Low | Moderate | Low | Low |
-| [Interpretability]() | Moderate | Low | Moderate | Moderate |
-| [Training Speed]() | Very fast | Slow (large data) | Fast | Moderate |
-| [Prediction Speed]() | Very fast | Slow | Very fast | Moderate |
-| [Scalability]() | Good | Poor | Good | Moderate |
-| [Needs Normalization]() | Yes | Yes | Usually not | Usually not |
-| [Non-linear Capability]() | No | Yes | No | Yes |
-| [Useful For]() | Feature reduction, visualization | Visualization high-dim data | Outlier detection | Outlier detection |
-| [Typical Application]() | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
-
-
-
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
 
-## 👨🏽‍🚀 [Main Contributors]()
+## 👨🏽‍🚀 Main Contributors
+
+Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ collaborators.
 
 <br>
-
-###### <p align="center"> *Showcasing our top contributors — explore the [full community](https://github.com/orgs/Mindful-AI-Assistants/people) of [40+]() collaborators*
-
-<br><br>
 
 
 > [!TIP]
 > **Core Contributors**
 >
-> ⟡ [Fabiana ⚡ Campanari]() — Founder · BSc in Human-Centered Data Science & Psychology (PUC-SP) · Researcher in Human-Centered AI & Data Science (PUC-SP) · Software Developer · Designer · Psychologist  (PUC-SP)
+> ⟡ [Fabiana ⚡ Campanari](https://github.com/FabianaCampanari) — Founder · Psychologist (PUC-SP) · BSc candidate in Human-Centered AI & Data Science (PUC-SP) · Researcher · Software Developer · Designer
 >
-> ⟡ [Andson Ribeiro](https://github.com/andsonandreribeiro09) — BSc in Human-Centered Data Science (PUC-SP) · Postgraduate in TIDD — Intelligent Technologies and Digital Design (PUC-SP)
-> 
-> *Ordered by level of contribution to the proje
-
-<!--
+> ⟡ [Andson Ribeiro](https://github.com/andsonandreribeiro09) — BSc in Human-Centered Data Science (PUC-SP) · Postgraduate in TIDD, Intelligent Technologies and Digital Design (PUC-SP)
 >
-> ⟡ [Pedro Vyctor](https://github.com/ppvyctor) — BSc in Human-Centered AI & Data Science  
->
-> *Ordered by level of contribution to the project*
--->
-
-<br><br>
-
+> *Ordered by level of contribution to the project.*
 
 > [!NOTE]
+> ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP
 >
-> ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/?utm_source=chatgpt.com) — > Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP.
-> 
-> ✦ [**Prof. Dr. Erick Bacconi**](https://www.linkedin.com/in/eric-bacconi-423137/?utm_source=chatgpt.com) — Undergraduate Program Coordinator, Human-Centered AI & Data Science (CDIA), PUC-SP.
+> ✦ [**Prof. Dr. Erick Bacconi**](https://www.linkedin.com/in/eric-bacconi-423137/) — Coordinator, CDIA, PUC-SP
 >
-> ✦ [**Prof. Dr. Daniel Gatti**](https://www.linkedin.com/in/dgatti/?utm_source=chatgpt.com) — Academic Advisor, Postgraduate Program in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
-> 
-> ✦ [**Prof. Dr. Sandra Bozolan**]() — Professor of Computer Science, Data Science, and Artificial Intelligence; Postdoctoral Researcher in Intelligent Technologies and Digital Design (TIDD), PUC-SP.
+> ✦ [**Prof. Dr. Daniel Gatti**](https://www.linkedin.com/in/dgatti/) — Academic Advisor, TIDD, PUC-SP
+>
+> ✦ **Prof. Dr. Sandra Bozolan** — Professor of Computer Science, Data Science and AI; Postdoctoral Researcher, TIDD, PUC-SP
 
 
 
 <br><br>
 
-
-## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
-
-<br>
-
-
-#### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
-
-
-<br>
-
-### <p align="center"> <img src="https://github.com/user-attachments/assets/9100eed9-ba9b-4c1d-b685-06c66c3b85b1" />
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
-<p align="center">  ────────────── ⊹🔭๋ ──────────────
 
+## 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
 
-<br>
+#### <p align="center"> 🛸 My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
-<p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
+### <p align="center"> <img src="https://github.com/user-attachments/assets/9100eed9-ba9b-4c1d-b685-06c66c3b85b1" alt="Contact animation" /></p>
+
+<p align="center">  ────────────── ⊹🔭๋ ──────────────</p>
+
+<p align="center"> ➣➢➤ <a href="#top">Back to Top</a></p>
   
 
   
-#
- 
-##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Assistants/CDIA-Entrepreneurship-Soft-Skills-PUC-SP/blob/21961c2693169d461c6e05900e3d25e28a292297/LICENSE)
+<br><br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br><br>
+
+## [License]()
+
+Copyright © 2026 MindFul AI Research / Fabiana Campanari. **All rights reserved.**<br>
+The content of this repository (texts, artwork and visual identity) may not be copied, modified, distributed or used to create derivative works without prior written permission, except as permitted by GitHub’s Terms of Service and applicable law. Forks made to submit pull requests to this repository are welcome. Other repositories are governed by their own licenses. Third-party materials belong to their respective owners.<br>
+Contact: [mindful-ai-lab@proton.me](mailto:mindful-ai-lab@proton.me) · [Full license](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.md) · [Licença em português](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.pt-BR.md)
+
