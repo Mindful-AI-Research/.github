@@ -10,7 +10,7 @@
 　　　　　⠀　　　　⠀　　,
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　 　　⠀　　　⠀.　
  　　˚　　　⠀　⠀  　　,　  <p align="center">  [𝚿](https://github.com/user-attachments/assets/4d29c964-8c36-456e-8a04-68fab9ac710c) *𝑬𝒗𝒆𝒓𝒚 𝒐𝒏𝒆 𝒊𝒔 𝒖𝒏𝒊𝒒𝒖𝒆 𝒊𝒏 𝒕𝒉𝒆𝒊𝒓 𝒐𝒘𝒏 𝒘𝒂𝒚*  .⭒⋅⊹｡
-　　　　　　　　　　　　　.
+　　　　　　　　　　　　　
 　　　　　　*　　⠀  　　　　　　　　　　　　
 
 　　　　.　　　　.　　　⠀
@@ -59,7 +59,7 @@ $$
 \color{#83C0DD}\right)
 $$
 
-⠀⠀　　　　.     　　. 　　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[✦](https://github.com/user-attachments/assets/f2fa0d48-79f3-45b1-9d47-4e120b8cd686)⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀✦⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
 
   　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. ⠀⠀⠀
 
@@ -186,7 +186,10 @@ $$
 
 
 　　. 　　　　　　　　　    　　　⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀
-⠀⠀⠀⠀　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀          　　.                               .　　　　　　　.　　　　　.     　　. 　　　　　     　  . 　　˚　⠀　   　　　,　　　　　　　　˚　
+⠀⠀⠀⠀　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀          　　.                               .　　　　　　　
+⠀⠀　　　　.     　　. 　　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[✦](https://github.com/user-attachments/assets/f2fa0d48-79f3-45b1-9d47-4e120b8cd686)⠀⠀⠀ 　　　 ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　　　　
+
+  　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. 　　　　　.     　　. 　　　　　     　  . 　　˚　⠀　   　　　,　　　　　　　　˚　
 
 　˚　　　　　　　　　　　　　　　　.⠀ 　　　　　　　　　　.　　　　　　　　.
 
@@ -200,8 +203,10 @@ $$
 　　　　　                                              　　　⠀  　         　　　　　　　　　　　　　  　　　　　　　　　 
 
 ###### <p align="center"> [↗](https://github.com/Mindful-AI-Research/.github/blob/f6f25a2c5a47bec52778d11caaa167b8297ef069/A%20Definition%20of%20AGI.pdf) *A Definition of AGI*  　[↗](https://github.com/Mindful-AI-Research/.github/blob/64eb6ea4978efe1c0f718426d715d6728c9b6157/AI_in_Cybersecurity_Practical_Guide.pdf) *AI Cybersecurity Guide*
-<!-- ========= Start SPONSOR BADGE ========= -->
 
+<br>
+
+<!-- ========= Start SPONSOR BADGE ========= -->
 <p align="center">
 
   <a href="https://github.com/sponsors/Mindful-AI-Research">
@@ -216,12 +221,14 @@ $$
 ⠀⠀⠀⠀..   　ﾟ                   ⠀⠀⠀⠀.　　　　　　　　　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀       　, 　　　,  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   　                     . 　　˚　⠀　   　　　,　　　　　　　　˚　⠀⠀⠀⠀⠀⠀⠀⠀⠀  .　　　　           　.　　                         　ﾟ .　                        　　          　　. 　⠀⠀                                                                                                   .　　　　　　　　　　　　.       
 
 ### <p align="center"> ✯ **[𝒪𝓃ℯ𝓃ℯ𝓈𝓈 𝒞ℴ𝓃𝓈𝒸𝒾ℴ𝓊𝓈𝓃ℯ𝓈𝓈](https://github.com/user-attachments/assets/a521fe68-b792-49ac-a139-a8a83b7c2be2)** ✯
+
+<br>
+
 ###### <p align="center"> *A visual reflection on digital consciousness and human identity* -  🎶 *Creation by Fabi* 🖤
 
 .　　　　.　　　　　　　　　　　　. 　　⠀　  　　　.　                   　.　　                      　ﾟ       .　                        　　          　             　. 　⠀⠀                                                    　.　　                         .　　　　　　　　　　　　.    　    　　.　　                　ﾟ .　　　　　.   
 
 <!-- ========= START VIDEO ========= -->      
-
 https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 <!-- ========= END VIDEO ========= -->
 
@@ -240,34 +247,40 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 
 <br><br><br>
 
-<!-- ========= START ABOUT US ========= -->
-## [About Us]()
+<!-- =================================== START ABOUT ========================== -->
+## [About]()
 
-𖤐 [**Mindful AI**]()  is an open-source organization born from a vision: to integrate technology, human consciousness, and ethical intelligence into a new paradigm of innovation.
+**MindFul AI Research** is an independent research and innovation lab advancing **human-centered artificial intelligence** through applied research, technological development, interdisciplinary collaboration and responsible innovation.
 
-Founded by 👩🏻‍🚀 [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari); designer, software developer, psychologist, and researcher in Data Science and Humanistic AI, currently pursuing her fourth undergraduate degree at PUC–SP (Pontifícia Universidade Católica de São Paulo).
+Founded by [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari), a multidisciplinary professional with academic backgrounds in Design, Software Development and Psychology, currently pursuing undergraduate studies in Data Science and Artificial Intelligence at PUC-SP (Pontifícia Universidade Católica de São Paulo).
 
-Her multidisciplinary journey bridges technology, human behavior, cognition, and consciousness, shaping the foundation of Mindful AI as a convergence of:
+The lab brings together technology, human behavior, cognition, design and semiotics to investigate how people perceive, interpret, communicate and interact with intelligent systems.
+
+PUC-SP’s Data Science and Artificial Intelligence program received a [five-star rating](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) in the 2024 Guia da Faculdade.
 
 <br>
 
-[𖤐]()  Intelligence <br>
-[𖤐]()  Ethics & Governance <br>
-[𖤐]()  Cognitive Science <br>
-[𖤐]() Collective Intelligence <br>
-[𖤐]() Human-Centered Design
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br>
+
+> [!TIP]
+> Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
+
+<br><br>
+
+> [!NOTE]
+> *Every project, every model, every line of code moves us closer to a shared vision:*
+> *a future where* ***AI serves humanity***. ***Never the other way around.***
+
+<br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
 
-We proudly highlight PUC–SP’s [top-rated (5-star ⭐)](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) program in Data Science and Artificial Intelligence (Humanistic AI), the only one in Brazil integrating AI, Ethics, Governance, and Responsible AI in alignment with the EU AI Act.
-
-Today, Mindful AI grows as a collaborative organization with 42+ contributors, building solutions aligned with the future of Human-Centered AI.
-
-
-<br><br>
-
-
+<!-- ===================================== Our Mission ===================================== -->
 ## [Our Mission]()
 
 </sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
@@ -282,7 +295,7 @@ Today, Mindful AI grows as a collaborative organization with 42+ contributors, b
 </sub>We believe true progress is not only technological , but [**human**](), [**ethical**](), and [**conscious.**]()</sub>
 
 
-<br><br>
+<br>
 
 > [!IMPORTANT]
 >
@@ -290,7 +303,12 @@ Today, Mindful AI grows as a collaborative organization with 42+ contributors, b
 >  *Shaping a future where* [***AI Serves Humanity***]() ; [***Never the Opposite***]().
 
 
-<br><br>
+<br>
+
+
+
+
+<br>
 
 
 ##  [Governance & Responsible AI]()
