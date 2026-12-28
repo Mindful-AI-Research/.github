@@ -224,9 +224,10 @@ $$
 
 <br>
 
-###### <p align="center"> *A visual reflection on digital consciousness and human identity* -  🎶 *Creation by Fabi* 🖤
 
-.　　　　.　　　　　　　　　　　　. 　　⠀　  　　　.　                   　.　　                      　ﾟ       .　                        　　          　             　. 　⠀⠀                                                    　.　　                         .　　　　　　　　　　　　.    　    　　.　　                　ﾟ .　　　　　.   
+.　　　　.　　　　　　　　　　　　. 　　⠀　  　　　.　                   　.　　                      　ﾟ       .　         　　.　　　　　.   ⠀⠀⠀⠀ 　.　               　　          　             　
+
+###### <p align="center"> *A visual reflection on digital consciousness and human identity* -  🎶 *Creation by Fabi* 🖤
 
 <!-- ========= START VIDEO ========= -->      
 https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
