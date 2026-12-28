@@ -262,26 +262,25 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br>
+<br><br>
 
 > [!TIP]
 > Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
 
 <br><br>
 
-> [!NOTE]
+> [!IMPORTANT]
 > *Every project, every model, every line of code moves us closer to a shared vision:*
-> *a future where* ***AI serves humanity***. ***Never the other way around.***
+> *a future where* [***AI serves humanity***](). [***Never the other way around.***]()
 
 <br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br><br>
+<br>
 
-
-<!-- ===================================== Our Mission ===================================== -->
-## [Our Mission]()
+<!-- ===================================== Mission ===================================== -->
+## [Mission]()
 
 </sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
 
@@ -292,108 +291,162 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <br>
 
-</sub>We believe true progress is not only technological , but [**human**](), [**ethical**](), and [**conscious.**]()</sub>
-
-
-<br>
-
-> [!IMPORTANT]
->
->  *Every project, every model, every line of code contributes to a greater mission:*
->  *Shaping a future where* [***AI Serves Humanity***]() ; [***Never the Opposite***]().
-
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 
+<!-- ===================================== Research Fronts ===================================== -->
+## [Research Fronts]()
 
+
+𖤐 Machine Learning & Data Science<br>
+𖤐 Responsible AI, Governance & Evaluation<br>
+𖤐 Data Engineering<br>
+𖤐 Computer Vision & Geospatial AI<br>
+𖤐 Financial AI & Analytics<br>
+𖤐 Digital Marketing & Growth<br>
+𖤐 Social Media Marketing & Analytics<br>
+𖤐 Research, Innovation & Soft Skills<br>
+𖤐 Agentic AI & LLM Engineeri
+
+<br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 
-##  [Governance & Responsible AI]()
+<!-- ===================================== Featured Projects ===================================== -->
+## [Featured Projects]()
 
-</sub>We embed [**AI Governance by Design**]() into every solution — ensuring that intelligence is developed with responsibility, ethics, and human alignment from the ground up.</sub>
+A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
-<b><b>
 
-[***Our approach is guided by***:]()
-
-[-]()  🇧🇷 Brazilian AI Strategy  <br>
-[-]() 🌍 Global Responsible AI frameworks  <br>
-[-]()  ⚖️ Core ethical principles: fairness, accountability, transparency  <br>
+### *Machine Learning & Data Science*
 
 <br>
 
-[***We design systems that are***:]()
-
-[-]()  Explainable  <br>
-[-]()  Auditable  <br>
-[-]()  Secure  <br>
-[-]()  Human-centered and aligned with societal values  <br>
-
-
-<br><br>
-
-
-##  [Governance, Risk & Compliance (GRC)]()
-
-At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
-
-<sub>We operationalize governance through structured risk management, regulatory alignment, and continuous oversight.</sub>
+| Project | What it does |
+|:--|:--|
+| [FIIs Investor Intelligence](https://github.com/Mindful-AI-Research/fiis-investor-intelligence-thesis) | NLP, RAG and Big Data for Brazilian REITs |
+| [Neural Networks Hub](https://github.com/Mindful-AI-Research/1-ai-ml_neural-networks_hub) | From MLPs to CNNs, GANs and reinforcement learning |
+| [Gradient Boosting & Low-Default](https://github.com/Mindful-AI-Research/2-social-buzz-ai-GBoost-and-LowDefault-Modeling) | Credit risk with imbalanced data |
+| [Social Buzz AI](https://github.com/Mindful-AI-Research/1-social-buzz-ai-main) | Social media, sentiment analysis and ML |
 
 <br>
 
-[***Our framework ensures alignment with:***]()
 
-[-]()  🇧🇷 Alignment with the Brazilian AI Strategy <br>
-[-]()  🇪🇺 EU AI Act  <br>
-[-]()  🔐 Data protection regulations (LGPD/GDPR principles) 
+### *Responsible AI, Governance & Evaluation*
 
 <br>
 
-[***Our approach integrates:***]()
-
-[-]()  Risk assessment and mitigation <br> 
-
-[-]()  Continuous monitoring, auditing, and lifecycle management  <br>
-
-[-]()  Regulatory compliance and documentation practices  <br>
-
-[-]()  Transparency, explainability, and verifiable trustworthiness — ensuring AI systems are interpretable, auditable, aligned with global standards, and grounded in truthful, evidence-based, and reproducible outputs  
-
-<br><br>
-
-## [What We Offer]()
-
-</sub>Mindful AI Assistants provides a complete ecosystem of AI solutions designed to:</sub>
+| Project | What it does |
+|:--|:--|
+| [Model Evaluation & Selection](https://github.com/Mindful-AI-Research/1-ai-ml-model-evaluation-benchmarking-selection-consulting) | Benchmarking, calibration and reproducibility |
+| [MCP AI Incident Governance](https://github.com/Mindful-AI-Research/3-distributed-system-mcp-ai-incident-ethics-governance) | Traceable AI incident analysis |
+| [Human-Centered AI: Ethics & Governance](https://github.com/Mindful-AI-Research/4-Entrepreneurship_Humanistic-AI-Ethics-PUCSP-Stanford-EU-AI-Act) | AI governance and compliance framework |
+| [Mindful Emotional AI](https://github.com/Mindful-AI-Research/2-Entrepreneurship-Project-Startup-Mindful-Emotional-AI-Scalable-Ethical-InferenceOps) | Ethical Emotion AI startup project |
 
 <br>
 
-[-]() Reduce operational costs <br>
-[-]() Improve decision-making accuracy <br>
-[-]() Automate complex workflows <br>
-[-]() Scale intelligent systems responsibly
+### *Computer Vision & Geospatial AI*
+
+| Project | What it does |
+|:--|:--|
+| [Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper) | Bus-access inequality in São Paulo |
+| [FabiWay App](https://github.com/Mindful-AI-Research/5-project-ai-ml-geospatial-FabiWay-app) | Maps and routing for the Transit Desert results |
+| [Helipad Detector](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector) | Rooftop helipads with YOLO and satellite imagery |
+| [EMNIST Vision Intelligence](https://github.com/Mindful-AI-Research/2-project-ai-ml-emnist-vision-intelligence) | Handwritten character recognition |
 
 <br>
 
-#
+### *Data Engineering, Research & Innovation*
+
+| Project | What it does |
+|:--|:--|
+| [No-SQL: Databases in Practice](https://github.com/Mindful-AI-Research/No-SQL) | Relational and non-relational databases |
+| [Web Scraping](https://github.com/Mindful-AI-Research/web-scrapping) | Automated data collection |
+| [Smart City Laguna: IoT](https://github.com/Mindful-AI-Research/planet-smart-city-laguna-iot-pucsp) | IoT, modeling and decision support |
+| [SP2024 Election Analysis](https://github.com/Mindful-AI-Research/SP2024-Election-Analysis) | Voting and abstention patterns |
+| [HackaPUCSP 2024](https://github.com/Mindful-AI-Research/HackaPUCSP-2024) | Data science and AI hackathon |
+
+<br>
+
+### *Agentic AI & LLM Engineering*
+
+| Project | What it does |
+|:--|:--|
+| [AI, Robotics & Intelligent Agents Hub](https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub) | Research and consulting hub |
+| [HabitSync](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync) | Voice-guided, explainable AI agent for couples |
+| [Fine-tuning Ministral 3](https://github.com/Mindful-AI-Research/Fine-tuning-Ministral-3-with-Unsloth) | Fine-tuning, quantization and local inference with Unsloth |
+| [SumBot](https://github.com/Mindful-AI-Research/SumBot) | Message summarization chatbot |
+
+
+<br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br>
+
+<!-- ===================================== Tech Stack ===================================== -->
+## [Tech Stack]()
+
+<br>
+
+| Area | Tools |
+|:--|:--|
+| Machine Learning | Python · scikit-learn · TensorFlow · PyTorch · XGBoost · LightGBM · H2O · SHAP · LIME |
+| LLMs & NLP | RAG · FAISS · BM25 · BERT · NLTK · Unsloth · OpenAI API · MCP · IBM Watson |
+| Vision & Geospatial | YOLO · Roboflow · GeoPandas · OpenStreetMap · MapLibre · GTFS |
+| Data | PostgreSQL · SQL Server · Oracle · MongoDB · Redis · Hadoop · Selenium · BeautifulSoup |
+| Apps & DevOps | Streamlit · Power BI · pytest · GitHub Actions |
+
+
+<br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<br>
+
+<!-- =====================================  Responsible AI & Governance ===================================== -->
+## [Responsible AI & Governance]()
+
+We apply **AI governance by design**, with emphasis on transparency, explainability, algorithmic accountability and human oversight.
+
+[-]() We consider the EU AI Act, Brazil’s LGPD and the GDPR, where applicable, as well as the Brazilian AI Strategy. <br>
+[-]() We design with risk assessment, monitoring, auditability and documentation in mind. <br>
+[-]() We value reproducible, evidence-based results.
+
+
+<b>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+<r>
+
+
+<!-- =====================================  What We Build ===================================== -->
+## [What We Build]()
+
+- **AI copilots, agents and bots** for analysis, coding and decision support
+- **Predictive systems** for forecasting and pattern recognition
+- **Generative AI** for summarization, ideation and content
+- **Automation** of operational workflows
 
 <br>
 
 ### *<p align="center"> One People. One World. One Spirit... [We Are All One](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d)!* 🌎🤍 
 
+<br><br>
 
-<br>
-
- <p align="center">
+<p align="center">
   <a href="https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/ec7cf74f-d626-4160-959c-e73df5a852e2">
-    <img src="https://github.com/user-attachments/assets/b22f1f19-441d-4e27-963c-88bbb5ab7891" width="450" />
+    <img src="https://github.com/user-attachments/assets/b22f1f19-441d-4e27-963c-88bbb5ab7891" width="450" alt="We are all one" />
   </a>
 </p>
 
-
-<br>
+<br><br>
 
 #### <p align="center">  ***TOGETHER WE ARE STRONGER, TOGETHER [WE WILL CHANGE THE WORLD!](https://github.com/FabianaCampanari/FabianaCampanari/assets/113218619/665fbed5-68e9-459c-8106-8a9b53bb74e0)*** 🌎
 
@@ -401,7 +454,14 @@ At Mindful AI, Compliance is a Core Pillar, Not an Afterthought.
 
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
 
- <br><br>
+
+<b>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+ <br>
+
+===========
 
 ## [Core Technologies]()
 
