@@ -1,18 +1,25 @@
 # License
 
-Copyright © 2026 Mindful AI Research / Fabiana Campanari.
-**All rights reserved.**
+[🇧🇷 Português](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.pt-BR.md) · **🇬🇧 English**
 
-No part of this repository or website, including its source code, design, text, graphics, animations and media, may be copied, modified, distributed, published or used to create derivative works without prior written permission from the copyright holder.
+<br>
 
-This repository is made publicly available for viewing only. Viewing and forking within GitHub are permitted solely as provided by GitHub's Terms of Service; no other license or right is granted.
+Copyright © 2026 MindFul AI Research / Fabiana Campanari. All rights reserved.
 
-Third-party materials (fonts, quotations, music, images, video, papers and books by other authors) remain the property of their respective owners and are subject to their own terms.
+## 1. Scope
+This license covers the content of this repository: texts, artwork (including the ASCII and Unicode art), media and visual identity. Other repositories are governed by their own licenses.
 
-The software and content are provided "as is", without warranty of any kind.
+## 2. Restrictions
+No part of this content may be copied, modified, distributed or used to create derivative works without prior written permission, except as permitted by GitHub’s Terms of Service and applicable law.
 
-If the English and Portuguese versions differ, the English version prevails.
+## 3. Contributions
+Forks made to submit pull requests to this repository are welcome. By submitting a contribution, you confirm that you have the right to share it and you authorize MindFul AI Research to use, modify and distribute it as part of this project.
 
-Contact: fabicampanari@proton.me
+## 4. Third-party materials
+Third-party materials, names and trademarks belong to their respective owners and remain subject to their own terms.
 
-[Versão em português](LICENSE.pt-BR.md)
+## 5. No warranty
+This content is provided “as is”, without warranty of any kind.
+
+## 6. Contact
+Permission requests: mindful-ai-lab@proton.me
