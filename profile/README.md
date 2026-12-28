@@ -318,7 +318,7 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
 
-### *Machine Learning & Data Science*
+### [*Machine Learning & Data Science*]()
 
 <br>
 
@@ -376,6 +376,92 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [HabitSync](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync) | Voice-guided, explainable AI agent for couples |
 | [Fine-tuning Ministral 3](https://github.com/Mindful-AI-Research/Fine-tuning-Ministral-3-with-Unsloth) | Fine-tuning, quantization and local inference with Unsloth |
 | [SumBot](https://github.com/Mindful-AI-Research/SumBot) | Message summarization chatbot |
+
+
+<br><br>
+
+<!-- ===================================== More Projects ===================================== -->
+### [***More Projects***]()
+
+Click the arrow to open each area.
+
+<details>
+<summary>🔷 <b>Agentic AI &amp; LLM Engineering (2)</b></summary>
+
+<br>
+
+| Project | What it does |
+|:--|:--|
+| [The Hidden Game of Growth Marketing: Phone Farms and RPA](https://github.com/Mindful-AI-Research/3-ai-robotics-intel-agents_cloud-android-rpa) | Academic research and technical framework on growth marketing at scale: cloud Android RPA, SOCKS5 anti-detect routing, Telegram bot automation and multimodal AI synthetic media. |
+| [AI Chatbots: IBM Watson](https://github.com/Mindful-AI-Research/AI-Chatbots-IBM-Watson) | Resources for building chatbots with IBM Watson Assistant and UX concepts. |
+
+</details>
+
+<details>
+<summary>🟣 <b>Machine Learning &amp; Data Science (14)</b></summary>
+
+<br>
+
+| Project | What it does |
+|:--|:--|
+| [Model Validation & Hyperparameter Optimization](https://github.com/Mindful-AI-Research/2-ai-ml-model-validation-and-hyperparameter-optimization) | Explores reproducible model validation and hyperparameter optimization. |
+| [Social Pulse: Academic Performance](https://github.com/Mindful-AI-Research/8-social-buzz-ai-Project-Social-Pulse-A-Machine-Learning-Approach-to-Academic-Performance-Modeling) | Uses anonymized data to explore and model academic performance. |
+| [Fake News Detection: ML BR](https://github.com/Mindful-AI-Research/6-social-buzz-ai-fake-news-detection-ml-br) | Academic project applying ML algorithms to fake news detection. |
+| [Social Buzz: NLP Class 2](https://github.com/Mindful-AI-Research/5-social-buzz-ai-Natural_Language_Processing-NLP-Class_2) | Public template for a tweet sentiment-analysis pipeline. |
+| [Social Buzz: NLP Class 1](https://github.com/Mindful-AI-Research/4-social-buzz-ai--Natural_Language_Processing-NLP-Class_1) | Resources and practical implementations covering NLP fundamentals. |
+| [Support Vector Machines: SVM](https://github.com/Mindful-AI-Research/3-social-buzz-ai-Support-Vector-Machines-SVM) | Combines theory, practical code, and visualization for SVM classification. |
+| [BrainCode: From Tensors to ANNs](https://github.com/Mindful-AI-Research/1.1-project-ai-ml-Brain-made-of-Code-from-Tensors-to-ANNs) | Hands-on guide covering tensors, neural networks, formulas, and model evaluation. |
+| [Price Prediction & Data Scaling](https://github.com/Mindful-AI-Research/Linear-Regression_Price-Prediction_DataScalingAnalysis) | Demonstrates price prediction using linear regression and data-scaling analysis. |
+| [Movie Revenue Analysis](https://github.com/Mindful-AI-Research/MovieRevenueAnalysis) | Examines movie companies’ revenue, release strategies, and financial performance. |
+| [Customer Churn](https://github.com/Mindful-AI-Research/Customer-Churn) | Studies telecommunications customer retention through predictive modeling. |
+| [Credit Card Default Prediction](https://github.com/Mindful-AI-Research/credit-card-prediction) | Predictive modeling to assess the likelihood of credit card default. |
+| [Spaceship: Passenger Prediction](https://github.com/Mindful-AI-Research/spaceship) | Competition project predicting passengers transported to an alternate dimension. |
+| [Diamond Valuation Prediction](https://github.com/Mindful-AI-Research/DiamondValuationPrediction) | Diamond valuation using quantitative modeling and visualization tools. |
+| [AI/ML: Papers, Code & More](https://github.com/Mindful-AI-Research/Top-AI-ML-Algos-Paper-Code-and-More) | Collection of AI and machine learning resources. |
+
+</details>
+
+<details>
+<summary>🟢 <b>Responsible AI, Governance &amp; Evaluation (3)</b></summary>
+
+<br>
+
+| Project | What it does |
+|:--|:--|
+| [Governance and Algorithms](https://github.com/Mindful-AI-Research/Governance-and-Algorithms_Main_Repository) | Main repository on governance and algorithms. |
+| [Black-Box Models & Explainable AI](https://github.com/Mindful-AI-Research/7-social-buzz-ai-Black-Box-Models--in-AI--Data-Science) | Explores black-box models, interpretability, and AI transparency. |
+| [HealthTeam: Gaslighting Research](https://github.com/Mindful-AI-Research/HealthTeam-GaslightingResearch-Repository) | Guidance on recognizing, preventing, and addressing workplace gaslighting. |
+
+</details>
+
+<details>
+<summary>🟡 <b>Research, Innovation &amp; Soft Skills (7)</b></summary>
+
+<br>
+
+| Project | What it does |
+|:--|:--|
+| [Business Game Simulation](https://github.com/Mindful-AI-Research/3-Project-Business-Game-Simulation-Applied) | Business simulation exploring ethical entrepreneurship, revenue, and profitability. |
+| [Soft Skills for Technology Professionals](https://github.com/Mindful-AI-Research/SoftSkills-Human-Centered--AI-DataScience-PucSP) | Materials on interpersonal skills and humanistic development in technology. |
+| [Ethical Entrepreneurship & Innovation](https://github.com/Mindful-AI-Research/1-Ethical_Entrepreneurship_Innovation_Humanistic-AI-DataScience-PucSP) | Resources on entrepreneurship, innovation, and AI business development. |
+| [Lacan: Psychoanalysis, Mathematics & Graphs](https://github.com/Mindful-AI-Research/lacan-psychoanalysis-math-graphs) | Explores Lacanian theory through mathematical and graph-based representations. |
+| [MindfulAI Family Album](https://github.com/Mindful-AI-Research/MindfulAI-FamilyAlbum) | Motivational introduction to the MindfulAI community. |
+| [Storytelling for Data Science & AI](https://github.com/Mindful-AI-Research/storytelling-2024-25) | PUC-SP materials on communicating data science and AI through storytelling. |
+| [Mindful: Organization Profile](https://github.com/Mindful-AI-Research/.github) | Introduces Mindful and its AI, automation, agent, and prediction initiatives. |
+
+</details>
+
+<details>
+<summary>🟠 <b>Data Engineering (1)</b></summary>
+
+<br>
+
+| Project | What it does |
+|:--|:--|
+| [Table Tennis Scorekeeper](https://github.com/Mindful-AI-Research/tabletennis-scorekeeper) | Application for managing table tennis scores and player rankings. |
+
+</details>
+
 
 
 <br>
