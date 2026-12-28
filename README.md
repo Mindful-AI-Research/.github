@@ -203,8 +203,10 @@ $$
 　　　　　                                              　　　⠀  　         　　　　　　　　　　　　　  　　　　　　　　　 
 
 ###### <p align="center"> [↗](https://github.com/Mindful-AI-Research/.github/blob/f6f25a2c5a47bec52778d11caaa167b8297ef069/A%20Definition%20of%20AGI.pdf) *A Definition of AGI*  　[↗](https://github.com/Mindful-AI-Research/.github/blob/64eb6ea4978efe1c0f718426d715d6728c9b6157/AI_in_Cybersecurity_Practical_Guide.pdf) *AI Cybersecurity Guide*
-<!-- ========= Start SPONSOR BADGE ========= -->
 
+<br>
+
+<!-- ========= Start SPONSOR BADGE ========= -->
 <p align="center">
 
   <a href="https://github.com/sponsors/Mindful-AI-Research">
@@ -245,8 +247,8 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 
 <br><br><br>
 
-<!-- ========= START ABOUT US ========= -->
-## About Us
+<!-- =================================== START ABOUT ========================== -->
+## [About]()
 
 **MindFul AI Research** is an independent research and innovation lab advancing **human-centered artificial intelligence** through applied research, technological development, interdisciplinary collaboration and responsible innovation.
 
@@ -256,29 +258,29 @@ The lab brings together technology, human behavior, cognition, design and semiot
 
 PUC-SP’s Data Science and Artificial Intelligence program received a [five-star rating](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) in the 2024 Guia da Faculdade.
 
-<br><br>
+<br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br><br>
+<br>
 
 > [!TIP]
 > Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
 
 <br><br>
 
-> [!IMPORTANT]
+> [!NOTE]
 > *Every project, every model, every line of code moves us closer to a shared vision:*
 > *a future where* ***AI serves humanity***. ***Never the other way around.***
 
-<br><br>
+<br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
 
-<!-- ===================================== START OVERVIEW ===================================== -->
+<!-- ===================================== Our Mission ===================================== -->
 ## [Our Mission]()
 
 </sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
@@ -293,7 +295,7 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 </sub>We believe true progress is not only technological , but [**human**](), [**ethical**](), and [**conscious.**]()</sub>
 
 
-<br><br>
+<br>
 
 > [!IMPORTANT]
 >
@@ -301,7 +303,12 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 >  *Shaping a future where* [***AI Serves Humanity***]() ; [***Never the Opposite***]().
 
 
-<br><br>
+<br>
+
+
+
+
+<br>
 
 
 ##  [Governance & Responsible AI]()
