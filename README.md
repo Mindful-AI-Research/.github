@@ -78,9 +78,7 @@ $$
 \space
 \color{#579FE1}{\textbf{science.}}
 }
-$$
-
-$$
+\qquad
 \Huge{
 \color{#579FE1}{\textbf{Study}}
 \space
