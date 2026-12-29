@@ -9,7 +9,7 @@
 　　　　　　　　　　　　　　. 　　
 　　　　　⠀　　　　⠀　　,
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　 　　⠀　　　⠀.　
- 　　˚　　　⠀　⠀  　　,　  <p align="center">  [𝚿](https://github.com/user-attachments/assets/4d29c964-8c36-456e-8a04-68fab9ac710c) *𝑬𝒗𝒆𝒓𝒚 𝒐𝒏𝒆 𝒊𝒔 𝒖𝒏𝒊𝒒𝒖𝒆 𝒊𝒏 𝒕𝒉𝒆𝒊𝒓 𝒐𝒘𝒏 𝒘𝒂𝒚*  .⭒⋅⊹｡
+ 　　˚　　　⠀　⠀  　　,　  <p align="center">  [𝚿](https://github.com/user-attachments/assets/4d29c964-8c36-456e-8a04-68fab9ac710c) *𝑬𝒗𝒆𝒓𝒚𝒐𝒏𝒆 𝒊𝒔 𝒖𝒏𝒊𝒒𝒖𝒆 𝒊𝒏 𝒕𝒉𝒆𝒊𝒓 𝒐𝒘𝒏 𝒘𝒂𝒚*  .⭒⋅⊹｡
 　　　　　　　　　　　　　
 　　　　　　*　　⠀  　　　　　　　　　　　　
 
@@ -70,21 +70,29 @@ $$
 \space
 \color{#1265DA}{\textbf{the}}
 \space
-\color{#2474DC}{\textbf{science}}
+\color{#2474DC}{\textbf{art}}
 \space
 \color{#3583DE}{\textbf{of}}
 \space
-\color{#4692E0}{\textbf{art.}}
+\color{#4692E0}{\textbf{the}}
 \space
+\color{#579FE1}{\textbf{science.}}
+}
+$$
+
+$$
+\Huge{
 \color{#579FE1}{\textbf{Study}}
 \space
 \color{#67ABE0}{\textbf{the}}
 \space
-\color{#76B6DF}{\textbf{art}}
+\color{#76B6DF}{\textbf{science}}
 \space
 \color{#83C0DD}{\textbf{of}}
 \space
-\color{#8BC8DA}{\textbf{science.}}
+\color{#8BC8DA}{\textbf{the}}
+\space
+\color{#8BC8DA}{\textbf{art.}}
 }
 $$
 
@@ -130,6 +138,7 @@ $$
 \color{#67ABE0}{\textbf{else.}}
 }
 $$
+
 　　　　　
 . ⠀⠀⠀⠀⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.　　　　　           　* 　　　　　　　　.　　　ﾟ 
 
@@ -139,7 +148,7 @@ $$
 ⠀
 
 #### <p align="center"> <sub>    [𝛂](https://github.com/user-attachments/assets/16c7b9ad-5cab-46aa-b096-2c0cbd7b7d7b) ———⋅⋆ [♂️](https://github.com/user-attachments/assets/1dc90875-ea1a-47e3-a24d-550738723bda)⋅⋆  —— [𓋹](https://github.com/user-attachments/assets/bc8fa49e-701e-438b-a88a-77a3914bfbb6) —— ⋅⋆[♀️](https://github.com/user-attachments/assets/ac2bbc8b-72ab-44b3-9979-0e5a0cf559e9)⋅⋆  ——— [Ω](https://github.com/user-attachments/assets/aaa05f34-97ae-4dc2-bd68-a1179a29bc7b) </sub>
-#### <p align="center"> <sub>  [✠]() Lo Ringraziamo [Da Vinci ](https://github.com/user-attachments/assets/b172e8b1-86f9-4003-9945-b60e4926e6a7) ! [✠](https://github.com/user-attachments/assets/15d99c3e-a1fa-4bbf-afc7-420398fdca4c) </sub>
+#### <p align="center"> <sub>  [✠]() Grazie, [Leonardo da Vinci](https://github.com/user-attachments/assets/b172e8b1-86f9-4003-9945-b60e4926e6a7)! [✠](https://github.com/user-attachments/assets/15d99c3e-a1fa-4bbf-afc7-420398fdca4c) </sub>
 <!-- ========= END DA VINCI  REF ========= -->
 
  　✦⠀　　　　　,　　　　　　　.　　　　    　       　. 　　　                  　　　　,　　　　　         　　.　　　　　.     　　　　,　　　　　　　.　　
@@ -189,9 +198,9 @@ $$
 
   <a href="https://github.com/sponsors/Mindful-AI-Research">
     <img
-      src="https://img.shields.io/badge/Sponsor-%E0%A5%90%20Mindful%20AI%20%E2%8B%86%20Research%20%26%20Consulting%20%F0%96%A4%90-3A424C?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=07111F"
-      alt="Sponsor ॐ Mindful AI ⋆ Research & Consulting 𖤐"
-      height="36"
+      src="https://img.shields.io/badge/Sponsor-%E0%A5%90%20MindFul%20AI%20%E2%8B%86%20Research%20%26%20Consulting%20%F0%96%A4%90-3A424C?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=07111F"
+      alt="Sponsor ॐ MindFul AI ⋆ Research & Consulting 𖤐"
+      height="36">
   </a>
 </p>
 <!-- ========= END SPONSOR BADGE ========= -->
@@ -226,7 +235,10 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 <br><br><br>
 
 <!-- =================================== START ABOUT ========================== -->
-## [About]()
+### [About]()
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 **MindFul AI Research** is an independent research and innovation lab advancing **human-centered artificial intelligence** through applied research, technological development, interdisciplinary collaboration and responsible innovation.
 
@@ -253,14 +265,16 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <br>
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 <!-- ===================================== Mission ===================================== -->
-## [Mission]()
+### [Mission]()
 
-</sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+
+<sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
 
 [-]()  Ethical alignment <br>
 [-]()  Responsible innovation <br>
@@ -269,13 +283,15 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <br>
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 
 <!-- ===================================== Research Fronts ===================================== -->
-## [Research Fronts]()
+### [Research Fronts]()
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 
 𖤐 Machine Learning & Data Science<br>
@@ -286,17 +302,19 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 𖤐 Digital Marketing & Growth<br>
 𖤐 Social Media Marketing & Analytics<br>
 𖤐 Research, Innovation & Soft Skills<br>
-𖤐 Agentic AI & LLM Engineeri
+𖤐 Agentic AI & LLM Engineering
 
 <br>
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 
 <!-- ===================================== Featured Projects ===================================== -->
-## [Featured Projects]()
+### [Featured Projects]()
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
@@ -369,7 +387,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 Click the arrow to open each area.
 
 <details>
-<summary>🔷 <b>Agentic AI &amp; LLM Engineering (2)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/agentic.svg" width="18" height="18" alt="" /> <b>Agentic AI &amp; LLM Engineering (2)</b></summary>
 
 <br>
 
@@ -381,7 +399,7 @@ Click the arrow to open each area.
 </details>
 
 <details>
-<summary>🟣 <b>Machine Learning &amp; Data Science (14)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/ml.svg" width="18" height="18" alt="" /> <b>Machine Learning &amp; Data Science (14)</b></summary>
 
 <br>
 
@@ -405,7 +423,7 @@ Click the arrow to open each area.
 </details>
 
 <details>
-<summary>🟢 <b>Responsible AI, Governance &amp; Evaluation (3)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/responsible.svg" width="18" height="18" alt="" /> <b>Responsible AI, Governance &amp; Evaluation (3)</b></summary>
 
 <br>
 
@@ -418,7 +436,7 @@ Click the arrow to open each area.
 </details>
 
 <details>
-<summary>🟡 <b>Research, Innovation &amp; Soft Skills (7)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/research.svg" width="18" height="18" alt="" /> <b>Research, Innovation &amp; Soft Skills (7)</b></summary>
 
 <br>
 
@@ -435,7 +453,7 @@ Click the arrow to open each area.
 </details>
 
 <details>
-<summary>🟠 <b>Data Engineering (1)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/data.svg" width="18" height="18" alt="" /> <b>Data Engineering (1)</b></summary>
 
 <br>
 
@@ -449,12 +467,14 @@ Click the arrow to open each area.
 
 <br>
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 <!-- ===================================== Tech Stack ===================================== -->
-## [Tech Stack]()
+### [Tech Stack]()
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 <br>
 
@@ -469,12 +489,14 @@ Click the arrow to open each area.
 
 <br>
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
 <!-- =====================================  Responsible AI & Governance ===================================== -->
-## [Responsible AI & Governance]()
+### [Responsible AI & Governance]()
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 We apply **AI governance by design**, with emphasis on transparency, explainability, algorithmic accountability and human oversight.
 
@@ -483,15 +505,18 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 [-]() We value reproducible, evidence-based results.
 
 
-<b>
+
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<r>
+
 
 
 <!-- =====================================  What We Build ===================================== -->
-## [What We Build]()
+### [What We Build]()
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 - **AI copilots, agents and bots** for analysis, coding and decision support
 - **Predictive systems** for forecasting and pattern recognition
@@ -516,17 +541,19 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 
 <br>
 
-###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED , BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION !*** 
+###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED, BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION!*** 
 
 
-<b><b>
+<br>
+
+
+<br>
+
+
+### Collaboration & Philosophy
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
- <br><b>
-
-
-## Collaboration & Philosophy
 
 Many of our projects are open source. We believe in collective intelligence: collaboration, transparency and shared innovation. Technology is not only engineered; it is **imagined**, **experienced** and **lived**.
 
@@ -534,14 +561,16 @@ Many of our projects are open source. We believe in collective intelligence: col
 𖤐 Systems are extensions of thought<br>
 𖤐 Innovation is a collective awakening
 
-<b><b>
+<br>
+
+
+<br>
+
+<!-- =====================================  Contribute ===================================== -->
+### [Contribute]()
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br><b>
-
-<!-- =====================================  Contribute ===================================== -->
-## [Contribute]()
 
 
 Everyone is invited to build, contribute and evolve with us.
@@ -557,13 +586,15 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 <br><br>
 
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 
 <br><br>
 
 
-## Machine Learning Quick Reference
+### Machine Learning Quick Reference
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 <details>
 <summary><b>Supervised learning (Part 1)</b></summary>
@@ -665,12 +696,14 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <br><br>
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
 
-## 👨🏽‍🚀 Main Contributors
+### 👨🏽‍🚀 Main Contributors
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ collaborators.
 
@@ -718,13 +751,14 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
   
 <br><br>
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
-## [License]()
+### [License]()
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 Copyright © 2026 MindFul AI Research / Fabiana Campanari. **All rights reserved.**<br>
 The content of this repository (texts, artwork and visual identity) may not be copied, modified, distributed or used to create derivative works without prior written permission, except as permitted by GitHub’s Terms of Service and applicable law. Forks made to submit pull requests to this repository are welcome. Other repositories are governed by their own licenses. Third-party materials belong to their respective owners.<br>
 Contact: [mindful-ai-lab@proton.me](mailto:mindful-ai-lab@proton.me) · [Full license](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.md) · [Licença em português](https://github.com/Mindful-AI-Research/.github/blob/main/LICENSE.pt-BR.md)
-
