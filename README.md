@@ -63,7 +63,6 @@ $$
 
   　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. ⠀⠀⠀
 
-
 $$
 \Huge{
 \color{#0057D9}{\textbf{Study}}
@@ -77,9 +76,7 @@ $$
 \color{#4692E0}{\textbf{the}}
 \space
 \color{#579FE1}{\textbf{science.}}
-}
-\qquad
-\Huge{
+\space
 \color{#579FE1}{\textbf{Study}}
 \space
 \color{#67ABE0}{\textbf{the}}
