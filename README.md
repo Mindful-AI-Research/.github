@@ -63,6 +63,7 @@ $$
 
   　　. 　　　　　　　　　　　　　　　　 　　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　* 　　　 　 🛰️ 　　　　　,　　　　　　　.　　　　　. 　　　　　　⠀⠀⠀.　　　　. ⠀⠀⠀
 
+
 $$
 \Huge{
 \color{#0057D9}{\textbf{Study}}
@@ -76,7 +77,11 @@ $$
 \color{#4692E0}{\textbf{the}}
 \space
 \color{#579FE1}{\textbf{science.}}
-\space
+}
+$$
+
+$$
+\Huge{
 \color{#579FE1}{\textbf{Study}}
 \space
 \color{#67ABE0}{\textbf{the}}
@@ -276,7 +281,10 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 [-]()  Transparency and fairness <br>
 [-]()  Positive societal impact 
 
-<br><br>
+<br>
+
+
+<br>
 
 
 <!-- ===================================== Research Fronts ===================================== -->
@@ -296,7 +304,10 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 𖤐 Research, Innovation & Soft Skills<br>
 𖤐 Agentic AI & LLM Engineering
 
-<br><br>
+<br>
+
+
+<br>
 
 
 <!-- ===================================== Featured Projects ===================================== -->
@@ -319,14 +330,10 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [Gradient Boosting & Low-Default](https://github.com/Mindful-AI-Research/2-social-buzz-ai-GBoost-and-LowDefault-Modeling) | Credit risk with imbalanced data |
 | [Social Buzz AI](https://github.com/Mindful-AI-Research/1-social-buzz-ai-main) | Social media, sentiment analysis and ML |
 
-
-<br><br>
-
+<br>
 
 
 ### *Responsible AI, Governance & Evaluation*
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
@@ -337,13 +344,9 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [Human-Centered AI: Ethics & Governance](https://github.com/Mindful-AI-Research/4-Entrepreneurship_Humanistic-AI-Ethics-PUCSP-Stanford-EU-AI-Act) | AI governance and compliance framework |
 | [Mindful Emotional AI](https://github.com/Mindful-AI-Research/2-Entrepreneurship-Project-Startup-Mindful-Emotional-AI-Scalable-Ethical-InferenceOps) | Ethical Emotion AI startup project |
 
-<br><br>
-
+<br>
 
 ### *Computer Vision & Geospatial AI*
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
 
 | Project | What it does |
 |:--|:--|
@@ -352,13 +355,9 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [Helipad Detector](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector) | Rooftop helipads with YOLO and satellite imagery |
 | [EMNIST Vision Intelligence](https://github.com/Mindful-AI-Research/2-project-ai-ml-emnist-vision-intelligence) | Handwritten character recognition |
 
-
-<br><br>
+<br>
 
 ### *Data Engineering, Research & Innovation*
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
 
 | Project | What it does |
 |:--|:--|
@@ -368,13 +367,9 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [SP2024 Election Analysis](https://github.com/Mindful-AI-Research/SP2024-Election-Analysis) | Voting and abstention patterns |
 | [HackaPUCSP 2024](https://github.com/Mindful-AI-Research/HackaPUCSP-2024) | Data science and AI hackathon |
 
-
-<br><br>
+<br>
 
 ### *Agentic AI & LLM Engineering*
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
 
 | Project | What it does |
 |:--|:--|
