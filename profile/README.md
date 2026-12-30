@@ -747,7 +747,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 > *Ordered by level of contribution to the project.*
 
 
-
+<br>
 
 > [!NOTE]
 > ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP
@@ -767,7 +767,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 <br><br>
 
 
-## 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
+#### 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
