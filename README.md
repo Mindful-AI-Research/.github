@@ -283,10 +283,7 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 [-]()  Transparency and fairness <br>
 [-]()  Positive societal impact 
 
-<br>
-
-
-<br>
+<br><br>
 
 
 <!-- ===================================== Research Fronts ===================================== -->
@@ -295,7 +292,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
 
 
 𖤐 Machine Learning & Data Science<br>
@@ -310,20 +306,22 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 <br>
 
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br>
 
-
 <!-- ===================================== Featured Projects ===================================== -->
 ### [Featured Projects]()
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
 
 A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
 
 ### [*Machine Learning & Data Science*]()
+
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
+
 
 <br>
 
@@ -334,10 +332,14 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [Gradient Boosting & Low-Default](https://github.com/Mindful-AI-Research/2-social-buzz-ai-GBoost-and-LowDefault-Modeling) | Credit risk with imbalanced data |
 | [Social Buzz AI](https://github.com/Mindful-AI-Research/1-social-buzz-ai-main) | Social media, sentiment analysis and ML |
 
-<br>
+<br><br>
 
 
 ### *Responsible AI, Governance & Evaluation*
+
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
 <br>
 
@@ -348,9 +350,15 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [Human-Centered AI: Ethics & Governance](https://github.com/Mindful-AI-Research/4-Entrepreneurship_Humanistic-AI-Ethics-PUCSP-Stanford-EU-AI-Act) | AI governance and compliance framework |
 | [Mindful Emotional AI](https://github.com/Mindful-AI-Research/2-Entrepreneurship-Project-Startup-Mindful-Emotional-AI-Scalable-Ethical-InferenceOps) | Ethical Emotion AI startup project |
 
-<br>
+<br><br>
 
 ### *Computer Vision & Geospatial AI*
+
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
+
+<br>
 
 | Project | What it does |
 |:--|:--|
@@ -359,9 +367,15 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [Helipad Detector](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector) | Rooftop helipads with YOLO and satellite imagery |
 | [EMNIST Vision Intelligence](https://github.com/Mindful-AI-Research/2-project-ai-ml-emnist-vision-intelligence) | Handwritten character recognition |
 
-<br>
+<br><br>
 
 ### *Data Engineering, Research & Innovation*
+
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
+
+<br>
 
 | Project | What it does |
 |:--|:--|
@@ -371,9 +385,15 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [SP2024 Election Analysis](https://github.com/Mindful-AI-Research/SP2024-Election-Analysis) | Voting and abstention patterns |
 | [HackaPUCSP 2024](https://github.com/Mindful-AI-Research/HackaPUCSP-2024) | Data science and AI hackathon |
 
-<br>
+<br><br>
 
 ### *Agentic AI & LLM Engineering*
+
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
+
+<br>
 
 | Project | What it does |
 |:--|:--|
@@ -382,11 +402,16 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 | [Fine-tuning Ministral 3](https://github.com/Mindful-AI-Research/Fine-tuning-Ministral-3-with-Unsloth) | Fine-tuning, quantization and local inference with Unsloth |
 | [SumBot](https://github.com/Mindful-AI-Research/SumBot) | Message summarization chatbot |
 
-
 <br><br>
 
 <!-- ===================================== More Projects ===================================== -->
 ### [***More Projects***]()
+
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
+
+<br>
 
 Click the arrow to open each area.
 
@@ -467,18 +492,14 @@ Click the arrow to open each area.
 
 </details>
 
-
-
-<br>
-
-
-<br>
+<br><br>
 
 <!-- ===================================== Tech Stack ===================================== -->
 ### [Tech Stack]()
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
 <br>
 
@@ -491,16 +512,16 @@ Click the arrow to open each area.
 | Apps & DevOps | Streamlit · Power BI · pytest · GitHub Actions |
 
 
-<br>
-
-
-<br>
+<br><br>
 
 <!-- =====================================  Responsible AI & Governance ===================================== -->
 ### [Responsible AI & Governance]()
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
+<br>
 
 We apply **AI governance by design**, with emphasis on transparency, explainability, algorithmic accountability and human oversight.
 
@@ -508,19 +529,16 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 [-]() We design with risk assessment, monitoring, auditability and documentation in mind. <br>
 [-]() We value reproducible, evidence-based results.
 
-
-
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-
-
+<br><br>
 
 <!-- =====================================  What We Build ===================================== -->
 ### [What We Build]()
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
+<br>
 
 - **AI copilots, agents and bots** for analysis, coding and decision support
 - **Predictive systems** for forecasting and pattern recognition
@@ -548,16 +566,21 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED, BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION!*** 
 
 
-<br>
+<br><br>
+
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 
-<br>
+<br><br>
 
 
 ### Collaboration & Philosophy
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
+<br>
 
 Many of our projects are open source. We believe in collective intelligence: collaboration, transparency and shared innovation. Technology is not only engineered; it is **imagined**, **experienced** and **lived**.
 
@@ -565,17 +588,16 @@ Many of our projects are open source. We believe in collective intelligence: col
 𖤐 Systems are extensions of thought<br>
 𖤐 Innovation is a collective awakening
 
-<br>
-
-
-<br>
+<br><br>
 
 <!-- =====================================  Contribute ===================================== -->
 ### [Contribute]()
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
-
+<br>
 
 Everyone is invited to build, contribute and evolve with us.
 
@@ -590,16 +612,13 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 <br><br>
 
 
-
-
-<br><br>
-
-
 ### Machine Learning Quick Reference
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
-
+<br>
 <details>
 <summary><b>Supervised learning (Part 1)</b></summary>
 
