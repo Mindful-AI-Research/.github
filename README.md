@@ -545,7 +545,13 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 - **Generative AI** for summarization, ideation and content
 - **Automation** of operational workflows
 
-<br>
+<br><br>
+
+<p align="center">
+ <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+ <br><br>
+ 
 
 ### *<p align="center"> One People. One World. One Spirit... [We Are All One](https://github.com/user-attachments/assets/341b3748-69c0-4bc4-a95e-a87d2d595a9d)!* 🌎🤍 
 
@@ -564,11 +570,6 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 <br>
 
 ###### <p align="center"> 🪷 ***LET’S BUILD A COMMUNITY WHERE DIFFERENCE IS NOT JUDGED, BUT RECOGNIZED AS A SOURCE OF INTELLIGENCE AND INNOVATION!*** 
-
-
-<br><br>
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 
 <br><br>
