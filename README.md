@@ -620,6 +620,8 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </p>
 
 <br>
+
+<br>
 <details>
 <summary><b>Supervised learning (Part 1)</b></summary>
 
@@ -721,12 +723,13 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 <br><br>
 
 
-<br><br>
+### 👨🏽‍🚀  Main Contributors
 
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
-### 👨🏽‍🚀 Main Contributors
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+<br>
 
 
 Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ collaborators.
@@ -742,6 +745,9 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 > ⟡ [Andson Ribeiro](https://github.com/andsonandreribeiro09) — BSc in Human-Centered Data Science (PUC-SP) · Postgraduate in TIDD, Intelligent Technologies and Digital Design (PUC-SP)
 >
 > *Ordered by level of contribution to the project.*
+
+
+
 
 > [!NOTE]
 > ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP
@@ -763,6 +769,13 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 
 ## 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
 
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
+
+<br>
+
+
 #### <p align="center"> 🛸 My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
 ### <p align="center"> <img src="https://github.com/user-attachments/assets/9100eed9-ba9b-4c1d-b685-06c66c3b85b1" alt="Contact animation" /></p>
@@ -775,12 +788,18 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
   
 <br><br>
 
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br>
 
+
 ### [License]()
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
+
+<br>
 
 
 Copyright © 2026 MindFul AI Research / Fabiana Campanari. **All rights reserved.**<br>
