@@ -780,11 +780,11 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
   
 
   
-<br><br><br>
+<br><br><br><br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br><br><br>
+<br><br><br><br>
 
 ### [License]()
 
