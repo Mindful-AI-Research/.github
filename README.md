@@ -226,9 +226,7 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 
 　　　　　　. 　　　　[𖤐](https://github.com/user-attachments/assets/7ce239e3-bc80-44a4-b3d0-5db4f5207fca)⠀　　　　,　　　　　　　.　　　　　.     　　. 　　　　　　　　　　　,　　　　　                       　　.　　　　　.
 
-
-
-<br><br><br><br><br>
+<br><br>
 
 <!-- =================================== START ABOUT ========================== -->
 ### [About]()
