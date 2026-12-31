@@ -574,7 +574,7 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 <br><br>
 
 
-### Collaboration & Philosophy
+### [Collaboration & Philosophy](_
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
@@ -607,22 +607,21 @@ Everyone is invited to build, contribute and evolve with us.
 
 Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.github/blob/main/CONTRIBUTING.md) first. 💙
 
+<br><br>
+
 <p align="center"><img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17"></p>
 
 <br><br>
 
 
+
 ### Machine Learning Quick Reference
 
-<p align="center">
-  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
-</p>
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br>
 
-<br>
 <details>
-<summary><b>Supervised learning (Part 1)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/supervised-1.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 1)</b></summary>
 
 <br>
 
@@ -642,7 +641,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
-<summary><b>Supervised learning (Part 2)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/supervised-2.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 2)</b></summary>
 
 <br>
 
@@ -662,7 +661,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
-<summary><b>Unsupervised learning: clustering</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/clustering.svg" width="18" height="18" alt="" /> <b>Unsupervised learning: clustering</b></summary>
 
 <br>
 
@@ -683,7 +682,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
-<summary><b>Dimensionality reduction & anomaly detection</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/reduction.svg" width="18" height="18" alt="" /> <b>Dimensionality reduction & anomaly detection</b></summary>
 
 <br>
 
@@ -701,7 +700,6 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 | Typical Application | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
 
 </details>
-
 <br><br><br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
