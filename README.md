@@ -228,7 +228,7 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 
 
 
-<br><br><br>
+<br><br><br><br><br>
 
 <!-- =================================== START ABOUT ========================== -->
 ### [About]()
@@ -262,10 +262,8 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 > *Every project, every model, every line of code moves us closer to a shared vision:*
 > *a future where* [***AI serves humanity***](). [***Never the other way around.***]()
 
-<br>
 
-
-<br>
+<br><br><br><br><br><br>
 
 <!-- ===================================== Mission ===================================== -->
 ### [Mission]()
