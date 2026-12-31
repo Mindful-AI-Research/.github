@@ -245,11 +245,12 @@ The lab brings together technology, human behavior, cognition, design and semiot
 
 PUC-SP’s Data Science and Artificial Intelligence program received a [five-star rating](https://j.pucsp.br/noticia/guia-da-faculdade-2024-puc-sp-possui-sete-cursos-com-cinco-estrelas) in the 2024 Guia da Faculdade.
 
-<br>
+<br><br><br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
-<br><br>
+<br><br><br>
+
 
 > [!TIP]
 > Also connected to [Quantum Software Development](https://github.com/Quantum-Software-Development).
@@ -261,7 +262,7 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 > *a future where* [***AI serves humanity***](). [***Never the other way around.***]()
 
 
-<br><br><br><br><br><br>
+<br><br>
 
 <!-- ===================================== Mission ===================================== -->
 ### [Mission]()
@@ -288,6 +289,8 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
+
+<br>
 
 
 𖤐 Machine Learning & Data Science<br>
@@ -331,7 +334,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 <br><br>
 
 
-### *Responsible AI, Governance & Evaluation*
+### [*Responsible AI, Governance & Evaluation*]()
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
