@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#000000">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MindFul AI: Research &amp; Consulting</title>
 <meta name="description" content="MindFul AI Research: an independent, open-source lab advancing human-centered AI through applied research, responsible innovation and interdisciplinary collaboration."><meta name="theme-color" content="#010103"><meta property="og:type" content="website"><meta property="og:title" content="MindFul AI: Research &amp; Consulting"><meta property="og:description" content="Open-source research and innovation lab advancing human-centered artificial intelligence."><meta property="og:image" content="https://mindful-ai-research.github.io/.github/assets/og.png"><meta property="og:url" content="https://mindful-ai-research.github.io/.github/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MindFul AI: Research &amp; Consulting"><meta name="twitter:image" content="https://mindful-ai-research.github.io/.github/assets/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&family=Noto+Sans+Devanagari:wght@300&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Playfair+Display:ital,wght@1,500&family=Kalam:wght@300;400&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -1923,32 +1924,7 @@ document.addEventListener('click',function(e){if(!e.target.closest||!e.target.cl
 for(var i=0;i<14;i++){var s=document.createElementNS('http://www.w3.org/2000/svg','svg'),a=i/14*6.283,r=45+Math.random()*60;s.setAttribute('class','xs');s.setAttribute('viewBox','0 0 24 24');
 s.innerHTML='<path d="'+P+'" fill="#2ee0d6"/><path d="M12 0L14.6 9.4L12 12L9.4 9.4ZM0 12L9.4 9.4L12 12L9.4 14.6Z" fill="#e9ffff"/><path d="M24 12L14.6 14.6L12 12ZM12 24L9.4 14.6L12 12Z" fill="'+(i%3?'#19c6c6':'#c6f432')+'"/>';
 s.style.cssText='left:'+e.clientX+'px;top:'+e.clientY+'px;--z:'+(9+Math.random()*13)+'px;--x:'+Math.cos(a)*r+'px;--y:'+Math.sin(a)*r+'px';document.body.appendChild(s);setTimeout(function(n){n.remove()},1200,s)}},true);
-/* figuras em 3D */
-function poly(m,pts,c,edge){m.f.push({p:pts,c:c,e:edge!==0})}
-var make={
-8:function(){var m={f:[],l:[],s:[],torus:1},R=.5,i,j;function p(u,w){var k=R*(1+Math.cos(w));return[k*Math.cos(u),R*Math.sin(w)*1.15,k*Math.sin(u)]}
-for(i=0;i<14;i++)for(j=0;j<8;j++){var u0=i/14*6.283,u1=(i+1)/14*6.283,w0=j/8*6.283,w1=(j+1)/8*6.283;poly(m,[p(u0,w0),p(u1,w0),p(u1,w1),p(u0,w1)],(i+j)%2?'63,140,255':'185,215,255',0)}
-for(j=0;j<12;j++){var w=1.5708+j*6.283/12;for(i=0;i<36;i++)m.l.push([p(i/36*6.283,w),p((i+1)/36*6.283,w),(j<7?j:12-j)/22])}
-for(i=0;i<20;i++)for(j=0;j<20;j++)m.l.push([p(i/20*6.283,j/20*6.283),p(i/20*6.283,(j+1)/20*6.283),.45+i/55]);return m}};
-document.querySelectorAll('.pillars article').forEach(function(c,n){return;var m=make[n](),cv,g,raf,t0,mx=0,my=0;
-function frame(now){var t=(now-t0)/1000,k=rm?1:Math.min(1,t/.9),e=1-Math.pow(1-k,3),S=cv.width/2;
-var ya=(rm?.6:m.torus?t*.35:t*.7*e)+mx*(m.torus?2:3.4),pi=(m.torus?-.3:-.34)*e+my*(m.torus?.8:2.2),cy=Math.cos(ya),sy=Math.sin(ya),cp=Math.cos(pi),sp=Math.sin(pi),sc=S*.7*(.06+.94*Math.min(1,t/(m.torus?1.1:2))*Math.min(1,t/(m.torus?1.1:2))*(3-2*Math.min(1,t/(m.torus?1.1:2))))*(m.torus?.94:n===3?.84:1);
-function pr(v){var x=v[0]*cy+v[2]*sy,z=-v[0]*sy+v[2]*cy,y=v[1]*cp-z*sp;z=v[1]*sp+z*cp;var f=3.4/(3.4-z);return[S+x*sc*f,S+y*sc*f,z]}
-g.clearRect(0,0,2*S,2*S);var gl=g.createRadialGradient(S,S,0,S,S,S*.8);gl.addColorStop(0,'rgba(0,135,245,'+.34*e+')');gl.addColorStop(1,'rgba(0,135,245,0)');g.fillStyle=gl;g.fillRect(0,0,2*S,2*S);
-g.lineJoin='round';g.shadowColor='#1f7dff';
-function path(a){g.beginPath();a.forEach(function(q,i){g[i?'lineTo':'moveTo'](q[0],q[1])})}
-m.f.map(function(f){var q=f.p.map(pr);return{q:q,f:f,z:q.reduce(function(s,v){return s+v[2]},0)/q.length}}).sort(function(a,b){return a.z-b.z}).forEach(function(o){var q=o.q,ax=q[1][0]-q[0][0],ay=q[1][1]-q[0][1],bx=q[2][0]-q[0][0],by=q[2][1]-q[0][1],li=Math.min(1,Math.abs(ax*by-ay*bx)/(sc*sc*.7));
-path(q);g.closePath();g.shadowBlur=0;g.fillStyle='rgba('+o.f.c+','+(n===6?.42+.4*li:n===8?.09+.2*li:.08+.34*li)*e+')';g.fill();if(li>.75&&n!==8){g.fillStyle='rgba(235,250,255,'+(li-.75)*.7*e+')';g.fill()}if(o.f.e){g.strokeStyle='rgba(200,235,255,.8)';g.lineWidth=2;g.stroke()}});
-if(m.torus){var B={};m.l.forEach(function(l,li){if(t<.1+l[2]*.9)return;var k=Math.floor(li/(l[2]<.45?36:20))%8===0?'198,244,50':l[2]<.45?'140,200,255':'165,170,245';(B[k]=B[k]||[]).push([pr(l[0]),pr(l[1])])});g.shadowBlur=0;Object.keys(B).forEach(function(k){g.beginPath();B[k].forEach(function(s){g.moveTo(s[0][0],s[0][1]);g.lineTo(s[1][0],s[1][1])});g.strokeStyle='rgba('+k+',.22)';g.lineWidth=7;g.stroke();g.strokeStyle='rgba('+k+',.92)';g.lineWidth=2;g.stroke()})}
-else m.l.forEach(function(l,li){var born=m.torus?Math.max(0,Math.min(1,(t-.5-l[2]*1.8)*4)):1;if(!born)return;var a=pr(l[0]),b=pr(l[1]),d=Math.max(.15,Math.min(1,.55+(a[2]+b[2])*.3));g.strokeStyle='rgba('+(m.torus?(Math.floor(li/(l[2]<.45?48:30))%6===0?'198,244,50':l[2]<.45?'140,200,255':'165,170,245'):'175,225,255')+','+(m.torus?Math.min(1,d+.3):d)*born*(n===3?.55:.9)+')';g.lineWidth=m.torus?2.5:n===3?1.4:2.4;path([a,b]);g.stroke()});
-if(m.torus&&!rm&&t>3.6&&t<4.8){var u=(t-3.6)/1.2,x=u*S*2.8-S*.4,z=g.createLinearGradient(x-S*.4,S*.8,x+S*.4,S*1.2);z.addColorStop(0,'rgba(255,255,255,0)');z.addColorStop(.35,'rgba(120,190,255,.7)');z.addColorStop(.5,'rgba(255,255,255,1)');z.addColorStop(.62,'rgba(198,244,50,.7)');z.addColorStop(1,'rgba(255,255,255,0)');g.shadowBlur=0;g.strokeStyle=z;g.lineWidth=3.5;g.beginPath();m.l.forEach(function(l){var a=pr(l[0]),b=pr(l[1]);g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1])});g.stroke()}
-m.s.map(pr).sort(function(a,b){return a[2]-b[2]}).forEach(function(q){var r=sc*.13*(3.4/(3.4-q[2])),o=g.createRadialGradient(q[0]-r*.35,q[1]-r*.35,0,q[0],q[1],r);o.addColorStop(0,'#f2fdff');o.addColorStop(.45,'rgba(70,170,255,.9)');o.addColorStop(1,'rgba(0,60,160,.55)');g.fillStyle=o;g.beginPath();g.arc(q[0],q[1],r,0,6.283);g.fill()});
-g.shadowColor='#c6f432';g.shadowBlur=24;g.fillStyle='rgba(216,255,74,'+e+')';g.beginPath();g.arc(S,S,S*.022*(1+.25*Math.sin(t*4)),0,6.283);g.fill();g.shadowBlur=0;
-if(!rm)raf=requestAnimationFrame(frame)}
-function on(){var gf=c.querySelector('.gf');if(!gf||cv)return;cv=document.createElement('canvas');cv.className='c3d';cv.width=cv.height=520;g=cv.getContext('2d');gf.appendChild(cv);c.classList.add('r3');t0=performance.now();mx=my=0;raf=requestAnimationFrame(frame)}
-function off(){cancelAnimationFrame(raf);if(cv)cv.remove();cv=null;c.classList.remove('r3')}
-c.addEventListener('pointerenter',on);c.addEventListener('focusin',on);c.addEventListener('pointerleave',off);c.addEventListener('focusout',off);
-c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();mx=(ev.clientX-r.left)/r.width-.5;my=.5-(ev.clientY-r.top)/r.height})})})();</script>
+})();</script>
 <style>#dv{cursor:pointer;min-height:min(60vh,420px);display:flex;flex-direction:column;justify-content:center;text-align:center;padding:0 16px}
 #dv .dvl{margin:.45em auto;max-width:22em;font:italic 600 clamp(1.35rem,3.2vw,2.1rem)/1.4 Lora,Georgia,serif;text-wrap:balance}
 #dv .gap{margin-top:1em}#dv .qa{font-size:.95rem;margin-top:1.4em}
@@ -1969,17 +1945,13 @@ var groups=[].map.call(box.querySelectorAll('.dvb'),function(b){return [].map.ca
 t.split(' ').forEach(function(word,wi){if(wi)p.appendChild(document.createTextNode(' '));var w=document.createElement('span');w.className='dvw';w.setAttribute('aria-hidden','true');word.split('').forEach(function(ch){var s=document.createElement('span'),f=i++/n;s.className='dvk';s.textContent=ch;s.style.color='rgb('+Math.round(47+48*f)+','+Math.round(127+57*f)+',255)';w.appendChild(s)});i++;p.appendChild(w)});return p})})
 function show(p,delay){[].forEach.call(p.querySelectorAll('.dvk'),function(s,i){setTimeout(function(){s.classList.add('v')},still()?0:delay+i*55)})}
 function next(){if(step>3)return false;var s=step++;groups.forEach(function(g){show(g[s],0);if(s===3)show(g[4],g[3].getAttribute('aria-label').length*55+300)});return true}
-window.__dv={next:next,box:box,pronto:function(){return step>3}};window.__qNext=function(){return false};var __velho=function(){var r=box.getBoundingClientRect();if(document.getElementById('intro')&&getComputedStyle(document.getElementById('intro')).display!=='none'&&+getComputedStyle(document.getElementById('intro')).opacity>.05)return false;if(r.top>innerHeight*.85||r.bottom<innerHeight*.15)return false;return next()};
+window.__dv={next:next,box:box,pronto:function(){return step>3}};window.__qNext=function(){return false};
 document.getElementById('s3').addEventListener('click',next);
 if(still())while(next()){}
 /* enquanto faltar frase, o botão ▶ e as setas escrevem a próxima em vez de rolar a página */
-function segura(e){return;var r=box.getBoundingClientRect();if(!r.height||r.top>innerHeight*.9||r.bottom<innerHeight*.35)return;if(e.type==='keydown'&&/Left|Up/.test(e.key))return;var it=document.getElementById('intro');if(it&&it.contains(document.elementFromPoint(innerWidth/2,innerHeight/2)))return;
-e.preventDefault();e.stopImmediatePropagation();box.scrollIntoView({block:'center',behavior:'smooth'});next();last=Date.now()}
-window.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#bn'))segura(e)},true);
-window.addEventListener('keydown',function(e){if(/^(ArrowRight|ArrowDown|PageDown| )$/.test(e.key)&&!/INPUT|TEXTAREA/.test(e.target.tagName))segura(e)},true);
+
 var last=0;document.getElementById('s3').addEventListener('click',function(){last=Date.now()});
-var seen=0;setInterval(function(){return;var r=box.getBoundingClientRect(),m=r.top+r.height/2;if(!r.height||m<innerHeight*.05||m>innerHeight*.9)return;var it=document.getElementById('intro');if(it&&it.contains(document.elementFromPoint(innerWidth/2,Math.min(innerHeight-2,Math.max(1,m)))))return;
-var prev=step?groups[0][step-1].getAttribute('aria-label').length*55+1200:0;if(Date.now()-last<prev)return;if(++seen<32)return;next();last=Date.now()},250)}
+}
 })();</script>
 <style>html body .pillars article:is(:hover,:focus-visible) .gf .flor.flor{filter:none!important}</style>
 <style>.dcv{position:absolute;left:50%;bottom:-118px;translate:-50% 0;width:340px;height:340px;max-width:none;pointer-events:none;z-index:6}
@@ -2062,16 +2034,6 @@ setInterval(function(){var t=document.getElementById('intro'),on=t&&getComputedS
 <style>html body .cortado{visibility:hidden!important}
 .ft a.lic{color:inherit;border-bottom:1px solid rgba(198,244,50,.6);text-decoration:none}</style>
 <script>(function(){
-/* 1) ao avançar com ▶ ◀ ou setas, nenhum bloco aparece cortado */
-var pag=false,t,ajustes=0;function marca(){return;var b=document.body.getBoundingClientRect(),top=b.top,bot=top+document.body.clientHeight;
-document.querySelectorAll('main p,main h1,main h2,main h3,main .card,main .pillars article').forEach(function(e){var r=e.getBoundingClientRect();if(!r.height||r.height>(bot-top)*.92){e.classList.remove('cortado');return}
-var fora=(r.top<top-3&&r.bottom>top)||(r.bottom>bot+3&&r.top<bot);e.classList.toggle('cortado',fora)})}
-function liga(){pag=true;ajustes=0;clearTimeout(t);[900,1500,2200].forEach(function(ms){setTimeout(marca,ms)})}
-function solta(){if(!pag)return;pag=false;document.querySelectorAll('.cortado').forEach(function(e){e.classList.remove('cortado')})}
-window.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('#bn,#bp');if(c)liga();else if(e.target.closest&&e.target.closest('#mnav,#br'))solta()},true);
-window.addEventListener('keydown',function(e){if(/^(Arrow|Page| )/.test(e.key))liga()},true);
-['wheel','touchstart'].forEach(function(n){window.addEventListener(n,solta,{passive:true})});
-document.addEventListener('scroll',function(){if(pag){clearTimeout(t);t=setTimeout(marca,220)}},{passive:true,capture:true});
 /* 2) vídeos no mesmo nível da música do site */
 function nivel(v){var s=document.getElementById('vol'),m=document.getElementById('mus'),base=s?s.value/(+s.max||100):(m?m.volume:.7);v.volume=Math.max(0,Math.min(1,base*.5))}
 document.addEventListener('play',function(e){if(e.target.tagName==='VIDEO'&&!e.target.muted)nivel(e.target)},true);
@@ -2149,7 +2111,7 @@ html body .ceu button:hover{box-shadow:inset 0 -3px 0 #c6f432!important}
 <script>(function(){
 var msg=document.querySelector('.msg');if(!msg)return;
 var box=document.createElement('div');box.className='ceu';
-box.innerHTML='<p><span lang="en">What makes you human? Leave one word in the sky.</span><span lang="pt">O que faz de você humano? Deixe uma palavra no céu.</span></p><form><input maxlength="18" autocomplete="off" aria-label="One word / Uma palavra"><button type="submit">✦ <span lang="en">Light a star</span><span lang="pt">Acender</span></button></form><div class="campo" aria-live="polite"></div><p><small><span lang="en">Your stars stay only on this device.</span><span lang="pt">Suas estrelas ficam só neste aparelho.</span></small></p>';
+box.innerHTML='<p><span lang="en">What makes you human? Leave one word in the sky.</span><span lang="pt">O que faz de você humano? Deixe uma palavra no céu.</span></p><form><input maxlength="18" autocomplete="off" aria-label="One word / Uma palavra"><button type="submit">✦ <span lang="en">Light a star</span><span lang="pt">Acender</span></button></form><div class="campo" aria-live="polite"></div><p><small><span lang="en">Your stars stay only on your device.</span><span lang="pt">Suas estrelas ficam só no seu aparelho.</span></small></p>';
 msg.parentNode.insertBefore(box,msg.nextSibling);
 var inp=box.querySelector('input'),campo=box.querySelector('.campo'),lista=[];
 try{lista=JSON.parse(localStorage.getItem('estrelas')||'[]')}catch(e){}
@@ -2184,7 +2146,7 @@ function paradas(){var bd=document.body,vh=bd.clientHeight,max=bd.scrollHeight-v
 function meio(x){return Math.max(0,Math.min(max,Math.round(x.a-Math.max(pad,(vh-(x.b-x.a))/2))))}
 while(i<u.length){var x=u[i];
 if(x.q){out.push({y:meio(x),q:true,x:x});i++;continue}
-if(solo(x)&&x.b-x.a<vh-pad){out.push({y:meio(x),p:true,x:x});i++;continue}
+if(solo(x)&&x.b-x.a<vh-pad){var sy=Math.max(0,Math.min(max,Math.round(x.a-Math.max(pad,Math.min(70,(vh-(x.b-x.a))/2)))));out.push({y:sy,p:true,x:x});i++;continue}
 var t=Math.max(0,Math.round(x.a-pad));out.push({y:Math.min(max,t),x:x});
 if(x.b-t>vh){for(var k=t+vh-pad-40;k<x.b-vh+pad;k+=vh-pad-40)out.push({y:Math.min(max,k),x:x});if(x.b-vh+pad>t+30)out.push({y:Math.min(max,Math.round(x.b-vh+pad)),x:x});i++;continue}
 i++;while(i<u.length&&!u[i].q&&!solo(u[i])&&u[i].b-t<=vh-6)i++}
@@ -2246,4 +2208,30 @@ html body #mnav button.mn{font-size:11px!important;padding:6px 7px!important}}
 html body .om-l .lp.lp:nth-child(3n){stroke:#c6f432!important;fill:rgba(198,244,50,.12)!important}
 html body .om-w .om-p:nth-of-type(3n){background:#c6f432!important;color:#c6f432!important;box-shadow:0 0 10px #c6f432!important}
 html body .om-w .om-r:nth-of-type(2){border-color:rgba(198,244,50,.75)!important}</style>
+<style>/* frase do Gladiador em destaque */
+html body #intro#intro#intro .itxt .qt{font-size:clamp(1.9rem,8.6vw,2.6rem)!important;line-height:1.25!important;font-weight:600!important;font-style:italic;letter-spacing:.01em;filter:drop-shadow(0 0 14px rgba(34,194,220,.45));margin-block:.15em!important}
+@media(min-width:900px) and (min-height:600px){html body #intro#intro#intro .ivid{width:min(540px,60vw,44vh)!important}html body #intro#intro#intro .itxt .qt{font-size:clamp(2.4rem,7vh,4.2rem)!important}}</style>
+<style>/* tela cheia no celular: aproveita a tela toda */
+html:fullscreen,html:-webkit-full-screen{background:#000}
+@media(max-width:900px) and (pointer:coarse){
+html.cheia body,html:fullscreen body{--dock-top:calc(52px + env(safe-area-inset-top,0px));--dock:calc(66px + env(safe-area-inset-bottom,0px));margin-top:var(--dock-top)!important;height:calc(100vh - var(--dock-top) - var(--dock))!important;height:calc(100dvh - var(--dock-top) - var(--dock))!important}
+html.cheia #vol,html:fullscreen #vol{display:none!important}}
+#dica{position:fixed;left:12px;right:12px;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:10000;background:#082140;color:#e4f4ff;border:1px solid #2ee0d6;border-radius:18px;padding:14px 18px;font:500 14px/1.5 Inter,system-ui,sans-serif;text-align:center}</style>
+<script>(function(){
+var d=document.documentElement,app=navigator.standalone||matchMedia('(display-mode: standalone),(display-mode: fullscreen)').matches;
+if(app)d.classList.add('cheia');
+/* iPhone não permite tela cheia pelo botão: explica o caminho */
+if(!(d.requestFullscreen||d.webkitRequestFullscreen)&&/iPhone|iPod/.test(navigator.userAgent)&&!app){
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button');if(!b||!/full ?screen|tela cheia|⛶/i.test(b.textContent+' '+(b.getAttribute('data-t')||'')))return;if(document.getElementById('dica'))return;
+var p=document.createElement('div');p.id='dica';p.textContent=d.lang.indexOf('pt')===0?'Para tela cheia no iPhone: toque em Compartilhar e em “Adicionar à Tela de Início”.':'For full screen on iPhone: tap Share, then “Add to Home Screen”.';document.body.appendChild(p);setTimeout(function(){p.remove()},6000)},true)}
+})();</script>
+<style>@media(max-height:520px){
+html body #intro#intro#intro{overflow-y:auto!important;justify-content:flex-start!important}
+html body #intro#intro#intro .ivid{width:min(190px,26vw)!important;height:auto!important;max-height:none!important;flex:0 0 auto}
+html body #intro#intro#intro .ivid video{width:100%!important;height:auto!important}
+html body #intro#intro#intro .itxt .qt{font-size:1.15rem!important;margin:0!important}
+html body #intro#intro#intro .itxt{height:auto!important;min-height:0!important}
+html body #intro#intro#intro .itxt p:not(.qt){font-size:.75rem!important;margin:2px 0!important}
+html body #intro#intro#intro .lema{font-size:.75rem!important;margin:0!important}
+html body #intro#intro#intro .ilogo svg{height:28px!important}}</style>
 </body></html>
