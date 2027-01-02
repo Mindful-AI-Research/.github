@@ -270,7 +270,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-
 <sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
 
 [-]()  Ethical alignment <br>
@@ -307,7 +306,9 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
+A selection of our work.<br>
+
+[Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
 <br><br>
 
@@ -316,7 +317,6 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
 
 | Project | [What it does |
 |:--|:--|
@@ -333,6 +333,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
+
 
 | Project | What it does |
 |:--|:--|
@@ -487,8 +488,6 @@ Click the arrow to open each area.
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 | Area | [Tools]() |
 |:--|:--|
 | [Machine Learning]() | Python · scikit-learn · TensorFlow · PyTorch · XGBoost · LightGBM · H2O · SHAP · LIME |
@@ -507,8 +506,6 @@ Click the arrow to open each area.
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 We apply **AI governance by design**, with emphasis on transparency, explainability, algorithmic accountability and human oversight.
 
 [-]() We consider the EU AI Act, Brazil’s LGPD and the GDPR, where applicable, as well as the Brazilian AI Strategy. <br>
@@ -523,8 +520,6 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
-<br>
 
 - **AI copilots, agents and bots** for analysis, coding and decision support
 - **Predictive systems** for forecasting and pattern recognition
@@ -567,8 +562,6 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 Many of our projects are open source. We believe in collective intelligence: collaboration, transparency and shared innovation. Technology is not only engineered; it is **imagined**, **experienced** and **lived**.
 
 𖤐 Code is intention<br>
@@ -583,8 +576,6 @@ Many of our projects are open source. We believe in collective intelligence: col
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
-<br>
 
 Everyone is invited to build, contribute and evolve with us.
 
@@ -717,7 +708,6 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <br>
 
-
 Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ collaborators.
 
 <br>
@@ -755,7 +745,6 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 </p>
 
 <br>
-
 
 #### <p align="center"> 🛸 My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
