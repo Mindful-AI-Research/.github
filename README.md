@@ -745,7 +745,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 > ✦ **Prof. Dr. Sandra Bozolan** — Professor of Computer Science, Data Science and AI; Postdoctoral Researcher, TIDD, PUC-SP
 
 
-
+<br><br>
 
 
 ### 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
@@ -766,14 +766,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 <p align="center"> ➣➢➤ <a href="#top">Back to Top</a></p>
   
 
-  
-<br><br><br><br>
-
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
-
-<br><br><br><br>
-
-
+<br><br><br>
 
 
 ### [License]()
@@ -781,9 +774,6 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
-<br>
-
 
 Copyright © 2026 MindFul AI Research / Fabiana Campanari. **All rights reserved.**<br>
 The content of this repository (texts, artwork and visual identity) may not be copied, modified, distributed or used to create derivative works without prior written permission, except as permitted by GitHub’s Terms of Service and applicable law. Forks made to submit pull requests to this repository are welcome. Other repositories are governed by their own licenses. Third-party materials belong to their respective owners.<br>
