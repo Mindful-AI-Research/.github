@@ -623,6 +623,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 
 <details>
+  
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/supervised-1.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 1)</b></summary>
 
 <br>
@@ -643,6 +644,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
+  
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/supervised-2.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 2)</b></summary>
 
 <br>
@@ -663,6 +665,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
+  
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/clustering.svg" width="18" height="18" alt="" /> <b>Unsupervised learning: clustering</b></summary>
 
 <br>
@@ -684,6 +687,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
+  
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/reduction.svg" width="18" height="18" alt="" /> <b>Dimensionality reduction & anomaly detection</b></summary>
 
 <br>
