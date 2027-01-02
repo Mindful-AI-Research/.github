@@ -289,9 +289,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
-
 [𖤐]() Machine Learning & Data Science<br>
 [𖤐]() Responsible AI, Governance & Evaluation<br>
 [𖤐]() Data Engineering<br>
@@ -324,8 +321,6 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 </p>
 
 
-<br>
-
 | Project | [What it does]() |
 |:--|:--|
 | [FIIs Investor Intelligence](https://github.com/Mindful-AI-Research/fiis-investor-intelligence-thesis) | NLP, RAG and Big Data for Brazilian REITs |
@@ -342,7 +337,6 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
 
 | Project | [What it does]() |
 |:--|:--|
@@ -359,7 +353,6 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
 
 | Project | [What it does]() |
 |:--|:--|
@@ -376,7 +369,6 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
 
 | Project | [What it does]() |
 |:--|:--|
@@ -393,8 +385,6 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
-<br>
 
 | Project | [What it does]() |
 |:--|:--|
@@ -419,7 +409,6 @@ Click the arrow to open each area.
 <details>
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/agentic.svg" width="18" height="18" alt="" /> <b>Agentic AI &amp; LLM Engineering (2)</b></summary>
 
-<br>
 
 | [Project]() | [What it does]() |
 |:--|:--|
@@ -599,8 +588,6 @@ Many of our projects are open source. We believe in collective intelligence: col
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 Everyone is invited to build, contribute and evolve with us.
 
 - ⭐ Star the projects that help you.
@@ -615,25 +602,17 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <p align="center"><img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17"></p>
 
-
 <br><br>
-
-
-
 
 ### [Machine Learning Quick Reference]()
 
-
-
-
-<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/agentic.svg" width="18" height="18" alt="" /> <b>Agentic AI & LLM Engineering (2)</b></summary>
-
+<p align="center">
+  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
+</p>
 
 <details>
-
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/supervised-1.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 1)</b></summary>
   
-<br>
 
 | Criterion | Decision Tree | Random Forest | Gradient Boosting (GBM) | Support Vector Machine (SVM) |
 | :-- | :-- | :-- | :-- | :-- |
@@ -651,10 +630,8 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
-  
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/supervised-2.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 2)</b></summary>
 
-<br>
 
 | Criterion | k-Nearest Neighbors (kNN) | Naive Bayes | Artificial Neural Networks (ANN) | XGBoost |
 | :-- | :-- | :-- | :-- | :-- |
@@ -672,10 +649,8 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
-  
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/clustering.svg" width="18" height="18" alt="" /> <b>Unsupervised learning: clustering</b></summary>
 
-<br>
 
 | Criterion  | K-Means  | DBSCAN  | Hierarchical Clustering  | Gaussian Mixture (GMM)  | Fuzzy K-Means  |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -697,8 +672,6 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
   
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/reduction.svg" width="18" height="18" alt="" /> <b>Dimensionality reduction & anomaly detection</b></summary>
 
-<br>
-
 | Criterion | PCA | t-SNE | Isolation Forest | Local Outlier Factor (LOF) |
 | :-- | :-- | :-- | :-- | :-- |
 | Model Type | Linear transform | Probabilistic mapping | Tree-based anomaly | Density-based anomaly |
@@ -713,6 +686,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 | Typical Application | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
 
 </details>
+
 
 <br><br><br>
 
