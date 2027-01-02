@@ -311,8 +311,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 
 A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
@@ -416,16 +414,16 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 Click the arrow to open each area.
+
+<br>
 
 <details>
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/agentic.svg" width="18" height="18" alt="" /> <b>Agentic AI &amp; LLM Engineering (2)</b></summary>
 
 <br>
 
-| Project | What it does |
+| [Project]() | [What it does]() |
 |:--|:--|
 | [The Hidden Game of Growth Marketing: Phone Farms and RPA](https://github.com/Mindful-AI-Research/3-ai-robotics-intel-agents_cloud-android-rpa) | Academic research and technical framework on growth marketing at scale: cloud Android RPA, SOCKS5 anti-detect routing, Telegram bot automation and multimodal AI synthetic media. |
 | [AI Chatbots: IBM Watson](https://github.com/Mindful-AI-Research/AI-Chatbots-IBM-Watson) | Resources for building chatbots with IBM Watson Assistant and UX concepts. |
@@ -437,7 +435,7 @@ Click the arrow to open each area.
 
 <br>
 
-| Project | What it does |
+| [Project]() | [What it does]() |
 |:--|:--|
 | [Model Validation & Hyperparameter Optimization](https://github.com/Mindful-AI-Research/2-ai-ml-model-validation-and-hyperparameter-optimization) | Explores reproducible model validation and hyperparameter optimization. |
 | [Social Pulse: Academic Performance](https://github.com/Mindful-AI-Research/8-social-buzz-ai-Project-Social-Pulse-A-Machine-Learning-Approach-to-Academic-Performance-Modeling) | Uses anonymized data to explore and model academic performance. |
