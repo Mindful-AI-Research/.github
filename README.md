@@ -314,8 +314,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 
 A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
-
-
 <br><br>
 
 
@@ -328,7 +326,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br>
 
-| [Project]() | [What it does]() |
+| Project | [What it does]() |
 |:--|:--|
 | [FIIs Investor Intelligence](https://github.com/Mindful-AI-Research/fiis-investor-intelligence-thesis) | NLP, RAG and Big Data for Brazilian REITs |
 | [Neural Networks Hub](https://github.com/Mindful-AI-Research/1-ai-ml_neural-networks_hub) | From MLPs to CNNs, GANs and reinforcement learning |
@@ -346,7 +344,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br>
 
-| [Project]() | [What it does]() |
+| Project | [What it does]() |
 |:--|:--|
 | [Model Evaluation & Selection](https://github.com/Mindful-AI-Research/1-ai-ml-model-evaluation-benchmarking-selection-consulting) | Benchmarking, calibration and reproducibility |
 | [MCP AI Incident Governance](https://github.com/Mindful-AI-Research/3-distributed-system-mcp-ai-incident-ethics-governance) | Traceable AI incident analysis |
@@ -363,7 +361,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br>
 
-| [Project]() | [What it does]() |
+| Project | [What it does]() |
 |:--|:--|
 | [Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper) | Bus-access inequality in São Paulo |
 | [FabiWay App](https://github.com/Mindful-AI-Research/5-project-ai-ml-geospatial-FabiWay-app) | Maps and routing for the Transit Desert results |
@@ -380,7 +378,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br>
 
-| [Project]() | [What it does]() |
+| Project | [What it does]() |
 |:--|:--|
 | [No-SQL: Databases in Practice](https://github.com/Mindful-AI-Research/No-SQL) | Relational and non-relational databases |
 | [Web Scraping](https://github.com/Mindful-AI-Research/web-scrapping) | Automated data collection |
@@ -398,7 +396,7 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br>
 
-| [Project]() | [What it does]() |
+| Project | [What it does]() |
 |:--|:--|
 | [AI, Robotics & Intelligent Agents Hub](https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub) | Research and consulting hub |
 | [HabitSync](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync) | Voice-guided, explainable AI agent for couples |
