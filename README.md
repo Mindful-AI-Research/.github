@@ -623,9 +623,9 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 
 <details>
-  
-<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/supervised-1.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 1)</b></summary>
 
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/supervised-1.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 1)</b></summary>
+  
 <br>
 
 | Criterion | Decision Tree | Random Forest | Gradient Boosting (GBM) | Support Vector Machine (SVM) |
