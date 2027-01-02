@@ -457,7 +457,7 @@ Click the arrow to open each area.
 
 <br>
 
-| Project | What it does |
+| Project | [What it does]() |
 |:--|:--|
 | [Governance and Algorithms](https://github.com/Mindful-AI-Research/Governance-and-Algorithms_Main_Repository) | Main repository on governance and algorithms. |
 | [Black-Box Models & Explainable AI](https://github.com/Mindful-AI-Research/7-social-buzz-ai-Black-Box-Models--in-AI--Data-Science) | Explores black-box models, interpretability, and AI transparency. |
@@ -470,7 +470,7 @@ Click the arrow to open each area.
 
 <br>
 
-| Project | What it does |
+| Project | [What it does]() |
 |:--|:--|
 | [Business Game Simulation](https://github.com/Mindful-AI-Research/3-Project-Business-Game-Simulation-Applied) | Business simulation exploring ethical entrepreneurship, revenue, and profitability. |
 | [Soft Skills for Technology Professionals](https://github.com/Mindful-AI-Research/SoftSkills-Human-Centered--AI-DataScience-PucSP) | Materials on interpersonal skills and humanistic development in technology. |
@@ -487,7 +487,7 @@ Click the arrow to open each area.
 
 <br>
 
-| Project | What it does |
+| Project | [What it does]() |
 |:--|:--|
 | [Table Tennis Scorekeeper](https://github.com/Mindful-AI-Research/tabletennis-scorekeeper) | Application for managing table tennis scores and player rankings. |
 
@@ -504,13 +504,13 @@ Click the arrow to open each area.
 
 <br>
 
-| Area | Tools |
+| Area | [Tools]() |
 |:--|:--|
-| Machine Learning | Python · scikit-learn · TensorFlow · PyTorch · XGBoost · LightGBM · H2O · SHAP · LIME |
-| LLMs & NLP | RAG · FAISS · BM25 · BERT · NLTK · Unsloth · OpenAI API · MCP · IBM Watson |
-| Vision & Geospatial | YOLO · Roboflow · GeoPandas · OpenStreetMap · MapLibre · GTFS |
-| Data | PostgreSQL · SQL Server · Oracle · MongoDB · Redis · Hadoop · Selenium · BeautifulSoup |
-| Apps & DevOps | Streamlit · Power BI · pytest · GitHub Actions |
+| [Machine Learning]() | Python · scikit-learn · TensorFlow · PyTorch · XGBoost · LightGBM · H2O · SHAP · LIME |
+| [LLMs & NLP]() | RAG · FAISS · BM25 · BERT · NLTK · Unsloth · OpenAI API · MCP · IBM Watson |
+| [Vision & Geospatial]() | YOLO · Roboflow · GeoPandas · OpenStreetMap · MapLibre · GTFS |
+| [Data]() | PostgreSQL · SQL Server · Oracle · MongoDB · Redis · Hadoop · Selenium · BeautifulSoup |
+| [Apps & DevOps]() | Streamlit · Power BI · pytest · GitHub Actions |
 
 
 <br><br>
