@@ -666,7 +666,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <details>
   
-<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/clustering.svg" width="18" height="18" alt="" /> <b>Unsupervised learning: clustering</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/clustering.svg" width="18" height="18" alt="" /> <b>Unsupervised learning: clustering</b></summary>
 
 <br>
 
