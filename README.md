@@ -645,7 +645,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <details>
   
-<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/supervised-2.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 2)</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/supervised-2.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 2)</b></summary>
 
 <br>
 
