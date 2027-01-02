@@ -607,6 +607,8 @@ Everyone is invited to build, contribute and evolve with us.
 - Share ideas or feedback by opening an issue.
 - Fork a repository and submit a pull request.
 
+<br>
+
 Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.github/blob/main/CONTRIBUTING.md) first. 💙
 
 <br><br>
@@ -688,7 +690,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <details>
   
-<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/reduction.svg" width="18" height="18" alt="" /> <b>Dimensionality reduction & anomaly detection</b></summary>
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/reduction.svg" width="18" height="18" alt="" /> <b>Dimensionality reduction & anomaly detection</b></summary>
 
 <br>
 
