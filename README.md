@@ -576,7 +576,7 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 <br><br>
 
 
-### [Collaboration & Philosophy](_
+### [Collaboration & Philosophy]()
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
@@ -613,11 +613,11 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <p align="center"><img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17"></p>
 
+
 <br><br>
 
 
-
-### Machine Learning Quick Reference
+### [Machine Learning Quick Reference]()
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
@@ -702,6 +702,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 | Typical Application | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
 
 </details>
+
 <br><br><br>
 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
@@ -746,7 +747,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 > *Ordered by level of contribution to the project.*
 
 
-<br>
+<br><br>
 
 > [!NOTE]
 > ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP
@@ -761,7 +762,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 
 
 
-#### 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
+### 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
@@ -785,6 +786,9 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 <img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
 
 <br><br><br><br>
+
+
+
 
 ### [License]()
 
