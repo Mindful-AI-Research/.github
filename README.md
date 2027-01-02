@@ -236,7 +236,6 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 </p>
 
 
-
 **MindFul AI Research** is an independent research and innovation lab advancing **human-centered artificial intelligence** through applied research, technological development, interdisciplinary collaboration and responsible innovation.
 
 Founded by [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari), a multidisciplinary professional with academic backgrounds in Design, Software Development and Psychology, currently pursuing undergraduate studies in Data Science and Artificial Intelligence at PUC-SP (Pontifícia Universidade Católica de São Paulo).
@@ -289,9 +288,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
-
 [𖤐]() Machine Learning & Data Science<br>
 [𖤐]() Responsible AI, Governance & Evaluation<br>
 [𖤐]() Data Engineering<br>
@@ -311,22 +307,18 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-
 A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
 <br><br>
 
-
-### [*Machine Learning & Data Science*]()
+### *Machine Learning & Data Science*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
 
-<br>
-
-| Project | [What it does]() |
+| Project | [What it does |
 |:--|:--|
 | [FIIs Investor Intelligence](https://github.com/Mindful-AI-Research/fiis-investor-intelligence-thesis) | NLP, RAG and Big Data for Brazilian REITs |
 | [Neural Networks Hub](https://github.com/Mindful-AI-Research/1-ai-ml_neural-networks_hub) | From MLPs to CNNs, GANs and reinforcement learning |
@@ -336,15 +328,13 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 <br><br>
 
 
-### [*Responsible AI, Governance & Evaluation*]()
+### *Responsible AI, Governance & Evaluation*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [Model Evaluation & Selection](https://github.com/Mindful-AI-Research/1-ai-ml-model-evaluation-benchmarking-selection-consulting) | Benchmarking, calibration and reproducibility |
 | [MCP AI Incident Governance](https://github.com/Mindful-AI-Research/3-distributed-system-mcp-ai-incident-ethics-governance) | Traceable AI incident analysis |
@@ -353,15 +343,13 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br><br>
 
-### [*Computer Vision & Geospatial AI*]()
+### *Computer Vision & Geospatial AI*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper) | Bus-access inequality in São Paulo |
 | [FabiWay App](https://github.com/Mindful-AI-Research/5-project-ai-ml-geospatial-FabiWay-app) | Maps and routing for the Transit Desert results |
@@ -370,15 +358,14 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br><br>
 
-### [*Data Engineering, Research & Innovation*]()
+### *Data Engineering, Research & Innovation*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
 
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [No-SQL: Databases in Practice](https://github.com/Mindful-AI-Research/No-SQL) | Relational and non-relational databases |
 | [Web Scraping](https://github.com/Mindful-AI-Research/web-scrapping) | Automated data collection |
@@ -388,15 +375,13 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br><br>
 
-### [*Agentic AI & LLM Engineering*]()
+### *Agentic AI & LLM Engineering*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [AI, Robotics & Intelligent Agents Hub](https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub) | Research and consulting hub |
 | [HabitSync](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync) | Voice-guided, explainable AI agent for couples |
