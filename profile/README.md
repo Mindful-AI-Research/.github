@@ -236,7 +236,6 @@ https://github.com/user-attachments/assets/94a4735f-66a3-4411-927e-7e0e15ffc952
 </p>
 
 
-
 **MindFul AI Research** is an independent research and innovation lab advancing **human-centered artificial intelligence** through applied research, technological development, interdisciplinary collaboration and responsible innovation.
 
 Founded by [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari), a multidisciplinary professional with academic backgrounds in Design, Software Development and Psychology, currently pursuing undergraduate studies in Data Science and Artificial Intelligence at PUC-SP (Pontifícia Universidade Católica de São Paulo).
@@ -270,7 +269,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
 
 <sub>To design and develop intelligent systems that amplify human potential, while ensuring:</sub>
 
@@ -308,20 +306,19 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
+A selection of our work.<br>
 
-A selection of our work. [Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
+[Explore all repositories →](https://github.com/orgs/Mindful-AI-Research/repositories)
 
 <br><br>
 
-
-### [*Machine Learning & Data Science*]()
+### *Machine Learning & Data Science*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-
-| Project | [What it does]() |
+| Project | [What it does |
 |:--|:--|
 | [FIIs Investor Intelligence](https://github.com/Mindful-AI-Research/fiis-investor-intelligence-thesis) | NLP, RAG and Big Data for Brazilian REITs |
 | [Neural Networks Hub](https://github.com/Mindful-AI-Research/1-ai-ml_neural-networks_hub) | From MLPs to CNNs, GANs and reinforcement learning |
@@ -331,14 +328,14 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 <br><br>
 
 
-### [*Responsible AI, Governance & Evaluation*]()
+### *Responsible AI, Governance & Evaluation*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
 
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [Model Evaluation & Selection](https://github.com/Mindful-AI-Research/1-ai-ml-model-evaluation-benchmarking-selection-consulting) | Benchmarking, calibration and reproducibility |
 | [MCP AI Incident Governance](https://github.com/Mindful-AI-Research/3-distributed-system-mcp-ai-incident-ethics-governance) | Traceable AI incident analysis |
@@ -347,14 +344,13 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br><br>
 
-### [*Computer Vision & Geospatial AI*]()
+### *Computer Vision & Geospatial AI*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper) | Bus-access inequality in São Paulo |
 | [FabiWay App](https://github.com/Mindful-AI-Research/5-project-ai-ml-geospatial-FabiWay-app) | Maps and routing for the Transit Desert results |
@@ -363,14 +359,14 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br><br>
 
-### [*Data Engineering, Research & Innovation*]()
+### *Data Engineering, Research & Innovation*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
 
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [No-SQL: Databases in Practice](https://github.com/Mindful-AI-Research/No-SQL) | Relational and non-relational databases |
 | [Web Scraping](https://github.com/Mindful-AI-Research/web-scrapping) | Automated data collection |
@@ -380,13 +376,13 @@ A selection of our work. [Explore all repositories →](https://github.com/orgs/
 
 <br><br>
 
-### [*Agentic AI & LLM Engineering*]()
+### *Agentic AI & LLM Engineering*
 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-| Project | [What it does]() |
+| Project | What it does |
 |:--|:--|
 | [AI, Robotics & Intelligent Agents Hub](https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub) | Research and consulting hub |
 | [HabitSync](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync) | Voice-guided, explainable AI agent for couples |
@@ -409,6 +405,7 @@ Click the arrow to open each area.
 <details>
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/profile/icons/agentic.svg" width="18" height="18" alt="" /> <b>Agentic AI &amp; LLM Engineering (2)</b></summary>
 
+<br>
 
 | [Project]() | [What it does]() |
 |:--|:--|
@@ -491,8 +488,6 @@ Click the arrow to open each area.
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 | Area | [Tools]() |
 |:--|:--|
 | [Machine Learning]() | Python · scikit-learn · TensorFlow · PyTorch · XGBoost · LightGBM · H2O · SHAP · LIME |
@@ -511,8 +506,6 @@ Click the arrow to open each area.
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 We apply **AI governance by design**, with emphasis on transparency, explainability, algorithmic accountability and human oversight.
 
 [-]() We consider the EU AI Act, Brazil’s LGPD and the GDPR, where applicable, as well as the Brazilian AI Strategy. <br>
@@ -527,8 +520,6 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
-<br>
 
 - **AI copilots, agents and bots** for analysis, coding and decision support
 - **Predictive systems** for forecasting and pattern recognition
@@ -571,8 +562,6 @@ We apply **AI governance by design**, with emphasis on transparency, explainabil
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
-<br>
-
 Many of our projects are open source. We believe in collective intelligence: collaboration, transparency and shared innovation. Technology is not only engineered; it is **imagined**, **experienced** and **lived**.
 
 𖤐 Code is intention<br>
@@ -602,17 +591,18 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <p align="center"><img width="131" alt="Produced-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/MindfulAI-Copilots-Bots/.github/assets/113218619/3e3085a8-4e8f-49b5-b3f7-387e9649be17"></p>
 
+
 <br><br>
 
 ### [Machine Learning Quick Reference]()
 
-<p align="center">
-  <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
-</p>
+<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
 
 <details>
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/supervised-1.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 1)</b></summary>
   
+<br>
 
 | Criterion | Decision Tree | Random Forest | Gradient Boosting (GBM) | Support Vector Machine (SVM) |
 | :-- | :-- | :-- | :-- | :-- |
@@ -632,6 +622,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 <details>
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/supervised-2.svg" width="18" height="18" alt="" /> <b>Supervised learning (Part 2)</b></summary>
 
+<br>
 
 | Criterion | k-Nearest Neighbors (kNN) | Naive Bayes | Artificial Neural Networks (ANN) | XGBoost |
 | :-- | :-- | :-- | :-- | :-- |
@@ -651,6 +642,7 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 <details>
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/clustering.svg" width="18" height="18" alt="" /> <b>Unsupervised learning: clustering</b></summary>
 
+<br>
 
 | Criterion  | K-Means  | DBSCAN  | Hierarchical Clustering  | Gaussian Mixture (GMM)  | Fuzzy K-Means  |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -669,8 +661,9 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 </details>
 
 <details>
-  
 <summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/reduction.svg" width="18" height="18" alt="" /> <b>Dimensionality reduction & anomaly detection</b></summary>
+
+<br>
 
 | Criterion | PCA | t-SNE | Isolation Forest | Local Outlier Factor (LOF) |
 | :-- | :-- | :-- | :-- | :-- |
@@ -686,7 +679,6 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 | Typical Application | Preprocessing, compression | Data exploration, plots | Fraud, novelty detection | Data cleaning, anomaly hunt |
 
 </details>
-
 
 <br><br><br>
 
@@ -716,7 +708,6 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 
 <br>
 
-
 Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ collaborators.
 
 <br>
@@ -734,7 +725,6 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 
 <br><br>
 
-
 > [!NOTE]
 > ✦ [**Prof. Dr. Rooney Ribeiro Albuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/) — Director, Undergraduate Program in Human-Centered AI & Data Science (CDIA), PUC-SP
 >
@@ -745,7 +735,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 > ✦ **Prof. Dr. Sandra Bozolan** — Professor of Computer Science, Data Science and AI; Postdoctoral Researcher, TIDD, PUC-SP
 
 
-<br><br><br>
+<br><br>
 
 
 ### 💌 [Let the data flow... Ping Me!](mailto:fabicampanari@proton.me)
@@ -754,6 +744,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
 
+<br>
 
 #### <p align="center"> 🛸 My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
@@ -764,8 +755,7 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 <p align="center"> ➣➢➤ <a href="#top">Back to Top</a></p>
   
 
-  
-<br><br><br><br>
+<br><br><br>
 
 
 ### [License]()
@@ -773,7 +763,6 @@ Meet the [community](https://github.com/orgs/Mindful-AI-Research/people) of 40+ 
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
-
 
 Copyright © 2026 MindFul AI Research / Fabiana Campanari. **All rights reserved.**<br>
 The content of this repository (texts, artwork and visual identity) may not be copied, modified, distributed or used to create derivative works without prior written permission, except as permitted by GitHub’s Terms of Service and applicable law. Forks made to submit pull requests to this repository are welcome. Other repositories are governed by their own licenses. Third-party materials belong to their respective owners.<br>
