@@ -619,9 +619,14 @@ Please read our [Contribution Guide](https://github.com/Mindful-AI-Research/.git
 <br><br>
 
 
+
+
 ### [Machine Learning Quick Reference]()
 
-<img width="880" height="24" alt="divider" src="https://github.com/user-attachments/assets/9a94b4d9-92ec-4f9c-98a5-0d0ff888704e" />
+
+
+
+<summary><img src="https://raw.githubusercontent.com/Mindful-AI-Research/.github/main/icons/agentic.svg" width="18" height="18" alt="" /> <b>Agentic AI & LLM Engineering (2)</b></summary>
 
 
 <details>
