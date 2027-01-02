@@ -267,7 +267,6 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 <!-- ===================================== Mission ===================================== -->
 ### [Mission]()
 
-
 <p align="center">
   <img width="1200" height="32" alt="divider-line" src="https://github.com/user-attachments/assets/6f95712a-66b4-4f82-8e80-5665bd5a1000" />
 </p>
@@ -293,15 +292,15 @@ PUC-SP’s Data Science and Artificial Intelligence program received a [five-sta
 <br>
 
 
-𖤐 Machine Learning & Data Science<br>
-𖤐 Responsible AI, Governance & Evaluation<br>
-𖤐 Data Engineering<br>
-𖤐 Computer Vision & Geospatial AI<br>
-𖤐 Financial AI & Analytics<br>
-𖤐 Digital Marketing & Growth<br>
-𖤐 Social Media Marketing & Analytics<br>
-𖤐 Research, Innovation & Soft Skills<br>
-𖤐 Agentic AI & LLM Engineering
+[𖤐]() Machine Learning & Data Science<br>
+[𖤐]() Responsible AI, Governance & Evaluation<br>
+[𖤐]() Data Engineering<br>
+[𖤐]() Computer Vision & Geospatial AI<br>
+[𖤐]() Financial AI & Analytics<br>
+[𖤐]() Digital Marketing & Growth<br>
+[𖤐]() Social Media Marketing & Analytics<br>
+[𖤐]() Research, Innovation & Soft Skills<br>
+[𖤐]() Agentic AI & LLM Engineering
 
 <br><br>
 
